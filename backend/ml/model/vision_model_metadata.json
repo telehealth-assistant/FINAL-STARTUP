@@ -1,0 +1,35 @@
+{
+  "modelName": "fruit_vision_model_v6_ensemble",
+  "version": "6.0.0",
+  "totalSamples": 6000,
+  "classes": [
+    "freshapples",
+    "freshbanana",
+    "freshoranges",
+    "freshgrapes",
+    "freshguava",
+    "freshmango",
+    "rottenapples",
+    "rottenbanana",
+    "rottenoranges",
+    "rottengrapes",
+    "rottenguava",
+    "rottenmango"
+  ],
+  "fruitTypes": [
+    "apple",
+    "banana",
+    "orange",
+    "grapes",
+    "guava",
+    "mango"
+  ],
+  "samplesPerClass": 500,
+  "trainAccuracy": 99.71,
+  "testAccuracy": 97.67,
+  "logLoss": 0.0715,
+  "errorPercentage": 2.33,
+  "featureDimension": 99,
+  "trainingDurationSeconds": 139.76,
+  "status": "VALIDATED_PRODUCTION_READY"
+}

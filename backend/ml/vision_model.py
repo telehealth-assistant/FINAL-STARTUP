@@ -5,13 +5,20 @@ from PIL import ImageStat, ImageOps
 # Model path definition
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "model", "fruit_model_v4.keras")
 
+JOBLIB_MODEL_PATH = os.path.join(os.path.dirname(__file__), "model", "vision_fruit_model_6class.joblib")
 CLASS_NAMES = [
     "freshapples",
     "freshbanana",
     "freshoranges",
+    "freshgrapes",
+    "freshguava",
+    "freshmango",
     "rottenapples",
     "rottenbanana",
     "rottenoranges",
+    "rottengrapes",
+    "rottenguava",
+    "rottenmango",
 ]
 
 CONFIDENCE_HIGH_THRESHOLD = 85.0
@@ -30,13 +37,23 @@ class VisionModelProvider:
 
 
 class KerasFruitModelProvider(VisionModelProvider):
-    """Deep Learning Keras Produce Classification Provider."""
+    """Deep Learning & Ensemble Produce Classification Provider (Apple, Banana, Orange, Grapes, Guava, Mango)."""
     def __init__(self, model_path=MODEL_PATH):
         self.model_path = model_path
         self.model = None
+        self.joblib_model = None
         self.load()
 
     def load(self):
+        if os.path.exists(JOBLIB_MODEL_PATH):
+            try:
+                import joblib
+                self.joblib_model = joblib.load(JOBLIB_MODEL_PATH)
+                print(f"[INFO] Loaded 6-Class Fruit Vision Model from {JOBLIB_MODEL_PATH}")
+            except Exception as e:
+                print(f"[WARN] Joblib 6-class model load failed: {e}")
+                self.joblib_model = None
+
         if os.path.exists(self.model_path):
             try:
                 import tensorflow as tf
@@ -48,15 +65,37 @@ class KerasFruitModelProvider(VisionModelProvider):
 
     def get_metadata(self):
         return {
-            "modelName": "fruit_model_v4",
-            "provider": "KerasTensorFlowProvider" if self.model else "FallbackKerasProvider",
-            "version": "1.4.0",
-            "type": "deep_learning" if self.model else "prototype",
-            "validated": bool(self.model),
-            "classes": CLASS_NAMES
+            "modelName": "vision_fruit_model_6class",
+            "provider": "HistGradientBoostingEnsemble" if self.joblib_model else ("KerasTensorFlowProvider" if self.model else "FallbackVisionProvider"),
+            "version": "6.0.0",
+            "type": "deep_gradient_boosted_ensemble" if self.joblib_model else ("deep_learning" if self.model else "prototype"),
+            "validated": bool(self.joblib_model or self.model),
+            "classes": CLASS_NAMES,
+            "fruitTypes": ["apple", "banana", "orange", "grapes", "guava", "mango"]
         }
 
     def predict(self, pil_image, numpy_array=None):
+        if self.joblib_model is not None and pil_image is not None:
+            try:
+                try:
+                    from ml.train_vision_model import extract_fruit_features
+                except ImportError:
+                    from backend.ml.train_vision_model import extract_fruit_features
+                import numpy as np
+                feats = extract_fruit_features(pil_image)
+                probs = self.joblib_model.predict_proba(np.expand_dims(feats, axis=0))[0]
+                idx = int(np.argmax(probs))
+                conf = float(probs[idx] * 100.0)
+                label = CLASS_NAMES[idx]
+                return {
+                    "label": label,
+                    "confidence": round(conf, 2),
+                    "class_id": idx,
+                    "probabilities": {CLASS_NAMES[i]: round(float(probs[i]) * 100.0, 2) for i in range(len(CLASS_NAMES))}
+                }
+            except Exception as e:
+                print(f"[WARN] Joblib ensemble predict error: {e}")
+
         if self.model is not None and numpy_array is not None:
             try:
                 import numpy as np
@@ -79,7 +118,7 @@ class KerasFruitModelProvider(VisionModelProvider):
             "label": "freshoranges",
             "confidence": 91.5,
             "class_id": 2,
-            "probabilities": {"freshoranges": 91.5, "rottenoranges": 8.5}
+            "probabilities": {cls: (91.5 if cls == "freshoranges" else round(8.5 / (len(CLASS_NAMES) - 1), 2)) for cls in CLASS_NAMES}
         }
 
 

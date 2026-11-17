@@ -3374,5 +3374,381 @@
     "fusionStatus": "ATTENTION_REQUIRED",
     "overallRiskScore": 25.5,
     "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0423",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:11:50.386728+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0424",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:11:51.956441+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0425",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:12:08.450793+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0426",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:12:10.104492+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0427",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:15:12.464748+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0428",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:15:14.154869+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0429",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:15:42.003501+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0430",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-10T15:15:43.708278+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0431",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:33:38.170868+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0432",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:33:40.977511+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0433",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:44:02.952133+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0434",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:44:05.753350+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0435",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:44:23.289419+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0436",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T18:44:26.171543+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0437",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:07:02.399140+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.8,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0438",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:07:04.109488+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0439",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:13:51.552940+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.8,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0440",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:13:53.446653+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0441",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:14:04.029553+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.8,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0442",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:14:05.833233+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0443",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:15:25.601206+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.8,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0444",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-09-17T20:15:27.294009+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0445",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:02:28.850097+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0446",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:02:44.292971+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0447",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:02:49.272626+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0448",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:03:13.534897+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0449",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:50:45.695105+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0450",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:50:50.879163+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0451",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:50:52.962026+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0452",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T07:50:59.890237+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0453",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T08:00:52.713228+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0454",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-14T08:00:58.712027+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0455",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:10:39.462977+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0456",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:10:41.217677+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 25.5,
+    "freshnessIndex": 74
+  },
+  {
+    "eventId": "FUS-EVT-0457",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:46.217847+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0458",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:47.660084+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0459",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:48.417616+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0460",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:49.712878+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0461",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:50.614735+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0462",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:51.850245+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0463",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:19:53.193179+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 5.5,
+    "freshnessIndex": 94
+  },
+  {
+    "eventId": "FUS-EVT-0464",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:25:56.017888+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
+  },
+  {
+    "eventId": "FUS-EVT-0465",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:25:58.673267+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
+  },
+  {
+    "eventId": "FUS-EVT-0466",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:27:53.864555+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
+  },
+  {
+    "eventId": "FUS-EVT-0467",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:27:54.612520+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
+  },
+  {
+    "eventId": "FUS-EVT-0468",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:29:37.133518+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
+  },
+  {
+    "eventId": "FUS-EVT-0469",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-11-15T06:29:38.977411+00:00",
+    "fusionStatus": "NORMAL",
+    "overallRiskScore": 9.5,
+    "freshnessIndex": 90
   }
 ]

@@ -1,4 +1,5 @@
 import logging
+from sqlalchemy import text
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 from config import Config
@@ -77,7 +78,7 @@ def health_check():
 def health_db_check():
     session = get_db_session()
     try:
-        session.execute("SELECT 1")
+        session.execute(text("SELECT 1"))
         return jsonify({
             "status": "UP",
             "database": "REACHABLE",

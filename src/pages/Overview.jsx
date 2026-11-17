@@ -2,23 +2,53 @@ import SectionCard from "../components/SectionCard/SectionCard";
 import MetricCard from "../components/MetricCard/MetricCard";
 import AlertCenter from "../components/AlertCenter/AlertCenter";
 import SystemHealth from "../components/SystemHealth/SystemHealth";
+import {
+  Activity,
+  Cpu,
+  PackageCheck,
+  AlertTriangle,
+  Sparkles,
+  ShieldCheck,
+  Zap,
+  Clock,
+  CheckCircle,
+  BarChart2,
+  TrendingUp,
+  Radio
+} from "lucide-react";
 
 function Overview() {
   return (
     <div className="space-y-6 max-w-[1500px] mx-auto">
-      {/* Page Title & Subtitle */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-2 border-b border-[#DDE4DF]">
-        <div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111715] tracking-tight">
-            Executive Operations Dashboard
-          </h1>
-          <p className="text-xs sm:text-sm font-medium text-[#56635D] mt-1">
-            Real-time telemetry, produce freshness analytics & supply chain risk matrix
-          </p>
+      {/* Executive Hero Banner */}
+      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600 via-blue-700 to-violet-700 text-white p-6 sm:p-8 shadow-xl shadow-blue-600/20 border border-blue-500/20">
+        <div className="absolute right-0 top-0 bottom-0 w-1/2 bg-gradient-to-l from-violet-500/15 to-transparent pointer-events-none"></div>
+        <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-2xl">              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-blue-100 border border-white/20 text-xs font-mono font-bold uppercase tracking-wider">
+              <Sparkles size={14} className="text-blue-200 animate-spin" /> AI Operational Intelligence
+            </div>
+            <h1 className="text-2xl sm:text-4xl font-black tracking-tight text-white">
+              Produce Freshness & Telemetry Operations
+            </h1>
+            <p className="text-sm text-blue-100 font-normal leading-relaxed">
+              Real-time multi-modal AI fusion engine monitoring 48 active produce batches across cold chain routes. Overall fleet freshness index stands at optimal 98.2%.
+            </p>
+          </div>
+
+          <div className="flex items-center gap-3 flex-shrink-0">
+            <div className="bg-white/15 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/15 text-center">
+              <div className="text-2xl font-black font-mono text-white">98.2%</div>
+              <div className="text-[10px] text-blue-100 uppercase font-mono font-semibold">Freshness Score</div>
+            </div>
+            <div className="bg-white/15 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/15 text-center">
+              <div className="text-2xl font-black font-mono text-violet-200">48</div>
+              <div className="text-[10px] text-blue-100 uppercase font-mono font-semibold">Batches Active</div>
+            </div>
+          </div>
         </div>
       </div>
 
-      {/* Executive KPIs */}
+      {/* Executive KPIs Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
         <MetricCard
           title="PLATFORM HEALTH"
@@ -26,12 +56,16 @@ function Overview() {
           unit="%"
           trend="↑ 2.4%"
           subtitle="from last period"
+          icon={Activity}
+          color="emerald"
         />
 
         <MetricCard
-          title="ACTIVE DEVICES"
+          title="ACTIVE SMART NODES"
           value="9"
           subtitle="All nodes operational"
+          icon={Cpu}
+          color="blue"
         />
 
         <MetricCard
@@ -39,102 +73,133 @@ function Overview() {
           value="48"
           trend="+6"
           subtitle="this week"
+          icon={PackageCheck}
+          color="blue"
         />
 
         <MetricCard
           title="OPEN ALERTS"
           value="2"
           subtitle="Requires attention"
+          icon={AlertTriangle}
+          color="rose"
         />
       </div>
 
-      {/* Compact System Status Panel */}
-      <div className="bg-white border border-[#DDE4DF] rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
-        <div className="flex items-center gap-3">
-          <div className="w-2.5 h-2.5 rounded-full bg-[#064C3B] animate-pulse"></div>
+      {/* System Live Operational Status Bar */}
+      <div className="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
+        <div className="flex items-center gap-3.5">
+          <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse flex-shrink-0"></div>
           <div>
-            <div className="text-[10px] font-bold uppercase text-[#56635D] tracking-wider">SYSTEM STATUS</div>
-            <div className="text-sm font-semibold text-[#111715] mt-0.5">
-              All core telemetry bridges and AI prediction models operational
+            <div className="text-[10px] font-mono font-bold uppercase text-slate-400 tracking-wider">
+              SYSTEM STATUS MATRIX
+            </div>
+            <div className="text-xs sm:text-sm font-bold text-slate-900 mt-0.5">
+              All core sensor telemetry bridges, optical inference ML, and AI decision models operating normally.
             </div>
           </div>
         </div>
-        <div className="flex items-center gap-3">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-[#E4F5EC] text-[#064C3B] border border-[#C3E9D5]">
-            ● ONLINE
+        <div className="flex items-center gap-3 flex-shrink-0">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-600 border border-emerald-200">
+            <Radio size={12} className="animate-pulse text-emerald-500" /> ONLINE
           </span>
-          <span className="text-[11px] font-mono text-[#78837D] hidden md:inline">
-            Last synced: 20:19:30
+          <span className="text-[11px] font-mono text-slate-400 hidden md:inline">
+            Synced: 23:58 UTC
           </span>
         </div>
       </div>
 
-      {/* Latest Inspection Summary */}
-      <SectionCard title="Latest Inspection Summary" subtitle="Real-time optical & thermal freshness diagnostic snapshot">
+      {/* Latest Inspection Diagnostic Snapshot */}
+      <SectionCard
+        title="Latest Freshness Inspection Summary"
+        subtitle="Real-time optical camera & thermal freshness diagnostic snapshot"
+      >
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
-          <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF]">
-            <div className="text-[10px] font-mono font-bold uppercase text-[#56635D]">FRUIT TYPE</div>
-            <div className="text-xl font-extrabold text-[#111715] mt-1">Apple</div>
+          <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div className="text-[10px] font-mono font-bold uppercase text-slate-400">PRODUCE CROP</div>
+            <div className="text-xl font-black text-slate-900 mt-1">Gala Apples</div>
+            <div className="text-xs text-slate-500 mt-1">Batch #TF-APP-992</div>
           </div>
 
-          <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF]">
-            <div className="text-[10px] font-mono font-bold uppercase text-[#56635D]">CONDITION</div>
-            <div className="text-xl font-extrabold text-[#064C3B] mt-1 flex items-center gap-1.5">
-              Fresh <span className="w-2 h-2 rounded-full bg-[#064C3B]"></span>
+          <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div className="text-[10px] font-mono font-bold uppercase text-slate-400">CONDITION DIAGNOSTIC</div>
+            <div className="text-xl font-extrabold text-emerald-600 mt-1 flex items-center gap-2">
+              <span>Fresh Grade A</span>
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
             </div>
+            <div className="text-xs text-slate-500 mt-1">Zero Spoilage Detected</div>
           </div>
 
-          <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF]">
-            <div className="text-[10px] font-mono font-bold uppercase text-[#56635D]">CONFIDENCE</div>
-            <div className="text-xl font-extrabold text-[#111715] mt-1">96.4%</div>
+          <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div className="text-[10px] font-mono font-bold uppercase text-slate-400">MODEL CONFIDENCE</div>
+            <div className="text-xl font-black text-slate-900 mt-1">96.4%</div>
+            <div className="text-xs text-emerald-600 mt-1 font-semibold">High Edge Accuracy</div>
           </div>
 
-          <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF]">
-            <div className="text-[10px] font-mono font-bold uppercase text-[#56635D]">HEALTH SCORE</div>
-            <div className="text-xl font-extrabold text-[#111715] mt-1">94 <span className="text-xs text-[#56635D] font-normal">/ 100</span></div>
-            <div className="w-full h-1.5 bg-[#EAEFEA] rounded-full mt-2 overflow-hidden">
-              <div className="h-full bg-[#064C3B] rounded-full" style={{ width: '94%' }}></div>
+          <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div className="text-[10px] font-mono font-bold uppercase text-slate-400">HEALTH INDEX</div>
+            <div className="text-xl font-black text-slate-900 mt-1">
+              94 <span className="text-xs text-slate-400 font-normal">/ 100</span>
+            </div>
+            <div className="w-full h-2 bg-slate-200 rounded-full mt-2.5 overflow-hidden">
+              <div className="h-full bg-gradient-to-r from-blue-500 to-violet-500 rounded-full" style={{ width: '94%' }}></div>
             </div>
           </div>
         </div>
       </SectionCard>
 
-      {/* Supply Chain Risk */}
-      <SectionCard title="Supply Chain Risk Distribution" subtitle="Current batch distribution by risk category across all active logistics nodes">
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm border-collapse">
+      {/* Supply Chain Risk Heat Matrix */}
+      <SectionCard
+        title="Supply Chain Risk Distribution"
+        subtitle="Current produce batch breakdown across active logistics nodes"
+      >
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full text-left text-sm">
             <thead>
-              <tr className="border-b border-[#DDE4DF] bg-[#F4F7F4] text-[#064C3B] font-bold text-xs uppercase tracking-wider">
-                <th className="py-3 px-4 rounded-l-lg">Risk Category</th>
-                <th className="py-3 px-4 text-center">Batch Count</th>
-                <th className="py-3 px-4 text-center rounded-r-lg">Status</th>
+              <tr className="bg-slate-50 text-slate-700 font-bold text-xs uppercase tracking-wider border-b border-slate-200">
+                <th className="py-3.5 px-5">Risk Classification</th>
+                <th className="py-3.5 px-5 text-center">Batch Count</th>
+                <th className="py-3.5 px-5 text-center">Percentage</th>
+                <th className="py-3.5 px-5 text-center">Operational Status</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#DDE4DF]">
-              <tr className="hover:bg-[#FAFBF8] transition-colors">
-                <td className="py-3.5 px-4 font-semibold text-[#111715]">Safe Range</td>
-                <td className="py-3.5 px-4 text-center font-bold text-[#064C3B]">42</td>
-                <td className="py-3.5 px-4 text-center">
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#E4F5EC] text-[#064C3B] border border-[#C3E9D5]">
+            <tbody className="divide-y divide-slate-100 bg-white">
+              <tr className="hover:bg-slate-50 transition-colors">
+                <td className="py-4 px-5 font-bold text-slate-900 flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                  Safe Range (Optimal)
+                </td>
+                <td className="py-4 px-5 text-center font-bold font-mono text-emerald-600">42</td>
+                <td className="py-4 px-5 text-center font-mono text-xs text-slate-500">87.5%</td>
+                <td className="py-4 px-5 text-center">
+                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-600 border border-emerald-200">
                     Optimal
                   </span>
                 </td>
               </tr>
-              <tr className="hover:bg-[#FAFBF8] transition-colors">
-                <td className="py-3.5 px-4 font-semibold text-[#111715]">Warning Threshold</td>
-                <td className="py-3.5 px-4 text-center font-bold text-[#D97706]">5</td>
-                <td className="py-3.5 px-4 text-center">
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#92400E] border border-[#FDE68A]">
-                    Warning
+              <tr className="hover:bg-slate-50 transition-colors">
+                <td className="py-4 px-5 font-bold text-slate-900 flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-amber-500"></span>
+                  Warning Threshold
+                </td>
+                <td className="py-4 px-5 text-center font-bold font-mono text-amber-600">5</td>
+                <td className="py-4 px-5 text-center font-mono text-xs text-slate-500">10.4%</td>
+                <td className="py-4 px-5 text-center">
+                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-600 border border-amber-200">
+                    Action Required
                   </span>
                 </td>
               </tr>
-              <tr className="hover:bg-[#FAFBF8] transition-colors">
-                <td className="py-3.5 px-4 font-semibold text-[#111715]">Critical Spoilage</td>
-                <td className="py-3.5 px-4 text-center font-bold text-[#DC2626]">1</td>
-                <td className="py-3.5 px-4 text-center">
-                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-[#FEE2E2] text-[#991B1B] border border-[#FCA5A5]">
-                    Critical
+              <tr className="hover:bg-slate-50 transition-colors">
+                <td className="py-4 px-5 font-bold text-slate-900 flex items-center gap-2">
+                  <span className="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                  Critical Spoilage Alert
+                </td>
+                <td className="py-4 px-5 text-center font-bold font-mono text-rose-600">1</td>
+                <td className="py-4 px-5 text-center font-mono text-xs text-slate-500">2.1%</td>
+                <td className="py-4 px-5 text-center">
+                  <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-600 border border-rose-200">
+                    Quarantine
                   </span>
                 </td>
               </tr>
@@ -143,19 +208,21 @@ function Overview() {
         </div>
       </SectionCard>
 
-      {/* Operations Layer */}
+      {/* Operations Layer Grid */}
       <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
         <AlertCenter />
         <SystemHealth />
       </div>
 
-      {/* Fleet Summary */}
-      <SectionCard title="Fleet Performance Summary" subtitle="Daily telemetry performance indicators">
+      {/* Fleet Performance Summary */}
+      <SectionCard title="Fleet & Edge Inferencing Performance" subtitle="Daily system telemetry & ML model speed metrics">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <MetricCard
-            title="INSPECTIONS TODAY"
+            title="SCANS REGISTERED TODAY"
             value="124"
-            subtitle="scans registered"
+            subtitle="scans completed"
+            icon={BarChart2}
+            color="blue"
           />
 
           <MetricCard
@@ -163,13 +230,18 @@ function Overview() {
             value="98.2"
             unit="%"
             trend="↑ 0.4%"
+            subtitle="model accuracy"
+            icon={TrendingUp}
+            color="emerald"
           />
 
           <MetricCard
-            title="AVG INSPECTION TIME"
+            title="AVG INFERENCE LATENCY"
             value="1.8"
             unit="sec"
-            subtitle="edge inferencing speed"
+            subtitle="edge speed"
+            icon={Zap}
+            color="blue"
           />
         </div>
       </SectionCard>
@@ -177,4 +249,4 @@ function Overview() {
   );
 }
 
-export default Overview;
+export default Overview;

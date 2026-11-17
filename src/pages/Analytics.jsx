@@ -50,20 +50,20 @@ function Analytics() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-4xl font-black text-slate-100 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Environmental Intelligence Center
           </h1>
-          <p className="text-slate-300 mt-1 text-sm font-medium">
+          <p className="text-slate-500 mt-1 text-sm font-medium">
             Real-time Telemetry Analytics & Multi-Sensor Historical Trends
           </p>
         </div>
 
-        <div className="flex items-center gap-3 bg-slate-900/90 p-2.5 rounded-2xl border border-slate-800 shadow-md">
-          <label className="text-xs font-bold text-slate-300">Selected Node:</label>
+        <div className="flex items-center gap-3 bg-white p-2.5 rounded-2xl border border-slate-200 shadow-xs">
+          <label className="text-xs font-bold text-slate-500 uppercase tracking-wider">Selected Node:</label>
           <select
             value={selectedNodeId}
             onChange={(e) => setSelectedNodeId(e.target.value)}
-            className="rounded-xl border border-slate-700 px-3 py-1.5 text-xs font-extrabold text-slate-100 bg-slate-950 outline-none focus:border-blue-500 transition"
+            className="rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-extrabold text-slate-800 bg-slate-50 outline-none focus:border-blue-500 transition cursor-pointer"
           >
             {nodes.map((n) => (
               <option key={n.nodeId} value={n.nodeId}>
@@ -82,8 +82,8 @@ function Analytics() {
           dataKey="temperature"
         />
       ) : (
-        <div className="glass-card bg-slate-900/80 rounded-3xl border border-slate-800 p-12 text-center text-slate-300 font-medium">
-          No telemetry available for node <span className="font-bold text-blue-400">{selectedNodeId}</span> yet.
+        <div className="bg-white rounded-3xl border border-slate-200 p-12 text-center text-slate-600 font-medium shadow-xs">
+          No telemetry available for node <span className="font-bold text-blue-600">{selectedNodeId}</span> yet.
           <p className="text-xs text-slate-400 mt-1">Run the telemetry simulator to generate time-series telemetry.</p>
         </div>
       )}
@@ -92,28 +92,28 @@ function Analytics() {
 
       {/* Executive KPI Layer */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
-        <div className="glass-card bg-slate-900/80 rounded-3xl p-5 border border-slate-800/80">
-          <h3 className="text-slate-300 text-xs font-bold uppercase tracking-wider">Live Temperature</h3>
-          <p className="text-4xl font-black text-slate-100 font-mono mt-1">
+        <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
+          <h3 className="text-slate-400 text-xs font-bold uppercase tracking-wider">Live Temperature</h3>
+          <p className="text-4xl font-black text-slate-900 font-mono mt-1">
             {activeTelemetry?.sensors?.temperature?.value != null ? `${activeTelemetry.sensors.temperature.value}°C` : "5.5°C"}
           </p>
         </div>
 
-        <div className="glass-card bg-slate-900/80 rounded-3xl p-5 border border-slate-800/80">
-          <h3 className="text-slate-300 text-xs font-bold uppercase tracking-wider">Live Humidity</h3>
-          <p className="text-4xl font-black text-cyan-300 font-mono mt-1">
+        <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
+          <h3 className="text-slate-400 text-xs font-bold uppercase tracking-wider">Live Humidity</h3>
+          <p className="text-4xl font-black text-blue-600 font-mono mt-1">
             {activeTelemetry?.sensors?.humidity?.value != null ? `${activeTelemetry.sensors.humidity.value}%` : "71%"}
           </p>
         </div>
 
-        <div className="glass-card bg-slate-900/80 rounded-3xl p-5 border border-slate-800/80">
-          <h3 className="text-slate-300 text-xs font-bold uppercase tracking-wider">Spoilage Risk</h3>
-          <p className="text-4xl font-black text-amber-400 font-mono mt-1">8%</p>
+        <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
+          <h3 className="text-slate-400 text-xs font-bold uppercase tracking-wider">Spoilage Risk</h3>
+          <p className="text-4xl font-black text-amber-500 font-mono mt-1">8%</p>
         </div>
 
-        <div className="glass-card bg-slate-900/80 rounded-3xl p-5 border border-slate-800/80">
-          <h3 className="text-slate-300 text-xs font-bold uppercase tracking-wider">AI Confidence</h3>
-          <p className="text-4xl font-black text-emerald-400 font-mono mt-1">96.4%</p>
+        <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
+          <h3 className="text-slate-400 text-xs font-bold uppercase tracking-wider">AI Confidence</h3>
+          <p className="text-4xl font-black text-emerald-600 font-mono mt-1">96.4%</p>
         </div>
       </div>
 
@@ -128,29 +128,29 @@ function Analytics() {
             <AnalyticsChart title="Combustible Gas Trend (ppm)" data={historyData} dataKey="gas" color="#a855f7" />
           </>
         ) : (
-          <div className="xl:col-span-2 glass-card bg-slate-900/80 rounded-3xl p-8 text-center text-slate-300 border border-slate-800">
+          <div className="xl:col-span-2 bg-white rounded-3xl p-8 text-center text-slate-500 border border-slate-200 shadow-xs">
             No telemetry available for historical trend charts.
           </div>
         )}
       </div>
 
       {/* Shelf Life Forecast */}
-      <div className="glass-card bg-slate-900/80 rounded-3xl p-6 md:p-8 border border-slate-800 space-y-4">
-        <h2 className="text-2xl font-black text-slate-100 tracking-tight">
+      <div className="bg-white rounded-3xl p-6 md:p-8 border border-slate-200 shadow-xs space-y-4">
+        <h2 className="text-2xl font-black text-slate-900 tracking-tight">
           Shelf Life Forecast Diagnostics
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="bg-slate-950/80 border border-slate-800 p-5 rounded-2xl">
-            <p className="text-slate-300 text-xs font-bold uppercase tracking-wider">Current Shelf Life</p>
-            <p className="text-3xl font-black text-emerald-400 font-mono mt-1">9 Days</p>
+          <div className="bg-slate-50 border border-slate-200 p-5 rounded-2xl">
+            <p className="text-slate-400 text-xs font-bold uppercase tracking-wider">Current Shelf Life</p>
+            <p className="text-3xl font-black text-emerald-600 font-mono mt-1">9 Days</p>
           </div>
-          <div className="bg-slate-950/80 border border-slate-800 p-5 rounded-2xl">
-            <p className="text-slate-300 text-xs font-bold uppercase tracking-wider">Projected Shelf Life</p>
-            <p className="text-3xl font-black text-amber-400 font-mono mt-1">7 Days</p>
+          <div className="bg-slate-50 border border-slate-200 p-5 rounded-2xl">
+            <p className="text-slate-400 text-xs font-bold uppercase tracking-wider">Projected Shelf Life</p>
+            <p className="text-3xl font-black text-amber-500 font-mono mt-1">7 Days</p>
           </div>
-          <div className="bg-slate-950/80 border border-slate-800 p-5 rounded-2xl">
-            <p className="text-slate-300 text-xs font-bold uppercase tracking-wider">Critical Threshold</p>
-            <p className="text-3xl font-black text-rose-400 font-mono mt-1">3 Days</p>
+          <div className="bg-slate-50 border border-slate-200 p-5 rounded-2xl">
+            <p className="text-slate-400 text-xs font-bold uppercase tracking-wider">Critical Threshold</p>
+            <p className="text-3xl font-black text-rose-500 font-mono mt-1">3 Days</p>
           </div>
         </div>
       </div>

@@ -82,44 +82,43 @@ function VisionInspectionPanel() {
   };
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 md:p-8 space-y-6 shadow-sm relative overflow-hidden">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs relative overflow-hidden">
       {/* Header & Status Bar */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-4 border-[#DCE4DE]">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-4 border-slate-200">
         <div>
           <div className="flex items-center gap-2 flex-wrap">
-            <h3 className="text-xl font-extrabold text-[#101513] tracking-tight">
+            <h3 className="text-xl font-extrabold text-slate-900 tracking-tight">
               Vision AI Inspection & Surface Anomaly Console
             </h3>
-            <span className="text-[10px] font-bold bg-[#F1F4EE] text-[#063C2F] px-2 py-0.5 rounded border border-[#DCE4DE]">
+            <span className="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded border border-slate-200">
               {modelMeta.modelName || "fruit_model_v4"} ({modelMeta.type || "PROTOTYPE"})
             </span>
           </div>
-          <p className="text-xs text-[#4E5B55] mt-1 font-medium">
-            Detecting Mold-like patches, Discoloration, Bruising & Surface Sheen (Node: <span className="font-bold text-[#063C2F]">{selectedNodeId}</span>)
+          <p className="text-xs text-slate-500 mt-1 font-medium">
+            Detecting Mold-like patches, Discoloration, Bruising & Surface Sheen (Node: <span className="font-bold text-blue-600">{selectedNodeId}</span>)
           </p>
         </div>
 
         <div className="flex items-center gap-2">
-          <span className={`px-3 py-1 rounded-md text-xs font-bold uppercase border ${
-            severityEval.severity === "CRITICAL" ? "bg-[#FEE2E2] text-[#991B1B] border-[#DC2626]/20" :
-            severityEval.severity === "HIGH" ? "bg-[#FEF3C7] text-[#92400E] border-[#D97706]/20" :
-            "bg-[#DDF2E8] text-[#063C2F] border-[#16805F]/20"
-          }`}>
+          <span className={`px-3 py-1 rounded-md text-xs font-bold uppercase border ${severityEval.severity === "CRITICAL" ? "bg-rose-50 text-rose-700 border-rose-200" :
+            severityEval.severity === "HIGH" ? "bg-amber-50 text-amber-700 border-amber-200" :
+              "bg-emerald-50 text-emerald-700 border-emerald-200"
+            }`}>
             {severityEval.overallVisualStatus || "VERIFIED_FRESH"}
           </span>
-          <span className="px-3 py-1 rounded-md text-xs font-bold border bg-[#F1F4EE] text-[#101513] border-[#DCE4DE]">
+          <span className="px-3 py-1 rounded-md text-xs font-bold border bg-slate-50 text-slate-800 border-slate-200">
             Quality: {quality.qualityScore}% ({quality.status})
           </span>
         </div>
       </div>
 
       {/* Demo Scenario Selector Quick Bar */}
-      <div className="bg-[#F7F8F3] border border-[#DCE4DE] rounded-xl p-4 space-y-2">
+      <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2">
         <div className="flex items-center justify-between">
-          <span className="text-xs font-bold uppercase tracking-wider text-[#78837D]">
+          <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
             Expo Demo Inspection Scenarios
           </span>
-          <span className="text-[10px] bg-[#DDF2E8] text-[#063C2F] px-2 py-0.5 rounded font-bold border border-[#16805F]/20">
+          <span className="text-[10px] bg-blue-50 text-blue-700 px-2 py-0.5 rounded font-bold border border-blue-200">
             PROTOTYPE DECISION-SUPPORT
           </span>
         </div>
@@ -136,11 +135,10 @@ function VisionInspectionPanel() {
               key={scen.id}
               onClick={() => handleRunDemo(scen.id)}
               disabled={loading}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-                selectedDemo === scen.id
-                  ? "bg-[#063C2F] text-white shadow-sm"
-                  : "bg-white text-[#101513] border border-[#DCE4DE] hover:bg-[#F1F4EE]"
-              }`}
+              className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${selectedDemo === scen.id
+                ? "bg-blue-600 text-white shadow-xs"
+                : "bg-white text-slate-800 border border-slate-200 hover:bg-slate-100"
+                }`}
             >
               {scen.label}
             </button>
@@ -157,7 +155,7 @@ function VisionInspectionPanel() {
           <button
             onClick={() => fileInputRef.current?.click()}
             disabled={loading}
-            className="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-[#063C2F] hover:bg-[#042E25] text-white transition shadow-sm cursor-pointer ml-auto flex items-center gap-1.5"
+            className="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white transition shadow-xs cursor-pointer ml-auto flex items-center gap-1.5"
           >
             📷 Upload Image
           </button>
@@ -167,23 +165,23 @@ function VisionInspectionPanel() {
       {/* Main Inspection Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         {/* Visual Bounding Box Overlay Canvas */}
-        <div className="bg-[#F7F8F3] rounded-xl p-4 border border-[#DCE4DE] flex flex-col items-center justify-center space-y-3 relative overflow-hidden min-h-[320px]">
+        <div className="bg-slate-50 rounded-xl p-4 border border-slate-200 flex flex-col items-center justify-center space-y-3 relative overflow-hidden min-h-[320px]">
           {loading ? (
             <div className="flex flex-col items-center gap-2 py-16">
-              <div className="w-8 h-8 border-4 border-[#063C2F] border-t-transparent rounded-full animate-spin"></div>
-              <p className="text-xs font-bold text-[#4E5B55]">Analyzing Produce Surface AI Model...</p>
+              <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+              <p className="text-xs font-bold text-slate-500">Analyzing Produce Surface AI Model...</p>
             </div>
           ) : (
             <>
-              <div className="relative w-full max-w-[380px] h-[300px] bg-[#101513] rounded-xl overflow-hidden shadow-md flex items-center justify-center border border-[#DCE4DE]">
+              <div className="relative w-full max-w-[380px] h-[300px] bg-slate-900 rounded-xl overflow-hidden shadow-md flex items-center justify-center border border-slate-200">
                 {/* Background Sample Image */}
                 <img
                   src={
                     selectedDemo === "MOLD"
                       ? "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop&q=60"
                       : selectedDemo === "DISCOLORATION" || selectedDemo === "BRUISING"
-                      ? "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&auto=format&fit=crop&q=60"
-                      : "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=600&auto=format&fit=crop&q=60"
+                        ? "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&auto=format&fit=crop&q=60"
+                        : "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=600&auto=format&fit=crop&q=60"
                   }
                   alt="Produce Inspection"
                   className="w-full h-full object-cover opacity-90"
@@ -234,13 +232,13 @@ function VisionInspectionPanel() {
               </div>
 
               <div className="flex items-center justify-between w-full px-2 text-xs">
-                <span className="text-[#4E5B55]">
-                  Classification: <strong className="text-[#101513] capitalize">{classification.label || "Fresh Produce"}</strong> ({classification.confidence}% conf)
+                <span className="text-slate-600">
+                  Classification: <strong className="text-slate-900 capitalize">{classification.label || "Fresh Produce"}</strong> ({classification.confidence}% conf)
                 </span>
 
                 <button
                   onClick={() => setShowBoundingBoxes(!showBoundingBoxes)}
-                  className="text-[#063C2F] font-bold hover:underline cursor-pointer transition-colors"
+                  className="text-blue-600 font-bold hover:underline cursor-pointer transition-colors"
                 >
                   {showBoundingBoxes ? "Hide Bounding Boxes" : "Show Bounding Boxes"}
                 </button>
@@ -251,31 +249,31 @@ function VisionInspectionPanel() {
 
         {/* Detection Details & Explainability Panel */}
         <div className="space-y-4 flex flex-col justify-between">
-          <div className="bg-[#F7F8F3] rounded-xl p-5 border border-[#DCE4DE] space-y-3">
-            <h4 className="font-extrabold text-[#101513] text-sm flex items-center justify-between">
+          <div className="bg-slate-50 rounded-xl p-5 border border-slate-200 space-y-3">
+            <h4 className="font-extrabold text-slate-900 text-sm flex items-center justify-between">
               <span>Detected Surface Anomalies ({detections.length})</span>
-              <span className="text-xs font-semibold text-[#78837D]">
-                Affected Area: <strong className="text-[#101513]">{inspection?.totalAreaPercent || 0}%</strong>
+              <span className="text-xs font-semibold text-slate-500">
+                Affected Area: <strong className="text-slate-900">{inspection?.totalAreaPercent || 0}%</strong>
               </span>
             </h4>
 
             {detections.length === 0 ? (
-              <div className="bg-[#DDF2E8] border border-[#16805F]/30 p-4 rounded-xl text-[#063C2F] text-xs font-bold">
+              <div className="bg-emerald-50 border border-emerald-200 p-4 rounded-xl text-emerald-800 text-xs font-bold">
                 ✓ No visible surface anomalies detected. Produce surface appears healthy.
               </div>
             ) : (
               <div className="space-y-2">
                 {detections.map((d) => (
-                  <div key={d.id} className="bg-white p-3 rounded-xl border border-[#DCE4DE] text-xs space-y-1.5 shadow-xs">
+                  <div key={d.id} className="bg-white p-3 rounded-xl border border-slate-200 text-xs space-y-1.5 shadow-xs">
                     <div className="flex items-center justify-between">
-                      <span className="font-bold text-[#101513]">{d.label}</span>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded border bg-[#FEE2E2] text-[#991B1B] border-[#DC2626]/20">
+                      <span className="font-bold text-slate-900">{d.label}</span>
+                      <span className="text-[10px] font-bold px-2 py-0.5 rounded border bg-rose-50 text-rose-700 border-rose-200">
                         {d.severity}
                       </span>
                     </div>
 
-                    <p className="text-[#4E5B55]">{d.explanation}</p>
-                    <div className="flex items-center justify-between text-xs text-[#78837D] font-medium pt-1">
+                    <p className="text-slate-600">{d.explanation}</p>
+                    <div className="flex items-center justify-between text-xs text-slate-500 font-medium pt-1">
                       <span>Confidence: {Math.round(d.confidence * 100)}%</span>
                       <span>Area: {d.areaPercent}%</span>
                     </div>
@@ -286,8 +284,8 @@ function VisionInspectionPanel() {
           </div>
 
           {/* Explainability Reasoning */}
-          <div className="bg-[#DDF2E8] border border-[#16805F]/30 p-4 rounded-xl text-xs space-y-1 text-[#063C2F]">
-            <h5 className="font-bold text-[#063C2F] text-xs flex items-center gap-1">
+          <div className="bg-emerald-50 border border-emerald-200 p-4 rounded-xl text-xs space-y-1 text-emerald-900">
+            <h5 className="font-bold text-emerald-900 text-xs flex items-center gap-1">
               <span>💡 Explainable Vision Reason:</span>
             </h5>
             <p className="leading-relaxed font-semibold">
@@ -299,27 +297,27 @@ function VisionInspectionPanel() {
 
       {/* Batch Visual Inspection Timeline */}
       <div className="pt-2">
-        <h4 className="font-extrabold text-[#101513] text-sm mb-3">
+        <h4 className="font-extrabold text-slate-900 text-sm mb-3">
           Batch Inspection History Timeline ({history.length})
         </h4>
 
         <div className="space-y-2 max-h-[220px] overflow-y-auto pr-1">
           {history.length === 0 ? (
-            <p className="text-xs text-[#78837D] italic">No previous inspection history recorded.</p>
+            <p className="text-xs text-slate-500 italic">No previous inspection history recorded.</p>
           ) : (
             history.map((h) => (
-              <div key={h.inspectionId} className="bg-[#F7F8F3] p-3 rounded-xl border border-[#DCE4DE] text-xs flex items-center justify-between hover:bg-[#F1F4EE] transition-colors">
+              <div key={h.inspectionId} className="bg-slate-50 p-3 rounded-xl border border-slate-200 text-xs flex items-center justify-between hover:bg-slate-100 transition-colors">
                 <div>
-                  <span className="font-bold text-[#101513]">{h.inspectionId}</span>
-                  <span className="text-[#78837D] mx-2">|</span>
-                  <span className="capitalize text-[#4E5B55] font-semibold">{h.classification?.label || "Inspection"}</span>
+                  <span className="font-bold text-slate-900">{h.inspectionId}</span>
+                  <span className="text-slate-400 mx-2">|</span>
+                  <span className="capitalize text-slate-600 font-semibold">{h.classification?.label || "Inspection"}</span>
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <span className="text-xs text-[#78837D]">
+                  <span className="text-xs text-slate-500">
                     {new Date(h.timestamp).toLocaleTimeString()}
                   </span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-bold border bg-[#DDF2E8] text-[#063C2F] border-[#16805F]/20">
+                  <span className="px-2 py-0.5 rounded text-[10px] font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
                     {h.severityAssessment?.overallVisualStatus || "OK"}
                   </span>
                 </div>

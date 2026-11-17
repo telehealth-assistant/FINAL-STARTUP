@@ -5,9 +5,9 @@ function StatusCard() {
 
   if (!activeBatch) {
     return (
-      <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 shadow-sm relative overflow-hidden">
-        <h2 className="text-xl font-extrabold text-[#101513] mb-4 tracking-tight">Current System Status</h2>
-        <p className="text-[#4E5B55] text-xs font-medium">No active batch selected.</p>
+      <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 shadow-sm relative overflow-hidden">
+        <h2 className="text-xl font-extrabold text-[#0F172A] mb-4 tracking-tight">Current System Status</h2>
+        <p className="text-[#64748B] text-xs font-medium">No active batch selected.</p>
       </div>
     );
   }
@@ -21,14 +21,14 @@ function StatusCard() {
 
   const statusBadgeStyle =
     status === "VERIFIED FRESH"
-      ? "bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/30"
+      ? "bg-[#EFF6FF] text-[#2563EB] border border-[#2563EB]/30"
       : status === "MONITOR"
       ? "bg-[#FEF3C7] text-[#92400E] border border-[#D97706]/30"
       : "bg-[#FEE2E2] text-[#991B1B] border border-[#DC2626]/30";
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 shadow-sm space-y-4 relative overflow-hidden">
-      <h2 className="text-xl font-extrabold text-[#101513] tracking-tight">Current Batch Status</h2>
+    <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 shadow-sm space-y-4 relative overflow-hidden">
+      <h2 className="text-xl font-extrabold text-[#0F172A] tracking-tight">Current Batch Status</h2>
 
       <div className={`rounded-xl p-4 ${statusBadgeStyle}`}>
         <div className="text-xs uppercase tracking-wider font-bold opacity-80">Overall Batch Status</div>
@@ -37,29 +37,29 @@ function StatusCard() {
 
       <div className="space-y-2 text-xs">
         <div className="flex justify-between items-center py-1.5 border-b border-[#E8EEE7]">
-          <span className="text-[#78837D] font-semibold">Risk Level</span>
-          <span className="font-bold text-[#101513]">{riskLevel}</span>
+          <span className="text-[#64748B] font-semibold">Risk Level</span>
+          <span className="font-bold text-[#0F172A]">{riskLevel}</span>
         </div>
 
         <div className="flex justify-between items-center py-1.5 border-b border-[#E8EEE7]">
-          <span className="text-[#78837D] font-semibold">Freshness Score</span>
-          <span className="font-extrabold text-[#063C2F] text-sm">
+          <span className="text-[#64748B] font-semibold">Freshness Score</span>
+          <span className="font-extrabold text-[#2563EB] text-sm">
             {assessment.freshnessScore ?? "N/A"}
           </span>
         </div>
 
         <div className="flex justify-between items-center py-1.5 border-b border-[#E8EEE7]">
-          <span className="text-[#78837D] font-semibold">Spoilage Risk</span>
+          <span className="text-[#64748B] font-semibold">Spoilage Risk</span>
           <span className="font-bold text-[#D97706] text-sm">
             {assessment.spoilageRisk ?? "N/A"}%
           </span>
         </div>
 
         <div className="flex justify-between items-center py-1.5 border-b border-[#E8EEE7]">
-          <span className="text-[#78837D] font-semibold">Suspicious Pattern</span>
+          <span className="text-[#64748B] font-semibold">Suspicious Pattern</span>
           <span
             className={
-              suspicious ? "text-[#DC2626] font-bold" : "text-[#063C2F] font-bold"
+              suspicious ? "text-[#DC2626] font-bold" : "text-[#2563EB] font-bold"
             }
           >
             {suspicious ? "Flagged" : "Not Detected"}
@@ -67,15 +67,15 @@ function StatusCard() {
         </div>
 
         <div className="flex justify-between items-center py-1.5 border-b border-[#E8EEE7]">
-          <span className="text-[#78837D] font-semibold">Storage Condition</span>
-          <span className="font-bold text-[#101513]">
+          <span className="text-[#64748B] font-semibold">Storage Condition</span>
+          <span className="font-bold text-[#0F172A]">
             {activeBatch.latestSensors?.storageCondition || "--"}
           </span>
         </div>
 
         <div className="flex justify-between items-center py-1.5">
-          <span className="text-[#78837D] font-semibold">Last Update</span>
-          <span className="font-medium text-[#4E5B55]">
+          <span className="text-[#64748B] font-semibold">Last Update</span>
+          <span className="font-medium text-[#64748B]">
             {lastUpdated ? new Date(lastUpdated).toLocaleString() : "--"}
           </span>
         </div>

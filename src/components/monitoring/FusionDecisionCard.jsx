@@ -218,47 +218,47 @@ export default function FusionDecisionCard() {
   };
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 md:p-8 space-y-6 shadow-sm relative overflow-hidden">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs relative overflow-hidden">
       {/* Header Bar */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#DCE4DE] pb-4">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-4">
         <div>
           <div className="flex items-center gap-3 flex-wrap">
-            <h3 className="text-2xl font-extrabold text-[#101513] tracking-tight">
+            <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight">
               Multi-Modal Fusion & Explainable Freshness Engine
             </h3>
-            <span className="px-3 py-1 rounded-md text-xs font-bold uppercase bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/20">
+            <span className="px-3 py-1 rounded-md text-xs font-bold uppercase bg-blue-50 text-blue-700 border border-blue-200">
               STEP 7 ENGINE
             </span>
           </div>
-          <p className="text-xs text-[#4E5B55] mt-1 font-medium">
-            Real-time weighted multi-signal decision support engine (Batch: <span className="font-bold text-[#101513]">{batchId}</span> | Node: <span className="font-bold text-[#101513]">{selectedNodeId}</span>)
+          <p className="text-xs text-slate-500 mt-1 font-medium">
+            Real-time weighted multi-signal decision support engine (Batch: <span className="font-bold text-slate-900">{batchId}</span> | Node: <span className="font-bold text-slate-900">{selectedNodeId}</span>)
           </p>
         </div>
 
         {/* Confidence Badge */}
-        <div className="flex items-center gap-3 bg-[#F7F8F3] p-2.5 rounded-xl border border-[#DCE4DE]">
+        <div className="flex items-center gap-3 bg-slate-50 p-2.5 rounded-xl border border-slate-200">
           <div className="text-right">
-            <div className="text-[10px] uppercase font-bold text-[#78837D]">Fusion Confidence</div>
-            <div className="text-base font-extrabold text-[#101513]">
+            <div className="text-[10px] uppercase font-bold text-slate-500">Fusion Confidence</div>
+            <div className="text-base font-extrabold text-slate-900">
               {(confidence.overallConfidence * 100).toFixed(1)}%
-              <span className={`ml-1 text-xs font-bold ${confidence.rating === 'HIGH' ? 'text-[#063C2F]' : confidence.rating === 'MODERATE' ? 'text-[#D97706]' : 'text-[#DC2626]'}`}>
+              <span className={`ml-1 text-xs font-bold ${confidence.rating === 'HIGH' ? 'text-emerald-600' : confidence.rating === 'MODERATE' ? 'text-amber-600' : 'text-rose-600'}`}>
                 ({confidence.rating})
               </span>
             </div>
           </div>
-          <div className="w-9 h-9 rounded-lg bg-white border border-[#DCE4DE] flex items-center justify-center text-sm font-bold">
+          <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-sm font-bold shadow-2xs">
             {confidence.rating === 'HIGH' ? '🛡️' : confidence.rating === 'MODERATE' ? '⚡' : '⚠️'}
           </div>
         </div>
       </div>
 
       {/* Demo Scenario Selector */}
-      <div className="bg-[#F7F8F3] rounded-xl p-4 border border-[#DCE4DE] space-y-3">
+      <div className="bg-slate-50 rounded-xl p-4 border border-slate-200 space-y-3">
         <div className="flex items-center justify-between">
-          <span className="text-xs font-bold uppercase text-[#78837D] tracking-wider flex items-center gap-1.5">
+          <span className="text-xs font-bold uppercase text-slate-500 tracking-wider flex items-center gap-1.5">
             <span>🧪</span> DEMO SCENARIO EVALUATOR
           </span>
-          <span className="text-xs text-[#4E5B55] font-medium">Select scenario to trigger multi-modal fusion</span>
+          <span className="text-xs text-slate-500 font-medium">Select scenario to trigger multi-modal fusion</span>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2">
           {demoScenarios.map((sc) => (
@@ -268,12 +268,12 @@ export default function FusionDecisionCard() {
               disabled={loading}
               className={`p-2.5 rounded-lg text-left border transition-all cursor-pointer ${
                 activeScenario === sc.id
-                  ? "bg-[#063C2F] text-white border-[#063C2F] shadow-sm"
-                  : "bg-white text-[#101513] border-[#DCE4DE] hover:bg-[#F1F4EE]"
+                  ? "bg-blue-600 text-white border-blue-600 shadow-xs"
+                  : "bg-white text-slate-800 border-slate-200 hover:bg-slate-100"
               }`}
             >
               <div className="text-xs font-bold truncate">{sc.label}</div>
-              <div className={`text-[10px] truncate ${activeScenario === sc.id ? "text-white/80" : "text-[#78837D]"}`}>
+              <div className={`text-[10px] truncate ${activeScenario === sc.id ? "text-white/80" : "text-slate-500"}`}>
                 {sc.desc}
               </div>
             </button>
@@ -282,13 +282,13 @@ export default function FusionDecisionCard() {
       </div>
 
       {/* Navigation Tabs */}
-      <div className="flex items-center gap-2 border-b border-[#DCE4DE] pb-2 overflow-x-auto">
+      <div className="flex items-center gap-2 border-b border-slate-200 pb-2 overflow-x-auto">
         <button
           onClick={() => setActiveTab("OVERVIEW")}
           className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
             activeTab === "OVERVIEW"
-              ? "bg-[#063C2F] text-white shadow-sm"
-              : "text-[#4E5B55] hover:text-[#101513] hover:bg-[#F1F4EE]"
+              ? "bg-blue-600 text-white shadow-xs"
+              : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
           }`}
         >
           📊 Condition & Freshness Overview
@@ -297,8 +297,8 @@ export default function FusionDecisionCard() {
           onClick={() => setActiveTab("EVIDENCE")}
           className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
             activeTab === "EVIDENCE"
-              ? "bg-[#063C2F] text-white shadow-sm"
-              : "text-[#4E5B55] hover:text-[#101513] hover:bg-[#F1F4EE]"
+              ? "bg-blue-600 text-white shadow-xs"
+              : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
           }`}
         >
           🔍 Evidence & Explainability
@@ -307,8 +307,8 @@ export default function FusionDecisionCard() {
           onClick={() => setActiveTab("TRACE")}
           className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
             activeTab === "TRACE"
-              ? "bg-[#063C2F] text-white shadow-sm"
-              : "text-[#4E5B55] hover:text-[#101513] hover:bg-[#F1F4EE]"
+              ? "bg-blue-600 text-white shadow-xs"
+              : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
           }`}
         >
           ⚙️ Decision Trace Inspector
@@ -317,8 +317,8 @@ export default function FusionDecisionCard() {
           onClick={() => setActiveTab("PASSPORT")}
           className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
             activeTab === "PASSPORT"
-              ? "bg-[#063C2F] text-white shadow-sm"
-              : "text-[#4E5B55] hover:text-[#101513] hover:bg-[#F1F4EE]"
+              ? "bg-blue-600 text-white shadow-xs"
+              : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
           }`}
         >
           📦 Digital Passport Summary
@@ -329,45 +329,45 @@ export default function FusionDecisionCard() {
       {activeTab === "OVERVIEW" && (
         <div className="space-y-6">
           {/* Main Status Banner */}
-          <div className={`bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/30 p-5 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4`}>
+          <div className="bg-blue-50 text-blue-900 border border-blue-200 p-5 rounded-xl flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest bg-[#063C2F] px-2.5 py-1 rounded text-white">
+              <span className="text-[10px] font-bold uppercase tracking-widest bg-blue-600 px-2.5 py-1 rounded text-white">
                 EVALUATION RESULT
               </span>
-              <h4 className="text-2xl font-extrabold mt-2 tracking-tight text-[#063C2F]">{statusBadge.text}</h4>
-              <p className="text-xs mt-0.5 font-medium text-[#063C2F]">{statusBadge.desc}</p>
+              <h4 className="text-2xl font-extrabold mt-2 tracking-tight text-blue-950">{statusBadge.text}</h4>
+              <p className="text-xs mt-0.5 font-medium text-blue-800">{statusBadge.desc}</p>
             </div>
-            <div className="bg-white px-5 py-3 rounded-xl border border-[#DCE4DE] text-center shadow-xs">
-              <div className="text-[10px] uppercase font-bold text-[#78837D]">Composite Risk Score</div>
-              <div className="text-3xl font-extrabold text-[#101513]">{overallRiskScore} <span className="text-xs font-semibold text-[#78837D]">/ 100</span></div>
+            <div className="bg-white px-5 py-3 rounded-xl border border-slate-200 text-center shadow-xs">
+              <div className="text-[10px] uppercase font-bold text-slate-500">Composite Risk Score</div>
+              <div className="text-3xl font-extrabold text-slate-900">{overallRiskScore} <span className="text-xs font-semibold text-slate-500">/ 100</span></div>
             </div>
           </div>
 
           {/* Freshness Index & Estimated Shelf-Life Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* Freshness Card */}
-            <div className="bg-[#F7F8F3] p-5 rounded-xl border border-[#DCE4DE] space-y-4">
+            <div className="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-bold text-[#78837D] uppercase tracking-wider">Prototype Freshness Index</div>
-                  <div className="text-3xl font-extrabold text-[#101513] mt-1">
-                    {freshnessIndex.score} <span className="text-xs font-semibold text-[#78837D]">/ 100</span>
+                  <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Prototype Freshness Index</div>
+                  <div className="text-3xl font-extrabold text-slate-900 mt-1">
+                    {freshnessIndex.score} <span className="text-xs font-semibold text-slate-500">/ 100</span>
                   </div>
                 </div>
-                <div className="px-3 py-1 rounded-md text-xs font-bold border bg-[#DDF2E8] text-[#063C2F] border-[#16805F]/20">
+                <div className="px-3 py-1 rounded-md text-xs font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
                   {freshnessIndex.rating}
                 </div>
               </div>
 
               {/* Progress Bar */}
               <div className="space-y-1">
-                <div className="w-full h-3 bg-[#E8EEE7] rounded-full overflow-hidden p-0.5 border border-[#DCE4DE]">
+                <div className="w-full h-3 bg-slate-200 rounded-full overflow-hidden p-0.5 border border-slate-300">
                   <div
-                    className="h-full rounded-full bg-[#063C2F] transition-all duration-500"
+                    className="h-full rounded-full bg-emerald-600 transition-all duration-500"
                     style={{ width: `${freshnessIndex.score}%` }}
                   ></div>
                 </div>
-                <div className="flex justify-between text-[10px] text-[#78837D] font-semibold">
+                <div className="flex justify-between text-[10px] text-slate-500 font-semibold">
                   <span>0 (CRITICAL)</span>
                   <span>50 (FAIR)</span>
                   <span>100 (EXCELLENT)</span>
@@ -376,25 +376,25 @@ export default function FusionDecisionCard() {
             </div>
 
             {/* Shelf-Life Card */}
-            <div className="bg-[#F7F8F3] p-5 rounded-xl border border-[#DCE4DE] space-y-4">
+            <div className="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-xs font-bold text-[#78837D] uppercase tracking-wider">Estimated Shelf Life</div>
-                  <div className="text-3xl font-extrabold text-[#101513] mt-1">
-                    {estimatedShelfLife.remainingDays} <span className="text-xs font-semibold text-[#78837D]">Days</span>
+                  <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Estimated Shelf Life</div>
+                  <div className="text-3xl font-extrabold text-slate-900 mt-1">
+                    {estimatedShelfLife.remainingDays} <span className="text-xs font-semibold text-slate-500">Days</span>
                   </div>
                 </div>
                 <div className="text-right">
-                  <span className="text-[10px] text-[#92400E] font-bold bg-[#FEF3C7] px-2.5 py-1 rounded border border-[#D97706]/20">
+                  <span className="text-[10px] text-amber-800 font-bold bg-amber-50 px-2.5 py-1 rounded border border-amber-200">
                     NON-GUARANTEED ESTIMATE
                   </span>
-                  <div className="text-xs text-[#4E5B55] font-semibold mt-1">
+                  <div className="text-xs text-slate-500 font-semibold mt-1">
                     Range: {estimatedShelfLife.minDays} - {estimatedShelfLife.maxDays} days
                   </div>
                 </div>
               </div>
 
-              <div className="text-xs text-[#4E5B55] bg-white p-3 rounded-lg border border-[#DCE4DE] font-medium leading-relaxed">
+              <div className="text-xs text-slate-600 bg-white p-3 rounded-lg border border-slate-200 font-medium leading-relaxed">
                 {estimatedShelfLife.disclaimer}
               </div>
             </div>
@@ -403,85 +403,85 @@ export default function FusionDecisionCard() {
           {/* Component Risk Breakdown (0-100) */}
           <div className="space-y-3">
             <div className="flex items-center justify-between">
-              <h4 className="text-xs font-extrabold text-[#101513] uppercase tracking-wider">
+              <h4 className="text-xs font-extrabold text-slate-900 uppercase tracking-wider">
                 Multi-Modal Component Risk Breakdown
               </h4>
-              <span className="text-xs text-[#78837D] font-medium">Sum of Weighted Signals + Cross-Interactions</span>
+              <span className="text-xs text-slate-500 font-medium">Sum of Weighted Signals + Cross-Interactions</span>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               {/* Sensor Risk Card */}
-              <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-3">
+              <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="text-base">🌡️</span>
                     <div>
-                      <div className="text-xs font-extrabold text-[#101513]">Sensor Risk</div>
-                      <div className="text-[10px] text-[#78837D] font-semibold">Weight: 40%</div>
+                      <div className="text-xs font-extrabold text-slate-900">Sensor Risk</div>
+                      <div className="text-[10px] text-slate-500 font-semibold">Weight: 40%</div>
                     </div>
                   </div>
-                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-[#101513] border-[#DCE4DE]">
+                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-slate-800 border-slate-200">
                     {componentRisks.sensorRisk.score} / 100
                   </span>
                 </div>
-                <div className="w-full h-2 bg-[#E8EEE7] rounded-full overflow-hidden">
+                <div className="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
                   <div
-                    className="h-full bg-[#063C2F]"
+                    className="h-full bg-blue-600"
                     style={{ width: `${componentRisks.sensorRisk.score}%` }}
                   ></div>
                 </div>
-                <div className="text-xs text-[#4E5B55] font-semibold bg-white p-2 rounded-lg border border-[#DCE4DE]">
-                  Rating: <span className="font-bold text-[#101513]">{componentRisks.sensorRisk.rating}</span> | Conf: {(componentRisks.sensorRisk.confidence * 100).toFixed(0)}%
+                <div className="text-xs text-slate-600 font-semibold bg-white p-2 rounded-lg border border-slate-200">
+                  Rating: <span className="font-bold text-slate-900">{componentRisks.sensorRisk.rating}</span> | Conf: {(componentRisks.sensorRisk.confidence * 100).toFixed(0)}%
                 </div>
               </div>
 
               {/* Route Risk Card */}
-              <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-3">
+              <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="text-base">🚛</span>
                     <div>
-                      <div className="text-xs font-extrabold text-[#101513]">Route Risk</div>
-                      <div className="text-[10px] text-[#78837D] font-semibold">Weight: 25%</div>
+                      <div className="text-xs font-extrabold text-slate-900">Route Risk</div>
+                      <div className="text-[10px] text-slate-500 font-semibold">Weight: 25%</div>
                     </div>
                   </div>
-                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-[#101513] border-[#DCE4DE]">
+                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-slate-800 border-slate-200">
                     {componentRisks.routeRisk.score} / 100
                   </span>
                 </div>
-                <div className="w-full h-2 bg-[#E8EEE7] rounded-full overflow-hidden">
+                <div className="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
                   <div
-                    className="h-full bg-[#063C2F]"
+                    className="h-full bg-blue-600"
                     style={{ width: `${componentRisks.routeRisk.score}%` }}
                   ></div>
                 </div>
-                <div className="text-xs text-[#4E5B55] font-semibold bg-white p-2 rounded-lg border border-[#DCE4DE]">
-                  Rating: <span className="font-bold text-[#101513]">{componentRisks.routeRisk.rating}</span> | Conf: {(componentRisks.routeRisk.confidence * 100).toFixed(0)}%
+                <div className="text-xs text-slate-600 font-semibold bg-white p-2 rounded-lg border border-slate-200">
+                  Rating: <span className="font-bold text-slate-900">{componentRisks.routeRisk.rating}</span> | Conf: {(componentRisks.routeRisk.confidence * 100).toFixed(0)}%
                 </div>
               </div>
 
               {/* Visual Risk Card */}
-              <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-3">
+              <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
                     <span className="text-base">📷</span>
                     <div>
-                      <div className="text-xs font-extrabold text-[#101513]">Visual Risk</div>
-                      <div className="text-[10px] text-[#78837D] font-semibold">Weight: 35%</div>
+                      <div className="text-xs font-extrabold text-slate-900">Visual Risk</div>
+                      <div className="text-[10px] text-slate-500 font-semibold">Weight: 35%</div>
                     </div>
                   </div>
-                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-[#101513] border-[#DCE4DE]">
+                  <span className="px-2.5 py-1 rounded-md text-xs font-bold border bg-white text-slate-800 border-slate-200">
                     {componentRisks.visualRisk.score} / 100
                   </span>
                 </div>
-                <div className="w-full h-2 bg-[#E8EEE7] rounded-full overflow-hidden">
+                <div className="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
                   <div
-                    className="h-full bg-[#063C2F]"
+                    className="h-full bg-blue-600"
                     style={{ width: `${componentRisks.visualRisk.score}%` }}
                   ></div>
                 </div>
-                <div className="text-xs text-[#4E5B55] font-semibold bg-white p-2 rounded-lg border border-[#DCE4DE]">
-                  Rating: <span className="font-bold text-[#101513]">{componentRisks.visualRisk.rating}</span> | Conf: {(componentRisks.visualRisk.confidence * 100).toFixed(0)}%
+                <div className="text-xs text-slate-600 font-semibold bg-white p-2 rounded-lg border border-slate-200">
+                  Rating: <span className="font-bold text-slate-900">{componentRisks.visualRisk.rating}</span> | Conf: {(componentRisks.visualRisk.confidence * 100).toFixed(0)}%
                 </div>
               </div>
             </div>
@@ -493,24 +493,24 @@ export default function FusionDecisionCard() {
       {activeTab === "EVIDENCE" && explanation && (
         <div className="space-y-6">
           {/* Action Summary */}
-          <div className="bg-[#F7F8F3] p-5 rounded-xl border border-[#DCE4DE] space-y-2">
-            <span className="text-[10px] font-bold uppercase tracking-widest text-[#063C2F]">
+          <div className="bg-slate-50 p-5 rounded-xl border border-slate-200 space-y-2">
+            <span className="text-[10px] font-bold uppercase tracking-widest text-blue-600">
               SYNTHESIZED EXPLANATION
             </span>
-            <h4 className="text-xl font-extrabold text-[#101513] tracking-tight">{explanation.summaryText}</h4>
-            <div className="text-xs text-[#101513] bg-white p-3 rounded-lg border border-[#DCE4DE] font-semibold">
+            <h4 className="text-xl font-extrabold text-slate-900 tracking-tight">{explanation.summaryText}</h4>
+            <div className="text-xs text-slate-800 bg-white p-3 rounded-lg border border-slate-200 font-semibold">
               💡 Actionable Driver: {explanation.actionableDriver}
             </div>
           </div>
 
           {/* Primary Action Recommendation */}
-          <div className="bg-[#DDF2E8] border border-[#16805F]/30 p-4 rounded-xl flex items-start gap-3">
+          <div className="bg-emerald-50 border border-emerald-200 p-4 rounded-xl flex items-start gap-3">
             <div className="text-xl">📋</div>
             <div>
-              <div className="text-xs font-extrabold text-[#063C2F] uppercase tracking-wider">
+              <div className="text-xs font-extrabold text-emerald-800 uppercase tracking-wider">
                 Recommended Operator Action
               </div>
-              <div className="text-sm font-bold text-[#063C2F] mt-0.5">
+              <div className="text-sm font-bold text-emerald-900 mt-0.5">
                 {explanation.recommendation}
               </div>
             </div>
@@ -518,27 +518,27 @@ export default function FusionDecisionCard() {
 
           {/* Evidence Drilldown */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-3">
-              <h5 className="text-xs font-extrabold text-[#101513] uppercase tracking-wider flex items-center gap-2">
+            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
+              <h5 className="text-xs font-extrabold text-slate-900 uppercase tracking-wider flex items-center gap-2">
                 <span>📌</span> Primary Actionable Drivers
               </h5>
               <ul className="space-y-2">
                 {explanation.primaryDrivers?.map((driver, i) => (
-                  <li key={i} className="text-xs text-[#101513] font-semibold bg-white p-2.5 rounded-lg border border-[#DCE4DE] flex items-center gap-2">
-                    <span className="text-[#063C2F] font-bold">•</span> {driver}
+                  <li key={i} className="text-xs text-slate-800 font-semibold bg-white p-2.5 rounded-lg border border-slate-200 flex items-center gap-2">
+                    <span className="text-blue-600 font-bold">•</span> {driver}
                   </li>
                 ))}
               </ul>
             </div>
 
-            <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-3">
-              <h5 className="text-xs font-extrabold text-[#101513] uppercase tracking-wider flex items-center gap-2">
+            <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
+              <h5 className="text-xs font-extrabold text-slate-900 uppercase tracking-wider flex items-center gap-2">
                 <span>🔎</span> Multi-Modal Findings Log
               </h5>
               <ul className="space-y-2">
                 {explanation.evidenceStatements?.map((stmt, i) => (
-                  <li key={i} className="text-xs text-[#101513] font-semibold bg-white p-2.5 rounded-lg border border-[#DCE4DE] flex items-center gap-2">
-                    <span className="text-[#063C2F] font-bold">✓</span> {stmt}
+                  <li key={i} className="text-xs text-slate-800 font-semibold bg-white p-2.5 rounded-lg border border-slate-200 flex items-center gap-2">
+                    <span className="text-blue-600 font-bold">✓</span> {stmt}
                   </li>
                 ))}
               </ul>
@@ -550,41 +550,41 @@ export default function FusionDecisionCard() {
       {/* TAB 3: DECISION TRACE INSPECTOR */}
       {activeTab === "TRACE" && decisionTrace && (
         <div className="space-y-4">
-          <div className="flex items-center justify-between bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE]">
+          <div className="flex items-center justify-between bg-slate-50 p-4 rounded-xl border border-slate-200">
             <div>
-              <h4 className="text-xs font-extrabold uppercase tracking-wider text-[#101513]">Decision Trace Log</h4>
-              <p className="text-xs text-[#4E5B55] mt-0.5 font-medium">Machine-readable execution trace for auditability</p>
+              <h4 className="text-xs font-extrabold uppercase tracking-wider text-slate-900">Decision Trace Log</h4>
+              <p className="text-xs text-slate-500 mt-0.5 font-medium">Machine-readable execution trace for auditability</p>
             </div>
             <button
               onClick={() => setShowTraceJson(!showTraceJson)}
-              className="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#063C2F] text-white cursor-pointer"
+              className="px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white cursor-pointer shadow-xs"
             >
               {showTraceJson ? "Show Formatted Step View" : "View Raw JSON"}
             </button>
           </div>
 
           {showTraceJson ? (
-            <pre className="bg-[#F7F8F3] text-[#101513] p-4 rounded-xl text-xs overflow-x-auto max-h-96 border border-[#DCE4DE] font-semibold">
+            <pre className="bg-slate-900 text-slate-100 p-4 rounded-xl text-xs overflow-x-auto max-h-96 border border-slate-800 font-mono">
               {JSON.stringify(decisionTrace, null, 2)}
             </pre>
           ) : (
             <div className="space-y-3">
-              <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-2 text-xs font-semibold">
-                <div className="flex justify-between border-b pb-2 border-[#DCE4DE]">
-                  <span className="text-[#78837D]">Evaluation Timestamp:</span>
-                  <span className="font-bold text-[#101513]">{decisionTrace.evaluationTimestamp}</span>
+              <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2 text-xs font-semibold">
+                <div className="flex justify-between border-b pb-2 border-slate-200">
+                  <span className="text-slate-500">Evaluation Timestamp:</span>
+                  <span className="font-bold text-slate-900">{decisionTrace.evaluationTimestamp}</span>
                 </div>
-                <div className="flex justify-between border-b pb-2 border-[#DCE4DE]">
-                  <span className="text-[#78837D]">Batch ID:</span>
-                  <span className="font-bold text-[#101513]">{decisionTrace.batchId}</span>
+                <div className="flex justify-between border-b pb-2 border-slate-200">
+                  <span className="text-slate-500">Batch ID:</span>
+                  <span className="font-bold text-slate-900">{decisionTrace.batchId}</span>
                 </div>
-                <div className="flex justify-between border-b pb-2 border-[#DCE4DE]">
-                  <span className="text-[#78837D]">Fusion Base Weights:</span>
-                  <span className="font-bold text-[#101513]">Sensor: 0.40 | Route: 0.25 | Vision: 0.35</span>
+                <div className="flex justify-between border-b pb-2 border-slate-200">
+                  <span className="text-slate-500">Fusion Base Weights:</span>
+                  <span className="font-bold text-slate-900">Sensor: 0.40 | Route: 0.25 | Vision: 0.35</span>
                 </div>
-                <div className="flex justify-between border-b pb-2 border-[#DCE4DE]">
-                  <span className="text-[#78837D]">Final Risk Score:</span>
-                  <span className="font-bold text-[#DC2626]">{decisionTrace.finalRiskScore} / 100</span>
+                <div className="flex justify-between border-b pb-2 border-slate-200">
+                  <span className="text-slate-500">Final Risk Score:</span>
+                  <span className="font-bold text-rose-600">{decisionTrace.finalRiskScore} / 100</span>
                 </div>
               </div>
             </div>
@@ -595,44 +595,44 @@ export default function FusionDecisionCard() {
       {/* TAB 4: DIGITAL PASSPORT SUMMARY */}
       {activeTab === "PASSPORT" && passportSummary && (
         <div className="space-y-4">
-          <div className="bg-[#F7F8F3] p-5 rounded-xl space-y-2 border border-[#DCE4DE]">
+          <div className="bg-slate-50 p-5 rounded-xl space-y-2 border border-slate-200">
             <div className="flex items-center justify-between">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#063C2F]">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-blue-600">
                 STEP 8 PASSPORT READY
               </span>
-              <span className="text-xs bg-white px-2.5 py-1 rounded text-[#101513] border border-[#DCE4DE] font-bold">
+              <span className="text-xs bg-white px-2.5 py-1 rounded text-slate-800 border border-slate-200 font-bold">
                 Schema: v1.0.0
               </span>
             </div>
-            <h4 className="text-lg font-extrabold text-[#101513]">Standardized Digital Product Passport Summary</h4>
-            <p className="text-xs text-[#4E5B55] font-medium">
+            <h4 className="text-lg font-extrabold text-slate-900">Standardized Digital Product Passport Summary</h4>
+            <p className="text-xs text-slate-500 font-medium">
               Export format prepared for Step 8 QR Code and Consumer Portal integration.
             </p>
           </div>
 
-          <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] text-xs space-y-3">
-            <div className="grid grid-cols-2 gap-4 border-b pb-3 border-[#DCE4DE]">
+          <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 text-xs space-y-3">
+            <div className="grid grid-cols-2 gap-4 border-b pb-3 border-slate-200">
               <div>
-                <span className="text-[#78837D] text-[10px] font-bold block">BATCH CODE</span>
-                <span className="font-bold text-[#101513]">{passportSummary.batchId}</span>
+                <span className="text-slate-500 text-[10px] font-bold block">BATCH CODE</span>
+                <span className="font-bold text-slate-900">{passportSummary.batchId}</span>
               </div>
               <div>
-                <span className="text-[#78837D] text-[10px] font-bold block">PRODUCE ITEM</span>
-                <span className="font-bold text-[#101513]">{passportSummary.produceType}</span>
+                <span className="text-slate-500 text-[10px] font-bold block">PRODUCE ITEM</span>
+                <span className="font-bold text-slate-900">{passportSummary.produceType}</span>
               </div>
               <div>
-                <span className="text-[#78837D] text-[10px] font-bold block">ORIGIN NODE</span>
-                <span className="font-bold text-[#101513]">{passportSummary.originNode}</span>
+                <span className="text-slate-500 text-[10px] font-bold block">ORIGIN NODE</span>
+                <span className="font-bold text-slate-900">{passportSummary.originNode}</span>
               </div>
               <div>
-                <span className="text-[#78837D] text-[10px] font-bold block">VERIFIED FRESHNESS</span>
-                <span className="font-bold text-[#063C2F]">{passportSummary.freshnessIndex} / 100 ({passportSummary.freshnessRating})</span>
+                <span className="text-slate-500 text-[10px] font-bold block">VERIFIED FRESHNESS</span>
+                <span className="font-bold text-emerald-600">{passportSummary.freshnessIndex} / 100 ({passportSummary.freshnessRating})</span>
               </div>
             </div>
 
             <div>
-              <span className="text-[#78837D] text-[10px] font-bold block mb-1">STAKEHOLDER RECOMMENDATION</span>
-              <div className="bg-white p-3 rounded-lg border border-[#DCE4DE] text-xs text-[#101513] font-semibold leading-relaxed">
+              <span className="text-slate-500 text-[10px] font-bold block mb-1">STAKEHOLDER RECOMMENDATION</span>
+              <div className="bg-white p-3 rounded-lg border border-slate-200 text-xs text-slate-800 font-semibold leading-relaxed">
                 {passportSummary.summaryStatement}
               </div>
             </div>

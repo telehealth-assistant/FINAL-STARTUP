@@ -7,10 +7,10 @@ export default function ProtectedRoute({ children, allowedRoles }) {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-900 text-white flex items-center justify-center p-4 font-mono text-xs">
+      <div className="min-h-screen bg-slate-50 text-slate-900 flex items-center justify-center p-4 font-mono text-xs">
         <div className="flex items-center gap-3">
-          <div className="w-5 h-5 border-2 border-emerald-400 border-t-transparent rounded-full animate-spin"></div>
-          <span>Verifying TraceFresh Session...</span>
+          <div className="w-5 h-5 border-2 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
+          <span className="font-medium text-slate-600">Verifying TraceFresh Session...</span>
         </div>
       </div>
     );
@@ -31,7 +31,7 @@ export default function ProtectedRoute({ children, allowedRoles }) {
           </p>
           <button
             onClick={() => window.history.back()}
-            className="px-4 py-2 bg-slate-900 text-white text-xs font-bold rounded-xl"
+            className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
           >
             Go Back
           </button>

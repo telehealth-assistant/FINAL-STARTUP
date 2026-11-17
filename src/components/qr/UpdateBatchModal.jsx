@@ -70,15 +70,15 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
   const expectedFreshClass = `fresh${batch.fruitType}`;
 
   return (
-    <div className="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4 backdrop-blur-md">
-      <div className="bg-slate-900 rounded-3xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto border border-slate-800 text-slate-100">
+    <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4 backdrop-blur-sm">
+      <div className="bg-white rounded-3xl shadow-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto border border-slate-200 text-slate-900">
         <div className="p-6 md:p-8 space-y-6">
-          <div className="flex items-start justify-between gap-4 border-b pb-4 border-slate-800">
+          <div className="flex items-start justify-between gap-4 border-b pb-4 border-slate-100">
             <div>
-              <h2 className="text-3xl font-black text-slate-100 tracking-tight">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                 Ingest New Batch Scan
               </h2>
-              <p className="text-slate-300 text-sm mt-1">
+              <p className="text-slate-500 text-sm mt-1">
                 Submit fresh sensor and visual scan inputs. TraceFresh AI will
                 automatically assess freshness, spoilage risk, and advisory status.
               </p>
@@ -86,18 +86,18 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
 
             <button
               onClick={onClose}
-              className="bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold rounded-xl px-4 py-2 text-xs border border-slate-700 transition cursor-pointer"
+              className="bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl px-4 py-2 text-xs border border-slate-200 transition cursor-pointer"
             >
               Close
             </button>
           </div>
 
-          <div className="bg-slate-950/80 rounded-2xl p-4 border border-slate-800">
-            <p className="text-slate-900 font-semibold">{batch.displayName}</p>
-            <p className="text-slate-500 text-sm">Batch ID: {batch.batchId}</p>
-            <p className="text-slate-500 text-sm mt-1">
+          <div className="bg-slate-50 rounded-2xl p-4 border border-slate-200">
+            <p className="text-slate-900 font-bold text-base">{batch.displayName}</p>
+            <p className="text-slate-500 text-xs mt-0.5">Batch ID: <span className="font-mono font-bold text-slate-700">{batch.batchId}</span></p>
+            <p className="text-slate-500 text-xs mt-1">
               Expected fresh visual class:{" "}
-              <span className="font-semibold text-slate-700">
+              <span className="font-semibold text-blue-600">
                 {expectedFreshClass}
               </span>
             </p>
@@ -160,11 +160,11 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
               />
             </div>
 
-            <div className="bg-blue-50 border border-blue-100 rounded-2xl p-5">
-              <h3 className="text-lg font-semibold text-slate-900 mb-2">
+            <div className="bg-blue-50/70 border border-blue-200/60 rounded-2xl p-5">
+              <h3 className="text-sm font-bold text-slate-900 mb-1.5">
                 What TraceFresh AI will calculate automatically
               </h3>
-              <ul className="text-slate-700 text-sm md:text-base leading-7 list-disc pl-5">
+              <ul className="text-slate-600 text-xs leading-relaxed list-disc pl-5 space-y-0.5">
                 <li>Freshness score</li>
                 <li>Shelf life estimate</li>
                 <li>Spoilage risk percentage</li>
@@ -175,7 +175,7 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
             </div>
 
             {errorMsg && (
-              <div className="bg-red-50 border border-red-200 text-red-700 rounded-2xl p-4">
+              <div className="bg-rose-50 border border-rose-200 text-rose-700 rounded-2xl p-4 text-xs font-semibold">
                 {errorMsg}
               </div>
             )}
@@ -184,7 +184,7 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
               <button
                 type="button"
                 onClick={onClose}
-                className="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 font-medium"
+                className="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs border border-slate-200 transition cursor-pointer"
               >
                 Cancel
               </button>
@@ -192,7 +192,7 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
               <button
                 type="submit"
                 disabled={saving}
-                className="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-medium disabled:opacity-60"
+                className="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-sm disabled:opacity-60 transition cursor-pointer"
               >
                 {saving ? "Ingesting..." : "Run TraceFresh Scan"}
               </button>
@@ -206,12 +206,12 @@ const UpdateBatchModal = ({ batch, isOpen, onClose, onBatchUpdated }) => {
 
 const Input = ({ label, ...props }) => (
   <div>
-    <label className="block text-sm font-medium text-slate-700 mb-2">
+    <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">
       {label}
     </label>
     <input
       {...props}
-      className="w-full border border-slate-200 rounded-2xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+      className="w-full border border-slate-200 bg-slate-50 text-slate-900 rounded-xl px-4 py-2.5 text-xs outline-none focus:bg-white focus:border-blue-500 transition-colors"
     />
   </div>
 );

@@ -27,37 +27,37 @@ function DeviceHealthCard({ nodeId = "TF-NODE-01" }) {
   const getStatusBadge = (status) => {
     switch (status) {
       case "ONLINE":
-        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#E4F5EC] text-[#064C3B] border border-[#C3E9D5]">● ONLINE</span>;
+        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">● ONLINE</span>;
       case "SIMULATED":
-        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#FAFBF8] text-[#064C3B] border border-[#DDE4DF]">● SIMULATED</span>;
+        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700 border border-slate-200">● SIMULATED</span>;
       case "STALE":
-        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEF3C7] text-[#92400E] border border-[#FDE68A]">● STALE</span>;
+        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">● STALE</span>;
       case "ERROR":
-        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#FEE2E2] text-[#991B1B] border border-[#FCA5A5]">● ERROR</span>;
+        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200">● ERROR</span>;
       default:
-        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-[#F4F7F4] text-[#111715] border border-[#DDE4DF]">● OFFLINE</span>;
+        return <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-600 border border-slate-200">● OFFLINE</span>;
     }
   };
 
   return (
     <div
       className={`bg-white rounded-2xl p-5 border shadow-xs transition-all duration-200 relative overflow-hidden ${
-        isSelected ? "ring-2 ring-[#064C3B] border-[#064C3B]" : "border-[#DDE4DF] hover:border-[#C3E9D5]"
+        isSelected ? "ring-2 ring-blue-500 border-blue-500" : "border-slate-200 hover:border-slate-300"
       }`}
     >
       <div className="flex items-start justify-between mb-4 relative z-10">
         <div>
           <div className="flex items-center gap-2">
-            <span className="text-xs font-extrabold bg-[#FAFBF8] text-[#064C3B] px-2.5 py-1 rounded-md border border-[#DDE4DF]">
+            <span className="text-xs font-extrabold bg-blue-50 text-blue-700 px-2.5 py-1 rounded-md border border-blue-200">
               {node.nodeId}
             </span>
             <span className={`text-xs font-bold px-2.5 py-1 rounded-md border ${
-              isHardware ? "bg-[#E4F5EC] text-[#064C3B] border-[#C3E9D5]" : "bg-[#FAFBF8] text-[#111715] border-[#DDE4DF]"
+              isHardware ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-slate-100 text-slate-700 border-slate-200"
             }`}>
               {isHardware ? "📡 HARDWARE" : "SIMULATED"}
             </span>
           </div>
-          <h3 className="text-lg font-extrabold text-[#111715] mt-2.5">
+          <h3 className="text-lg font-extrabold text-slate-900 mt-2.5">
             {node.name || `TraceFresh Node ${nodeId}`}
           </h3>
         </div>
@@ -67,7 +67,7 @@ function DeviceHealthCard({ nodeId = "TF-NODE-01" }) {
           <button
             onClick={() => setSelectedNodeId(nodeId)}
             className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
-              isSelected ? "bg-[#064C3B] text-white shadow-xs" : "bg-[#FAFBF8] text-[#111715] border border-[#DDE4DF] hover:bg-[#F4F7F4]"
+              isSelected ? "bg-blue-600 text-white shadow-xs" : "bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200"
             }`}
           >
             {isSelected ? "✓ Active Node" : "Select Node"}
@@ -76,39 +76,39 @@ function DeviceHealthCard({ nodeId = "TF-NODE-01" }) {
       </div>
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 my-4 relative z-10">
-        <div className="bg-[#FAFBF8] p-3 rounded-xl border border-[#DDE4DF]">
-          <p className="text-[10px] font-bold uppercase text-[#111715]">Last Sync</p>
-          <p className="text-sm font-bold text-[#111715] mt-1">{lastSeen}</p>
+        <div className="bg-slate-50 p-3 rounded-xl border border-slate-200">
+          <p className="text-[10px] font-bold uppercase text-slate-400">Last Sync</p>
+          <p className="text-sm font-bold text-slate-900 mt-1">{lastSeen}</p>
         </div>
 
-        <div className="bg-[#FAFBF8] p-3 rounded-xl border border-[#DDE4DF]">
-          <p className="text-[10px] font-bold uppercase text-[#111715]">Firmware</p>
-          <p className="text-sm font-bold text-[#111715] mt-1">{firmware}</p>
+        <div className="bg-slate-50 p-3 rounded-xl border border-slate-200">
+          <p className="text-[10px] font-bold uppercase text-slate-400">Firmware</p>
+          <p className="text-sm font-bold text-slate-900 mt-1">{firmware}</p>
         </div>
 
-        <div className="bg-[#FAFBF8] p-3 rounded-xl border border-[#DDE4DF]">
-          <p className="text-[10px] font-bold uppercase text-[#111715]">Wi-Fi RSSI</p>
-          <p className="text-sm font-bold text-[#064C3B] mt-1">
+        <div className="bg-slate-50 p-3 rounded-xl border border-slate-200">
+          <p className="text-[10px] font-bold uppercase text-slate-400">Wi-Fi RSSI</p>
+          <p className="text-sm font-bold text-blue-600 mt-1">
             {signal != null ? `${signal} dBm` : "N/A"}
           </p>
         </div>
 
-        <div className="bg-[#FAFBF8] p-3 rounded-xl border border-[#DDE4DF]">
-          <p className="text-[10px] font-bold uppercase text-[#111715]">Battery</p>
-          <p className="text-sm font-bold text-[#064C3B] mt-1">
+        <div className="bg-slate-50 p-3 rounded-xl border border-slate-200">
+          <p className="text-[10px] font-bold uppercase text-slate-400">Battery</p>
+          <p className="text-sm font-bold text-emerald-600 mt-1">
             {battery != null ? `${battery}%` : "N/A"}
           </p>
         </div>
       </div>
 
-      <div className="border-t border-[#DDE4DF] pt-3 flex items-center justify-between text-xs relative z-10">
+      <div className="border-t border-slate-100 pt-3 flex items-center justify-between text-xs relative z-10">
         <div className="flex items-center gap-2 font-medium">
-          <span className="text-[#111715] font-bold">Sensors:</span>
-          <span className="font-extrabold text-[#064C3B]">{healthyCount} / {totalSensors} Healthy</span>
+          <span className="text-slate-600 font-bold">Sensors:</span>
+          <span className="font-extrabold text-blue-600">{healthyCount} / {totalSensors} Healthy</span>
         </div>
         <div>
-          <span className="text-[#111715] font-semibold">Shipment: </span>
-          <span className="font-extrabold text-[#111715]">{node.assignedShipmentId || "SHIP-APL-110"}</span>
+          <span className="text-slate-400 font-semibold">Shipment: </span>
+          <span className="font-extrabold text-slate-800">{node.assignedShipmentId || "SHIP-APL-110"}</span>
         </div>
       </div>
     </div>

@@ -11,8 +11,8 @@ function DigitalTwin() {
   ];
 
   return (
-    <div className="bg-white border border-[#DDE4DF] rounded-2xl p-6 shadow-xs">
-      <h2 className="text-xl font-extrabold text-[#111715] mb-4 tracking-tight">
+    <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 shadow-xs">
+      <h2 className="text-xl font-extrabold text-[#0F172A] mb-4 tracking-tight">
         Device Health Matrix
       </h2>
 
@@ -20,12 +20,12 @@ function DigitalTwin() {
         {devices.map((device) => (
           <div
             key={device}
-            className="bg-[#FAFBF8] border border-[#DDE4DF] rounded-xl p-4 text-center space-y-1"
+            className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-4 text-center space-y-1"
           >
-            <div className="font-extrabold text-[#111715] text-sm">
+            <div className="font-extrabold text-[#0F172A] text-sm">
               {device}
             </div>
-            <div className="text-xs font-extrabold text-[#064C3B]">
+            <div className="text-xs font-extrabold text-[#2563EB]">
               ● Healthy
             </div>
           </div>

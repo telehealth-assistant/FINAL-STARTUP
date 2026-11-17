@@ -69,8 +69,8 @@
       "deviationEventCount": 2
     },
     "gpsQuality": {
-      "pointsReceived": 593,
-      "validPoints": 578,
+      "pointsReceived": 641,
+      "validPoints": 626,
       "rejectedPoints": 15,
       "averageAccuracyMeters": 5.2,
       "longestGapSeconds": 35,
@@ -1906,6 +1906,438 @@
       },
       {
         "timestamp": "2026-09-06T16:54:41.488Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:10:57.123Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:10:59.124Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:01.132Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:03.122Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:05.130Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:07.128Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:09.132Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:11.128Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:13.591Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:15.585Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:17.593Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:19.594Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:21.597Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:23.600Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:25.584Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:27.584Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:29.592Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:31.586Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:33.592Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:35.585Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:37.593Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:39.591Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:41.588Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:43.590Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:45.589Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:47.585Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:49.594Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:51.584Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:53.598Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:55.598Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:57.588Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:11:59.596Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:01.594Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:03.587Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:05.588Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:07.589Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:09.592Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:11.600Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:12:29.594Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:13:29.601Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:14:29.597Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:15:29.591Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:16:29.588Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:17:29.589Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:18:29.592Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:19:29.594Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:19:44.089Z",
+        "latitude": 13.0827,
+        "longitude": 80.2707,
+        "speedKmh": 38.0,
+        "accuracyM": 5.0,
+        "nodeId": "TF-NODE-01",
+        "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-15T06:19:45.123Z",
         "latitude": 13.0827,
         "longitude": 80.2707,
         "speedKmh": 38.0,

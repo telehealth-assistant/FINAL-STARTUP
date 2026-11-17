@@ -106,21 +106,21 @@ function HardwareSensorControl() {
   };
 
   return (
-    <div className="bg-white text-[#111715] border border-[#DDE4DF] rounded-2xl p-6 shadow-xs space-y-6 relative overflow-hidden">
+    <div className="bg-white text-slate-900 border border-slate-200 rounded-2xl p-6 shadow-xs space-y-6 relative overflow-hidden">
       {/* Header & Connection / Mode Selector */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#DDE4DF] pb-4 relative z-10">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-4 relative z-10">
         <div>
           <div className="flex items-center gap-3 flex-wrap">
-            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-[#111715] flex items-center gap-2">
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 flex items-center gap-2">
               <span>🔌 Hardware Model & Interactive Sensor Controls</span>
             </h2>
-            <span className={`text-xs font-extrabold px-2.5 py-0.5 rounded-md border ${
-              isLiveMode ? "bg-[#E4F5EC] text-[#064C3B] border-[#C3E9D5]" : "bg-[#FAFBF8] text-[#064C3B] border-[#DDE4DF]"
+            <span className={`text-xs font-bold px-2.5 py-0.5 rounded-md border ${
+              isLiveMode ? "bg-emerald-50 text-emerald-700 border-emerald-200" : "bg-blue-50 text-blue-700 border-blue-200"
             }`}>
               {isLiveMode ? "📡 ONLINE MODE (Live Backend)" : "🎛️ DEMO MODE (Interactive Sliders)"}
             </span>
           </div>
-          <p className="text-xs text-[#56635D] mt-1 font-semibold">
+          <p className="text-xs text-slate-500 mt-1 font-medium">
             {isLiveMode
               ? "Running in Online Mode with real hardware sensor backend data stream."
               : "Demo Mode active: Scale slider bars up or down to dynamically adapt decision engine outputs in real time."}
@@ -129,19 +129,19 @@ function HardwareSensorControl() {
 
         <div className="flex items-center gap-3 flex-wrap">
           {/* Main Mode Switcher Toggle */}
-          <div className="flex items-center bg-[#FAFBF8] p-1 rounded-xl border border-[#DDE4DF]">
+          <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200">
             <button
               onClick={() => { if (!isLiveMode) toggleMode(); }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                isLiveMode ? "bg-[#064C3B] text-white shadow-xs" : "text-[#111715] hover:text-[#064C3B]"
+              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                isLiveMode ? "bg-blue-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               📡 Online Mode
             </button>
             <button
               onClick={() => { if (isLiveMode) toggleMode(); }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                !isLiveMode ? "bg-[#064C3B] text-white shadow-xs" : "text-[#111715] hover:text-[#064C3B]"
+              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                !isLiveMode ? "bg-blue-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               🎛️ Demo Mode
@@ -149,20 +149,20 @@ function HardwareSensorControl() {
           </div>
 
           {/* Target Node Selector */}
-          <div className="flex items-center bg-[#FAFBF8] border border-[#DDE4DF] rounded-xl p-1">
-            <span className="text-xs font-extrabold px-2 text-[#56635D]">Node:</span>
+          <div className="flex items-center bg-slate-50 border border-slate-200 rounded-xl p-1">
+            <span className="text-xs font-bold px-2 text-slate-500">Node:</span>
             <button
               onClick={() => { setTargetNode("TF-NODE-01"); setSelectedNodeId("TF-NODE-01"); }}
-              className={`px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                targetNode === "TF-NODE-01" ? "bg-[#064C3B] text-white" : "text-[#111715] hover:text-[#064C3B]"
+              className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                targetNode === "TF-NODE-01" ? "bg-blue-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               TF-NODE-01
             </button>
             <button
               onClick={() => { setTargetNode("TF-NODE-02"); setSelectedNodeId("TF-NODE-02"); }}
-              className={`px-2.5 py-1 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-                targetNode === "TF-NODE-02" ? "bg-[#064C3B] text-white" : "text-[#111715] hover:text-[#064C3B]"
+              className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all cursor-pointer ${
+                targetNode === "TF-NODE-02" ? "bg-blue-600 text-white shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
               TF-NODE-02
@@ -172,13 +172,13 @@ function HardwareSensorControl() {
           {/* Hardware Connection Toggle */}
           <button
             onClick={() => setHardwareConnected(!hardwareConnected)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-2 border transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-2 border transition-all cursor-pointer ${
               hardwareConnected
-                ? "bg-[#E4F5EC] text-[#064C3B] border-[#C3E9D5]"
-                : "bg-[#FEE2E2] text-[#991B1B] border-[#FCA5A5]"
+                ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                : "bg-rose-50 text-rose-700 border-rose-200"
             }`}
           >
-            <span className={`w-2 h-2 rounded-full ${hardwareConnected ? "bg-[#064C3B]" : "bg-[#DC2626]"}`}></span>
+            <span className={`w-2 h-2 rounded-full ${hardwareConnected ? "bg-emerald-600" : "bg-rose-600"}`}></span>
             {hardwareConnected ? "HARDWARE CONNECTED" : "HARDWARE DISCONNECTED"}
           </button>
         </div>
@@ -187,10 +187,10 @@ function HardwareSensorControl() {
       {/* Sensor Input Sliders Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 relative z-10">
         {/* Temperature Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">🌡️ Temperature (°C)</label>
-            <span className="font-extrabold text-[#D97706] text-sm">{sensorValues.temperature}°C</span>
+            <label className="font-bold text-slate-800">🌡️ Temperature (°C)</label>
+            <span className="font-black text-amber-600 text-sm">{sensorValues.temperature}°C</span>
           </div>
           <input
             type="range"
@@ -199,9 +199,9 @@ function HardwareSensorControl() {
             step="0.5"
             value={sensorValues.temperature}
             onChange={(e) => handleChange("temperature", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#064C3B]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>-10°C</span>
             <span>25°C (Threshold)</span>
             <span>50°C</span>
@@ -209,10 +209,10 @@ function HardwareSensorControl() {
         </div>
 
         {/* Humidity Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">💧 Humidity (%)</label>
-            <span className="font-extrabold text-[#064C3B] text-sm">{sensorValues.humidity}%</span>
+            <label className="font-bold text-slate-800">💧 Humidity (%)</label>
+            <span className="font-black text-blue-600 text-sm">{sensorValues.humidity}%</span>
           </div>
           <input
             type="range"
@@ -221,9 +221,9 @@ function HardwareSensorControl() {
             step="1"
             value={sensorValues.humidity}
             onChange={(e) => handleChange("humidity", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#064C3B]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>0%</span>
             <span>75% (Optimum)</span>
             <span>100%</span>
@@ -231,10 +231,10 @@ function HardwareSensorControl() {
         </div>
 
         {/* CO2 Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">☁️ CO₂ Level (ppm)</label>
-            <span className="font-extrabold text-[#064C3B] text-sm">{sensorValues.co2} ppm</span>
+            <label className="font-bold text-slate-800">☁️ CO₂ Level (ppm)</label>
+            <span className="font-black text-blue-600 text-sm">{sensorValues.co2} ppm</span>
           </div>
           <input
             type="range"
@@ -243,9 +243,9 @@ function HardwareSensorControl() {
             step="25"
             value={sensorValues.co2}
             onChange={(e) => handleChange("co2", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#064C3B]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>300 ppm</span>
             <span>1000 ppm</span>
             <span>3000 ppm</span>
@@ -253,10 +253,10 @@ function HardwareSensorControl() {
         </div>
 
         {/* VOC Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">🧪 VOC Level (ppm)</label>
-            <span className="font-extrabold text-[#064C3B] text-sm">{sensorValues.voc} ppm</span>
+            <label className="font-bold text-slate-800">🧪 VOC Level (ppm)</label>
+            <span className="font-black text-blue-600 text-sm">{sensorValues.voc} ppm</span>
           </div>
           <input
             type="range"
@@ -265,9 +265,9 @@ function HardwareSensorControl() {
             step="0.1"
             value={sensorValues.voc}
             onChange={(e) => handleChange("voc", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#064C3B]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>0 ppm</span>
             <span>3 ppm</span>
             <span>10 ppm</span>
@@ -275,10 +275,10 @@ function HardwareSensorControl() {
         </div>
 
         {/* Combustible Spoilage Gas Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">⚠️ Spoilage / Ethylene Gas (ppm)</label>
-            <span className="font-extrabold text-[#DC2626] text-sm">{sensorValues.gas} ppm</span>
+            <label className="font-bold text-slate-800">⚠️ Spoilage / Ethylene Gas (ppm)</label>
+            <span className="font-black text-rose-600 text-sm">{sensorValues.gas} ppm</span>
           </div>
           <input
             type="range"
@@ -287,9 +287,9 @@ function HardwareSensorControl() {
             step="0.05"
             value={sensorValues.gas}
             onChange={(e) => handleChange("gas", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#DC2626]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-rose-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>0 ppm</span>
             <span>1.0 ppm (Warning)</span>
             <span>5.0 ppm</span>
@@ -297,10 +297,10 @@ function HardwareSensorControl() {
         </div>
 
         {/* Battery Level Controller */}
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] space-y-2">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2">
           <div className="flex justify-between items-center text-xs">
-            <label className="font-extrabold text-[#111715]">🔋 Hardware Battery (%)</label>
-            <span className="font-extrabold text-[#064C3B] text-sm">{sensorValues.battery}%</span>
+            <label className="font-bold text-slate-800">🔋 Hardware Battery (%)</label>
+            <span className="font-black text-emerald-600 text-sm">{sensorValues.battery}%</span>
           </div>
           <input
             type="range"
@@ -309,9 +309,9 @@ function HardwareSensorControl() {
             step="1"
             value={sensorValues.battery}
             onChange={(e) => handleChange("battery", e.target.value)}
-            className="w-full h-2 bg-[#E8EEE7] rounded-lg appearance-none cursor-pointer accent-[#064C3B]"
+            className="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600"
           />
-          <div className="flex justify-between text-[10px] text-[#56635D] font-bold">
+          <div className="flex justify-between text-[10px] text-slate-500 font-medium">
             <span>0%</span>
             <span>50%</span>
             <span>100%</span>
@@ -320,24 +320,24 @@ function HardwareSensorControl() {
       </div>
 
       {/* Control Actions & Scenario Presets */}
-      <div className="flex flex-col lg:flex-row items-center justify-between gap-4 pt-4 border-t border-[#DDE4DF] relative z-10">
+      <div className="flex flex-col lg:flex-row items-center justify-between gap-4 pt-4 border-t border-slate-200 relative z-10">
         <div className="flex items-center gap-2 flex-wrap">
-          <span className="text-xs font-extrabold text-[#56635D] uppercase tracking-wider">Quick Presets:</span>
+          <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">Quick Presets:</span>
           <button
             onClick={() => applyPreset("OPTIMAL")}
-            className="px-3 py-1.5 rounded-lg text-xs font-extrabold bg-[#E4F5EC] text-[#064C3B] border border-[#C3E9D5] hover:bg-[#d0f0e0] transition-all cursor-pointer"
+            className="px-3 py-1.5 rounded-lg text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition-all cursor-pointer"
           >
             ✓ Optimal Cold Storage
           </button>
           <button
             onClick={() => applyPreset("HEAT_WARNING")}
-            className="px-3 py-1.5 rounded-lg text-xs font-extrabold bg-[#FEF3C7] text-[#92400E] border border-[#FDE68A] hover:bg-[#fde68a] transition-all cursor-pointer"
+            className="px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100 transition-all cursor-pointer"
           >
             ⚡ Heat Rise Scenario
           </button>
           <button
             onClick={() => applyPreset("SPOILAGE_ALERT")}
-            className="px-3 py-1.5 rounded-lg text-xs font-extrabold bg-[#FEE2E2] text-[#991B1B] border border-[#FCA5A5] hover:bg-[#fca5a5] transition-all cursor-pointer"
+            className="px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition-all cursor-pointer"
           >
             🚨 Spoilage & Gas Alert
           </button>
@@ -346,10 +346,10 @@ function HardwareSensorControl() {
         <div className="flex items-center gap-3 w-full lg:w-auto justify-end">
           <button
             onClick={() => setIsAutoStreaming(!isAutoStreaming)}
-            className={`px-4 py-2 rounded-xl text-xs font-extrabold border transition-all cursor-pointer ${
+            className={`px-4 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
               isAutoStreaming
-                ? "bg-[#D97706] text-white border-[#D97706]"
-                : "bg-[#FAFBF8] text-[#111715] border-[#DDE4DF]"
+                ? "bg-amber-500 text-white border-amber-500 shadow-xs"
+                : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
             }`}
           >
             {isAutoStreaming ? "⏸ STOP AUTO-STREAM" : "▶ START AUTO-STREAM (2s)"}
@@ -357,7 +357,7 @@ function HardwareSensorControl() {
 
           <button
             onClick={handleTransmit}
-            className="px-5 py-2 rounded-xl text-xs font-extrabold bg-[#064C3B] hover:bg-[#042E25] text-white shadow-xs transition-all cursor-pointer flex items-center gap-2"
+            className="px-5 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white shadow-xs transition-all cursor-pointer flex items-center gap-2"
           >
             <span>📡 TRANSMIT SENSOR PACKET</span>
           </button>
@@ -365,7 +365,7 @@ function HardwareSensorControl() {
       </div>
 
       {statusMsg && (
-        <div className="bg-[#E4F5EC] border border-[#C3E9D5] text-[#064C3B] px-4 py-2 rounded-xl text-xs font-bold text-center relative z-10">
+        <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 px-4 py-2 rounded-xl text-xs font-bold text-center relative z-10">
           {statusMsg}
         </div>
       )}

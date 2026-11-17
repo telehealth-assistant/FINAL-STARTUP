@@ -95,11 +95,11 @@ function BatchScanControl() {
   const current = scanResult || selectedBatch;
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 md:p-8 space-y-6 shadow-sm relative overflow-hidden">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 space-y-6 shadow-xs relative overflow-hidden">
       <div className="flex flex-col xl:flex-row xl:items-start xl:justify-between gap-5">
         <div>
           <div className="flex items-center gap-2 mb-3 flex-wrap">
-            <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-bold bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/20">
+            <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200">
               TraceFresh Telemetry & Batch Pipeline
             </span>
 
@@ -107,29 +107,29 @@ function BatchScanControl() {
               onClick={toggleMode}
               className={`inline-flex items-center px-3 py-1 rounded-md text-xs font-bold border transition-all cursor-pointer ${
                 isLiveMode
-                  ? "bg-[#DDF2E8] text-[#063C2F] border-[#16805F]/30"
-                  : "bg-[#FEF3C7] text-[#92400E] border-[#D97706]/30"
+                  ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                  : "bg-amber-50 text-amber-700 border-amber-200"
               }`}
             >
               ● {isLiveMode ? "LIVE TELEMETRY MODE" : "DEMO MODE (Static)"}
             </button>
           </div>
 
-          <h2 className="text-2xl font-extrabold text-[#101513] tracking-tight">
+          <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight">
             Push Smart Node Telemetry into Batch Passport
           </h2>
 
-          <p className="text-[#4E5B55] mt-1 max-w-3xl text-xs sm:text-sm font-medium leading-relaxed">
+          <p className="text-slate-500 mt-1 max-w-3xl text-xs sm:text-sm font-medium leading-relaxed">
             Select a smart node device and shipment batch to stream telemetry into the TraceFresh data pipeline and update the digital food passport.
           </p>
         </div>
 
-        <div className="bg-[#F7F8F3] rounded-xl px-4 py-3 min-w-[260px] border border-[#DCE4DE]">
-          <p className="text-xs text-[#78837D] font-bold uppercase tracking-wider">Active Monitoring Node</p>
+        <div className="bg-slate-50 rounded-xl px-4 py-3 min-w-[260px] border border-slate-200">
+          <p className="text-xs text-slate-500 font-bold uppercase tracking-wider">Active Monitoring Node</p>
           <select
             value={selectedNodeId}
             onChange={(e) => setSelectedNodeId(e.target.value)}
-            className="w-full mt-2 rounded-lg border border-[#DCE4DE] px-3 py-2 text-xs font-bold text-[#101513] bg-white outline-none focus:border-[#063C2F] transition-colors"
+            className="w-full mt-2 rounded-lg border border-slate-200 px-3 py-2 text-xs font-bold text-slate-900 bg-white outline-none focus:border-blue-500 transition-colors"
           >
             {nodes.map((n) => (
               <option key={n.nodeId} value={n.nodeId}>
@@ -142,13 +142,13 @@ function BatchScanControl() {
 
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-4">
         <div className="xl:col-span-1">
-          <label className="block text-xs font-bold uppercase tracking-wider text-[#78837D] mb-2">
+          <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
             Select Batch
           </label>
           <select
             value={selectedBatchId}
             onChange={(e) => setSelectedBatchId(e.target.value)}
-            className="w-full rounded-xl border border-[#DCE4DE] bg-white text-[#101513] px-4 py-3 outline-none focus:border-[#063C2F] text-xs font-semibold transition-colors"
+            className="w-full rounded-xl border border-slate-200 bg-white text-slate-900 px-4 py-3 outline-none focus:border-blue-500 text-xs font-semibold transition-colors"
           >
             {batches.map((batch) => (
               <option key={batch.batchId} value={batch.batchId}>
@@ -159,19 +159,19 @@ function BatchScanControl() {
         </div>
 
         <div>
-          <label className="block text-xs font-bold uppercase tracking-wider text-[#78837D] mb-2">
+          <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
             Visual Classification Class
           </label>
           <input
             value={visualClass}
             onChange={(e) => setVisualClass(e.target.value)}
-            className="w-full rounded-xl border border-[#DCE4DE] bg-white text-[#101513] px-4 py-3 outline-none focus:border-[#063C2F] text-xs font-semibold transition-colors"
-            placeholder="freshapple / freshbanana / freshorange"
+            className="w-full rounded-xl border border-slate-200 bg-white text-slate-900 px-4 py-3 outline-none focus:border-blue-500 text-xs font-semibold transition-colors"
+            placeholder="freshapples / freshbanana / freshoranges / freshgrapes / freshguava / freshmango"
           />
         </div>
 
         <div>
-          <label className="block text-xs font-bold uppercase tracking-wider text-[#78837D] mb-2">
+          <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
             AI Model Confidence
           </label>
           <input
@@ -181,7 +181,7 @@ function BatchScanControl() {
             max="1"
             value={confidence}
             onChange={(e) => setConfidence(e.target.value)}
-            className="w-full rounded-xl border border-[#DCE4DE] bg-white text-[#101513] px-4 py-3 outline-none focus:border-[#063C2F] text-xs font-semibold transition-colors"
+            className="w-full rounded-xl border border-slate-200 bg-white text-slate-900 px-4 py-3 outline-none focus:border-blue-500 text-xs font-semibold transition-colors"
           />
         </div>
       </div>
@@ -208,21 +208,21 @@ function BatchScanControl() {
         </div>
       )}
 
-      <div className="bg-[#F7F8F3] rounded-2xl border border-[#DCE4DE] p-5 space-y-4">
+      <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 space-y-4">
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div>
-            <h3 className="text-lg font-extrabold text-[#101513] tracking-tight">
+            <h3 className="text-lg font-extrabold text-slate-900 tracking-tight">
               Telemetry Ingestion & Inspection Snapshot
             </h3>
-            <p className="text-[#4E5B55] text-xs mt-1 font-medium">
-              Active telemetry payload from node <span className="font-bold text-[#063C2F]">{selectedNodeId}</span>
+            <p className="text-slate-500 text-xs mt-1 font-medium">
+              Active telemetry payload from node <span className="font-bold text-blue-600">{selectedNodeId}</span>
             </p>
           </div>
 
           <button
             onClick={inspectBatch}
             disabled={sensorData.inspecting}
-            className="px-4 py-2 rounded-xl bg-[#063C2F] hover:bg-[#042E25] text-white font-bold text-xs uppercase tracking-wider disabled:opacity-60 transition-all cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider disabled:opacity-60 transition-all cursor-pointer shadow-xs"
           >
             {sensorData.inspecting ? "Running AI Inspection..." : "Inspect Batch"}
           </button>
@@ -237,7 +237,7 @@ function BatchScanControl() {
             <MetricCard label="Gas" value={`${activeTelemetry.sensors.gas?.value ?? "--"} ppm`} />
           </div>
         ) : (
-          <div className="text-[#4E5B55] text-xs py-2 font-medium">
+          <div className="text-slate-500 text-xs py-2 font-medium">
             No telemetry packet received from node {selectedNodeId} yet. Run the telemetry simulator or select another node.
           </div>
         )}
@@ -247,7 +247,7 @@ function BatchScanControl() {
         <button
           onClick={handleRunScan}
           disabled={ingesting}
-          className="px-6 py-3 rounded-xl bg-[#063C2F] hover:bg-[#042E25] text-white font-bold text-xs uppercase tracking-wider disabled:opacity-60 transition-all cursor-pointer flex-1 text-center"
+          className="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider disabled:opacity-60 transition-all cursor-pointer flex-1 text-center shadow-xs"
         >
           {ingesting ? "Processing Telemetry Pipeline..." : "Ingest Telemetry into Batch Passport"}
         </button>
@@ -257,7 +257,7 @@ function BatchScanControl() {
             href={`/passport/${current.batchId}`}
             target="_blank"
             rel="noreferrer"
-            className="px-6 py-3 rounded-xl bg-[#F1F4EE] hover:bg-[#E8EEE7] text-[#063C2F] border border-[#DCE4DE] font-bold text-xs uppercase tracking-wider text-center transition-all cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 font-bold text-xs uppercase tracking-wider text-center transition-all cursor-pointer shadow-xs"
           >
             Open Batch Digital Passport
           </a>
@@ -265,18 +265,18 @@ function BatchScanControl() {
       </div>
 
       {errorMsg && (
-        <div className="rounded-xl border border-[#DC2626]/30 bg-[#FEE2E2] text-[#991B1B] p-4 text-xs font-semibold">
+        <div className="rounded-xl border border-rose-200 bg-rose-50 text-rose-800 p-4 text-xs font-semibold">
           {errorMsg}
         </div>
       )}
 
       {scanResult && (
-        <div className="rounded-2xl border border-[#16805F]/30 bg-[#DDF2E8] p-5 space-y-4">
+        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 space-y-4">
           <div>
-            <h3 className="text-xl font-extrabold text-[#063C2F] tracking-tight">
+            <h3 className="text-xl font-extrabold text-emerald-900 tracking-tight">
               TraceFresh Scan & Telemetry Result
             </h3>
-            <p className="text-[#063C2F] text-xs mt-1 font-medium">
+            <p className="text-emerald-700 text-xs mt-1 font-medium">
               Batch <span className="font-bold">{scanResult.batchId}</span> was updated from node telemetry.
             </p>
           </div>
@@ -297,28 +297,28 @@ function BatchScanControl() {
 
 function InfoCard({ label, value, subValue }) {
   return (
-    <div className="bg-[#F7F8F3] rounded-xl p-4 border border-[#DCE4DE]">
-      <p className="text-xs font-bold text-[#78837D] uppercase tracking-wider">{label}</p>
-      <p className="text-sm font-extrabold text-[#101513] mt-1">{value}</p>
-      {subValue && <p className="text-xs font-semibold text-[#063C2F] mt-0.5">{subValue}</p>}
+    <div className="bg-slate-50 rounded-xl p-4 border border-slate-200">
+      <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">{label}</p>
+      <p className="text-sm font-extrabold text-slate-900 mt-1">{value}</p>
+      {subValue && <p className="text-xs font-semibold text-blue-600 mt-0.5">{subValue}</p>}
     </div>
   );
 }
 
 function MetricCard({ label, value }) {
   return (
-    <div className="bg-white rounded-xl border border-[#DCE4DE] p-3 shadow-xs">
-      <p className="text-xs font-medium text-[#78837D]">{label}</p>
-      <p className="text-base font-bold text-[#101513] mt-1">{value}</p>
+    <div className="bg-white rounded-xl border border-slate-200 p-3 shadow-xs">
+      <p className="text-xs font-medium text-slate-500">{label}</p>
+      <p className="text-base font-bold text-slate-900 mt-1">{value}</p>
     </div>
   );
 }
 
 function ResultCard({ label, value }) {
   return (
-    <div className="bg-white rounded-xl border border-[#16805F]/20 p-3 shadow-xs">
-      <p className="text-xs font-semibold text-[#063C2F]">{label}</p>
-      <p className="text-base font-extrabold text-[#063C2F] mt-1">{value ?? "N/A"}</p>
+    <div className="bg-white rounded-xl border border-emerald-200 p-3 shadow-xs">
+      <p className="text-xs font-bold text-emerald-800">{label}</p>
+      <p className="text-base font-black text-emerald-900 mt-1">{value ?? "N/A"}</p>
     </div>
   );
 }

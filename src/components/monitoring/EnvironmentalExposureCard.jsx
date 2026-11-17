@@ -140,19 +140,19 @@ function EnvironmentalExposureCard() {
   };
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-6 md:p-8 space-y-6 shadow-sm relative overflow-hidden">
+    <div className="bg-white border border-[#E2E8F0] rounded-2xl p-6 md:p-8 space-y-6 shadow-sm relative overflow-hidden">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b pb-4 border-[#DCE4DE]">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b pb-4 border-[#E2E8F0]">
         <div>
           <div className="flex items-center gap-2">
-            <h3 className="text-xl font-extrabold text-[#101513] tracking-tight">
+            <h3 className="text-xl font-extrabold text-[#0F172A] tracking-tight">
               Environmental Exposure & Sensor ML Engine
             </h3>
-            <span className="text-[10px] font-bold bg-[#F1F4EE] text-[#063C2F] px-2 py-0.5 rounded border border-[#DCE4DE]">
+            <span className="text-[10px] font-bold bg-[#F1F5F9] text-[#2563EB] px-2 py-0.5 rounded border border-[#E2E8F0]">
               v{modelMeta.version || "0.1.0"} ({modelMeta.type || "PROTOTYPE"})
             </span>
           </div>
-          <p className="text-xs text-[#4E5B55] mt-1 font-medium">
+          <p className="text-xs text-[#64748B] mt-1 font-medium">
             Real-time Exposure Metrics, Signal Diagnostics & Explainable Risk Inference ({selectedNodeId})
           </p>
         </div>
@@ -161,11 +161,11 @@ function EnvironmentalExposureCard() {
           <span className={`px-3 py-1 rounded-md text-xs font-bold uppercase border ${
             envStatus === "CRITICAL_RISK" ? "bg-[#FEE2E2] text-[#991B1B] border-[#DC2626]/20" :
             envStatus === "SUBOPTIMAL" ? "bg-[#FEF3C7] text-[#92400E] border-[#D97706]/20" :
-            "bg-[#DDF2E8] text-[#063C2F] border-[#16805F]/20"
+            "bg-[#EFF6FF] text-[#2563EB] border-[#2563EB]/20"
           }`}>
             {envStatus.replace("_", " ")}
           </span>
-          <span className="px-3 py-1 rounded-md text-xs font-bold border bg-[#F1F4EE] text-[#101513] border-[#DCE4DE]">
+          <span className="px-3 py-1 rounded-md text-xs font-bold border bg-[#F1F5F9] text-[#0F172A] border-[#E2E8F0]">
             Signal: {quality.qualityScore}% ({quality.status})
           </span>
         </div>
@@ -174,46 +174,46 @@ function EnvironmentalExposureCard() {
       {/* Environmental Risk Gauge & Contributors */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         {/* Risk Score Display */}
-        <div className="bg-[#F7F8F3] rounded-xl p-5 border border-[#DCE4DE] flex flex-col justify-between">
+        <div className="bg-[#F8FAFC] rounded-xl p-5 border border-[#E2E8F0] flex flex-col justify-between">
           <div>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#78837D]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#64748B]">
               Environmental Risk Index
             </span>
             <div className="flex items-baseline gap-2 mt-2">
               <span className={`text-4xl font-extrabold tracking-tight ${
-                riskScore >= 60 ? "text-[#DC2626]" : riskScore >= 35 ? "text-[#D97706]" : "text-[#063C2F]"
+                riskScore >= 60 ? "text-[#DC2626]" : riskScore >= 35 ? "text-[#D97706]" : "text-[#2563EB]"
               }`}>
                 {riskScore}
               </span>
-              <span className="text-[#78837D] text-xs font-semibold">/ 100</span>
+              <span className="text-[#64748B] text-xs font-semibold">/ 100</span>
             </div>
           </div>
 
-          <div className="mt-4 pt-3 border-t border-[#DCE4DE] text-xs text-[#4E5B55] flex items-center justify-between font-medium">
+          <div className="mt-4 pt-3 border-t border-[#E2E8F0] text-xs text-[#64748B] flex items-center justify-between font-medium">
             <span>Model Confidence:</span>
-            <span className="font-bold text-[#101513]">
+            <span className="font-bold text-[#0F172A]">
               {intel?.modelAssessment?.confidence ? `${Math.round(intel.modelAssessment.confidence * 100)}%` : "95%"}
             </span>
           </div>
         </div>
 
         {/* Explainable Contributors */}
-        <div className="md:col-span-2 bg-[#F7F8F3] rounded-xl p-5 border border-[#DCE4DE] flex flex-col justify-between">
+        <div className="md:col-span-2 bg-[#F8FAFC] rounded-xl p-5 border border-[#E2E8F0] flex flex-col justify-between">
           <div>
-            <h4 className="font-extrabold text-[#101513] text-sm mb-2 flex items-center gap-1.5">
+            <h4 className="font-extrabold text-[#0F172A] text-sm mb-2 flex items-center gap-1.5">
               <span>🔍 Explainable Risk Contributors</span>
             </h4>
             <ul className="space-y-1.5">
               {factors.map((factor, idx) => (
-                <li key={idx} className="text-xs text-[#101513] font-semibold flex items-start gap-2">
-                  <span className="text-[#063C2F] font-bold">•</span>
+                <li key={idx} className="text-xs text-[#0F172A] font-semibold flex items-start gap-2">
+                  <span className="text-[#2563EB] font-bold">•</span>
                   <span>{factor}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="text-[11px] text-[#78837D] mt-3 pt-2 border-t border-[#DCE4DE] font-medium italic">
+          <div className="text-[11px] text-[#64748B] mt-3 pt-2 border-t border-[#E2E8F0] font-medium italic">
             * Decision-support exposure intelligence based on localized sensor bounds.
           </div>
         </div>
@@ -221,47 +221,47 @@ function EnvironmentalExposureCard() {
 
       {/* Cumulative Exposure Metrics Grid */}
       <div>
-        <h4 className="font-extrabold text-[#101513] text-sm mb-3">
+        <h4 className="font-extrabold text-[#0F172A] text-sm mb-3">
           Cumulative Exposure Breakdown
         </h4>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-1">
-            <p className="text-xs text-[#78837D] font-bold uppercase tracking-wider">Temp Above 25°C</p>
-            <p className="text-xl font-extrabold text-[#101513]">
-              {tempExp.aboveThresholdMinutes ?? 0} <span className="text-xs text-[#78837D] font-normal">min</span>
+          <div className="bg-[#F8FAFC] p-4 rounded-xl border border-[#E2E8F0] space-y-1">
+            <p className="text-xs text-[#64748B] font-bold uppercase tracking-wider">Temp Above 25°C</p>
+            <p className="text-xl font-extrabold text-[#0F172A]">
+              {tempExp.aboveThresholdMinutes ?? 0} <span className="text-xs text-[#64748B] font-normal">min</span>
             </p>
-            <p className="text-xs text-[#4E5B55] font-medium">
+            <p className="text-xs text-[#64748B] font-medium">
               Max Deviation: +{tempExp.maxDeviationC ?? 0}°C
             </p>
           </div>
 
-          <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-1">
-            <p className="text-xs text-[#78837D] font-bold uppercase tracking-wider">Thermal Excursions</p>
-            <p className="text-xl font-extrabold text-[#101513]">
-              {tempExp.excursionCount ?? 0} <span className="text-xs text-[#78837D] font-normal">events</span>
+          <div className="bg-[#F8FAFC] p-4 rounded-xl border border-[#E2E8F0] space-y-1">
+            <p className="text-xs text-[#64748B] font-bold uppercase tracking-wider">Thermal Excursions</p>
+            <p className="text-xl font-extrabold text-[#0F172A]">
+              {tempExp.excursionCount ?? 0} <span className="text-xs text-[#64748B] font-normal">events</span>
             </p>
-            <p className="text-xs text-[#4E5B55] font-medium">
+            <p className="text-xs text-[#64748B] font-medium">
               Cum. Degree-Hrs: {tempExp.cumulativeDeviationDegreeHours ?? 0}°C·h
             </p>
           </div>
 
-          <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-1">
-            <p className="text-xs text-[#78837D] font-bold uppercase tracking-wider">Humidity (&gt; 75%) Duration</p>
-            <p className="text-xl font-extrabold text-[#101513]">
-              {humExp.highHumidityMinutes ?? 0} <span className="text-xs text-[#78837D] font-normal">min</span>
+          <div className="bg-[#F8FAFC] p-4 rounded-xl border border-[#E2E8F0] space-y-1">
+            <p className="text-xs text-[#64748B] font-bold uppercase tracking-wider">Humidity (&gt; 75%) Duration</p>
+            <p className="text-xl font-extrabold text-[#0F172A]">
+              {humExp.highHumidityMinutes ?? 0} <span className="text-xs text-[#64748B] font-normal">min</span>
             </p>
-            <p className="text-xs text-[#4E5B55] font-medium">
+            <p className="text-xs text-[#64748B] font-medium">
               Excursions: {humExp.excursionCount ?? 0}
             </p>
           </div>
 
-          <div className="bg-[#F7F8F3] p-4 rounded-xl border border-[#DCE4DE] space-y-1">
-            <p className="text-xs text-[#78837D] font-bold uppercase tracking-wider">Spoilage Gas Peak Signal</p>
-            <p className="text-xl font-extrabold text-[#101513]">
-              {gasExp.peakGasPpm ?? 0} <span className="text-xs text-[#78837D] font-normal">ppm</span>
+          <div className="bg-[#F8FAFC] p-4 rounded-xl border border-[#E2E8F0] space-y-1">
+            <p className="text-xs text-[#64748B] font-bold uppercase tracking-wider">Spoilage Gas Peak Signal</p>
+            <p className="text-xl font-extrabold text-[#0F172A]">
+              {gasExp.peakGasPpm ?? 0} <span className="text-xs text-[#64748B] font-normal">ppm</span>
             </p>
-            <p className="text-xs text-[#4E5B55] font-medium">
+            <p className="text-xs text-[#64748B] font-medium">
               Avg: {gasExp.averageGasPpm ?? 0} ppm
             </p>
           </div>
@@ -270,12 +270,12 @@ function EnvironmentalExposureCard() {
 
       {/* Live Anomaly Feed */}
       <div>
-        <h4 className="font-extrabold text-[#101513] text-sm mb-3">
+        <h4 className="font-extrabold text-[#0F172A] text-sm mb-3">
           Live Sensor Anomalies ({anomalies.length})
         </h4>
 
         {anomalies.length === 0 ? (
-          <div className="bg-[#DDF2E8] border border-[#16805F]/30 p-4 rounded-xl text-[#063C2F] text-xs font-bold">
+          <div className="bg-[#EFF6FF] border border-[#2563EB]/30 p-4 rounded-xl text-[#2563EB] text-xs font-bold">
             ✓ No environmental anomalies or sensor quality issues detected for {selectedNodeId}.
           </div>
         ) : (
@@ -288,12 +288,12 @@ function EnvironmentalExposureCard() {
                     ? "bg-[#FEE2E2] border-[#DC2626]/30 text-[#991B1B]"
                     : a.severity === "HIGH"
                     ? "bg-[#FEF3C7] border-[#D97706]/30 text-[#92400E]"
-                    : "bg-[#F1F4EE] border-[#DCE4DE] text-[#101513]"
+                    : "bg-[#F1F5F9] border-[#E2E8F0] text-[#0F172A]"
                 }`}
               >
                 <div className="space-y-0.5">
                   <div className="flex items-center gap-2">
-                    <span className="font-bold uppercase text-[10px] bg-white px-2 py-0.5 rounded border border-[#DCE4DE] text-[#101513]">
+                    <span className="font-bold uppercase text-[10px] bg-white px-2 py-0.5 rounded border border-[#E2E8F0] text-[#0F172A]">
                       {a.type}
                     </span>
                     <span className="font-bold">{a.reason}</span>

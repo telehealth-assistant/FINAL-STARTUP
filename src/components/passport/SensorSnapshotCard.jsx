@@ -1,9 +1,9 @@
 import PassportSectionHeader from "./PassportSectionHeader";
 
-const SensorCard = ({ label, value, colorClass = "text-[#111715]" }) => {
+const SensorCard = ({ label, value, colorClass = "text-[#0F172A]" }) => {
   return (
-    <div className="bg-[#FAFBF8] border border-[#DDE4DF] rounded-xl p-4">
-      <p className="text-[#56635D] text-xs font-extrabold uppercase tracking-wider">{label}</p>
+    <div className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-4">
+      <p className="text-[#64748B] text-xs font-extrabold uppercase tracking-wider">{label}</p>
       <p className={`text-2xl md:text-3xl font-extrabold mt-1 ${colorClass}`}>
         {value}
       </p>
@@ -13,7 +13,7 @@ const SensorCard = ({ label, value, colorClass = "text-[#111715]" }) => {
 
 const SensorSnapshotCard = ({ sensors }) => {
   return (
-    <div className="bg-white rounded-2xl border border-[#DDE4DF] shadow-xs p-6">
+    <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-xs p-6">
       <PassportSectionHeader
         title="Storage Condition Snapshot"
         subtitle="Environmental conditions captured during the latest quality assessment"
@@ -28,17 +28,17 @@ const SensorSnapshotCard = ({ sensors }) => {
         <SensorCard
           label="Humidity"
           value={`${sensors.humidity}%`}
-          colorClass="text-[#064C3B]"
+          colorClass="text-[#2563EB]"
         />
         <SensorCard
           label="Gas / MQ135"
           value={sensors.mq135}
-          colorClass="text-[#111715]"
+          colorClass="text-[#0F172A]"
         />
         <SensorCard
           label="Storage Status"
           value={sensors.storageCondition}
-          colorClass="text-[#064C3B]"
+          colorClass="text-[#2563EB]"
         />
       </div>
     </div>

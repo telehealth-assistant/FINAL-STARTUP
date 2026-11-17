@@ -5,8 +5,8 @@
     "status": "ONLINE",
     "assignedBatchId": "TF-APL-2026-001",
     "assignedShipmentId": "SHIP-APL-110",
-    "lastSeen": "2026-09-06T16:54:41.495863+00:00",
-    "lastTelemetryId": "TEL-20260906-165441-42AC",
+    "lastSeen": "2026-11-15T06:19:45.129439+00:00",
+    "lastTelemetryId": "TEL-20261115-061945-F839",
     "batteryPercent": 85,
     "signalStrengthDbm": -60,
     "gpsStatus": "LOCKED",
@@ -21,20 +21,20 @@
       "nodeId": "TF-NODE-01",
       "batchId": "TF-APL-2026-001",
       "shipmentId": "SHIP-APL-110",
-      "timestamp": "2026-09-06T16:54:41.488Z",
+      "timestamp": "2026-11-15T06:19:45.123Z",
       "sensors": {
         "temperature": {
-          "value": 46.7,
+          "value": 22.5,
           "unit": "\u00b0C",
           "status": "OK"
         },
         "humidity": {
-          "value": 71,
+          "value": 70.5,
           "unit": "%",
           "status": "OK"
         },
         "co2": {
-          "value": 600,
+          "value": 588,
           "unit": "ppm",
           "status": "OK"
         },
@@ -61,23 +61,23 @@
         "firmwareVersion": "1.0.0-HW"
       },
       "source": "hardware",
-      "telemetryId": "TEL-20260906-165441-42AC",
-      "serverReceivedAt": "2026-09-06T16:54:41.495863+00:00"
+      "telemetryId": "TEL-20261115-061945-F839",
+      "serverReceivedAt": "2026-11-15T06:19:45.129439+00:00"
     },
     "source": "hardware",
     "latestSensors": {
       "temperature": {
-        "value": 46.7,
+        "value": 22.5,
         "unit": "\u00b0C",
         "status": "OK"
       },
       "humidity": {
-        "value": 71,
+        "value": 70.5,
         "unit": "%",
         "status": "OK"
       },
       "co2": {
-        "value": 600,
+        "value": 588,
         "unit": "ppm",
         "status": "OK"
       },

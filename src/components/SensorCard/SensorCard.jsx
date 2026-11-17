@@ -2,9 +2,9 @@ function SensorCard({ title, value, unit = "", status = "OK", source = null }) {
   const getStatusBadge = () => {
     switch (status) {
       case "OK":
-        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/20 font-bold">OK</span>;
+        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#EFF6FF] text-[#2563EB] border border-[#2563EB]/20 font-bold">OK</span>;
       case "MISSING":
-        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#F1F4EE] text-[#4E5B55] border border-[#DCE4DE] font-semibold">Not Connected</span>;
+        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#F1F5F9] text-[#64748B] border border-[#E2E8F0] font-semibold">Not Connected</span>;
       case "ERROR":
         return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#FEE2E2] text-[#991B1B] border border-[#DC2626]/20 font-bold">Sensor Error</span>;
       case "STALE":
@@ -12,7 +12,7 @@ function SensorCard({ title, value, unit = "", status = "OK", source = null }) {
       case "CALIBRATING":
         return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#E8EEE7] text-[#0B604A] border border-[#0B604A]/20 font-bold">Calibrating</span>;
       default:
-        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#F1F4EE] text-[#4E5B55] font-semibold">{status}</span>;
+        return <span className="text-xs px-2.5 py-0.5 rounded-md bg-[#F1F5F9] text-[#64748B] font-semibold">{status}</span>;
     }
   };
 
@@ -20,10 +20,10 @@ function SensorCard({ title, value, unit = "", status = "OK", source = null }) {
     if (!source) return null;
     const isHw = String(source).toLowerCase() === "hardware";
     return (
-      <div className="mt-3 pt-2.5 border-t border-[#E8EEE7] flex items-center justify-between text-xs text-[#78837D]">
+      <div className="mt-3 pt-2.5 border-t border-[#E8EEE7] flex items-center justify-between text-xs text-[#64748B]">
         <span>Data Source</span>
         <span className={`font-bold uppercase text-[10px] px-2 py-0.5 rounded ${
-          isHw ? "bg-[#DDF2E8] text-[#063C2F] border border-[#16805F]/20" : "bg-[#F1F4EE] text-[#4E5B55] border border-[#DCE4DE]"
+          isHw ? "bg-[#EFF6FF] text-[#2563EB] border border-[#2563EB]/20" : "bg-[#F1F5F9] text-[#64748B] border border-[#E2E8F0]"
         }`}>
           {isHw ? "📡 HARDWARE" : source}
         </span>
@@ -36,14 +36,14 @@ function SensorCard({ title, value, unit = "", status = "OK", source = null }) {
     : `${value} ${unit}`.trim();
 
   return (
-    <div className="bg-white border border-[#DCE4DE] rounded-2xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-all duration-200">
+    <div className="bg-white border border-[#E2E8F0] rounded-2xl p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition-all duration-200">
       <div className="flex items-center justify-between">
-        <h3 className="text-[#78837D] text-xs font-semibold uppercase tracking-wider">{title}</h3>
+        <h3 className="text-[#64748B] text-xs font-semibold uppercase tracking-wider">{title}</h3>
         {getStatusBadge()}
       </div>
 
       <div className="mt-3">
-        <p className={`text-2xl font-extrabold tracking-tight ${status === "MISSING" ? "text-[#78837D] text-base" : "text-[#101513]"}`}>
+        <p className={`text-2xl font-extrabold tracking-tight ${status === "MISSING" ? "text-[#64748B] text-base" : "text-[#0F172A]"}`}>
           {formattedValue}
         </p>
       </div>

@@ -608,5 +608,2261 @@
     "source": "hardware",
     "telemetryId": "TEL-20260906-165441-42AC",
     "serverReceivedAt": "2026-09-06T16:54:41.495863+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:10:57.123Z",
+    "sensors": {
+      "temperature": {
+        "value": 46.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 599,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061057-5528",
+    "serverReceivedAt": "2026-11-15T06:10:57.131761+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:10:59.124Z",
+    "sensors": {
+      "temperature": {
+        "value": 14.4,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 601,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061059-5ED1",
+    "serverReceivedAt": "2026-11-15T06:10:59.129174+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:01.132Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.7,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 599,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061101-6B41",
+    "serverReceivedAt": "2026-11-15T06:11:01.135935+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:03.122Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 597,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061103-5362",
+    "serverReceivedAt": "2026-11-15T06:11:03.135543+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:05.130Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.4,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 595,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061105-38CA",
+    "serverReceivedAt": "2026-11-15T06:11:05.134029+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:07.128Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 592,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061107-DCB8",
+    "serverReceivedAt": "2026-11-15T06:11:07.136082+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:09.132Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.8,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.2,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 591,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061109-0ADF",
+    "serverReceivedAt": "2026-11-15T06:11:09.144075+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:11.128Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 590,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061111-3AD4",
+    "serverReceivedAt": "2026-11-15T06:11:11.132177+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:13.591Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.8,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.5,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 592,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061113-189C",
+    "serverReceivedAt": "2026-11-15T06:11:13.594191+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:15.585Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.8,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.4,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 591,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061115-520B",
+    "serverReceivedAt": "2026-11-15T06:11:15.592361+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:17.593Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.9,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061117-14A0",
+    "serverReceivedAt": "2026-11-15T06:11:17.598394+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:19.594Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.8,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 592,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061119-19AA",
+    "serverReceivedAt": "2026-11-15T06:11:19.600059+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:21.597Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 71,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 591,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061121-3365",
+    "serverReceivedAt": "2026-11-15T06:11:21.609799+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:23.600Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 590,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061123-5ECD",
+    "serverReceivedAt": "2026-11-15T06:11:23.604053+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:25.584Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.7,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.6,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 589,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061125-7832",
+    "serverReceivedAt": "2026-11-15T06:11:25.590341+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:27.584Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.4,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 587,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061127-48F8",
+    "serverReceivedAt": "2026-11-15T06:11:27.593571+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:29.592Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.4,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 589,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061129-AAA8",
+    "serverReceivedAt": "2026-11-15T06:11:29.596610+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:31.586Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.4,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 591,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061131-5691",
+    "serverReceivedAt": "2026-11-15T06:11:31.590280+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:33.592Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.4,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.8,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061133-B817",
+    "serverReceivedAt": "2026-11-15T06:11:33.607029+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:35.585Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.3,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.6,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 594,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061135-D045",
+    "serverReceivedAt": "2026-11-15T06:11:35.589711+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:37.593Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.2,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061137-0764",
+    "serverReceivedAt": "2026-11-15T06:11:37.598049+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:39.591Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.1,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.2,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 596,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061139-B8F3",
+    "serverReceivedAt": "2026-11-15T06:11:39.603173+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:41.588Z",
+    "sensors": {
+      "temperature": {
+        "value": 22,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 597,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061141-A2A3",
+    "serverReceivedAt": "2026-11-15T06:11:41.592163+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:43.590Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.2,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 596,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061143-2A39",
+    "serverReceivedAt": "2026-11-15T06:11:43.596764+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:45.589Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.1,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 68.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 595,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061145-FA70",
+    "serverReceivedAt": "2026-11-15T06:11:45.601605+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:47.585Z",
+    "sensors": {
+      "temperature": {
+        "value": 22,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 596,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061147-5CC4",
+    "serverReceivedAt": "2026-11-15T06:11:47.592010+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:49.594Z",
+    "sensors": {
+      "temperature": {
+        "value": 21.9,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 68.9,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061149-3A32",
+    "serverReceivedAt": "2026-11-15T06:11:49.600695+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:51.584Z",
+    "sensors": {
+      "temperature": {
+        "value": 21.7,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.2,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 595,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061151-903F",
+    "serverReceivedAt": "2026-11-15T06:11:51.594203+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:53.598Z",
+    "sensors": {
+      "temperature": {
+        "value": 21.9,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061153-402B",
+    "serverReceivedAt": "2026-11-15T06:11:53.602003+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:55.598Z",
+    "sensors": {
+      "temperature": {
+        "value": 22,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 68.6,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 593,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061155-88ED",
+    "serverReceivedAt": "2026-11-15T06:11:55.604425+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:57.588Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.1,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 68.9,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 590,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061157-0335",
+    "serverReceivedAt": "2026-11-15T06:11:57.596191+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:11:59.596Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.2,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 68.8,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 588,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061159-77AF",
+    "serverReceivedAt": "2026-11-15T06:11:59.602680+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:01.594Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.1,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 588,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061201-5468",
+    "serverReceivedAt": "2026-11-15T06:12:01.598835+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:03.587Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.2,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.4,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 585,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061203-7540",
+    "serverReceivedAt": "2026-11-15T06:12:03.600484+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:05.588Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.3,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.2,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 587,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061205-9C70",
+    "serverReceivedAt": "2026-11-15T06:12:05.594984+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:07.589Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.1,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 586,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061207-A25C",
+    "serverReceivedAt": "2026-11-15T06:12:07.592625+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:09.592Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.2,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 589,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061209-726F",
+    "serverReceivedAt": "2026-11-15T06:12:09.604658+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:11.600Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.3,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 586,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061211-5458",
+    "serverReceivedAt": "2026-11-15T06:12:11.605397+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:12:29.594Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.3,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 584,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061229-B340",
+    "serverReceivedAt": "2026-11-15T06:12:29.607477+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:13:29.601Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.6,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 585,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061329-4B01",
+    "serverReceivedAt": "2026-11-15T06:13:29.614153+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:14:29.597Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.8,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 583,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061429-CBCC",
+    "serverReceivedAt": "2026-11-15T06:14:29.606350+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:15:29.591Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.5,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 584,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061529-166A",
+    "serverReceivedAt": "2026-11-15T06:15:29.602780+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:16:29.588Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 69.7,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 586,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061629-5E29",
+    "serverReceivedAt": "2026-11-15T06:16:29.598389+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:17:29.589Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 588,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061729-48AF",
+    "serverReceivedAt": "2026-11-15T06:17:29.601673+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:18:29.592Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.8,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.4,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 589,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061829-2516",
+    "serverReceivedAt": "2026-11-15T06:18:29.613303+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:19:29.594Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.6,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.1,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 590,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061929-28D1",
+    "serverReceivedAt": "2026-11-15T06:19:29.609991+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:19:44.089Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.3,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 588,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061944-1D8C",
+    "serverReceivedAt": "2026-11-15T06:19:44.106836+00:00"
+  },
+  {
+    "nodeId": "TF-NODE-01",
+    "batchId": "TF-APL-2026-001",
+    "shipmentId": "SHIP-APL-110",
+    "timestamp": "2026-11-15T06:19:45.123Z",
+    "sensors": {
+      "temperature": {
+        "value": 22.5,
+        "unit": "\u00b0C",
+        "status": "OK"
+      },
+      "humidity": {
+        "value": 70.5,
+        "unit": "%",
+        "status": "OK"
+      },
+      "co2": {
+        "value": 588,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "voc": {
+        "value": 1.5,
+        "unit": "ppm",
+        "status": "OK"
+      },
+      "gas": {
+        "value": 0.42,
+        "unit": "ppm",
+        "status": "OK"
+      }
+    },
+    "gps": {
+      "latitude": 13.0827,
+      "longitude": 80.2707,
+      "speedKmh": 38,
+      "status": "LOCKED"
+    },
+    "device": {
+      "batteryPercent": 85,
+      "signalStrengthDbm": -60,
+      "firmwareVersion": "1.0.0-HW"
+    },
+    "source": "hardware",
+    "telemetryId": "TEL-20261115-061945-F839",
+    "serverReceivedAt": "2026-11-15T06:19:45.129439+00:00"
   }
 ]

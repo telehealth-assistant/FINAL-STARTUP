@@ -14,7 +14,7 @@ import { useTelemetry } from "../../context/TelemetryContext";
 const METRIC_CONFIGS = {
   temperature: { label: "Temperature", unit: "°C", color: "#D97706", stroke: "#B45309", threshold: 25, key: "temperature" },
   humidity: { label: "Humidity", unit: "%", color: "#0284C7", stroke: "#0369A1", threshold: 85, key: "humidity" },
-  co2: { label: "CO₂ Concentration", unit: "ppm", color: "#064C3B", stroke: "#042E25", threshold: 1000, key: "co2" },
+  co2: { label: "CO₂ Concentration", unit: "ppm", color: "#2563EB", stroke: "#1D4ED8", threshold: 1000, key: "co2" },
   voc: { label: "VOC Concentration", unit: "ppm", color: "#7C3AED", stroke: "#6D28D9", threshold: 3.0, key: "voc" },
   gas: { label: "Spoilage / Ethylene Gas", unit: "ppm", color: "#DC2626", stroke: "#B91C1C", threshold: 1.0, key: "gas" }
 };
@@ -22,8 +22,8 @@ const METRIC_CONFIGS = {
 function CustomTooltip({ active, payload, label }) {
   if (active && payload && payload.length) {
     return (
-      <div className="bg-white text-[#111715] p-3 rounded-xl shadow-lg border border-[#DDE4DF] text-xs font-mono">
-        <p className="font-extrabold text-[#56635D] mb-1">⏰ {label}</p>
+      <div className="bg-white text-slate-900 p-3 rounded-xl shadow-lg border border-slate-200 text-xs font-mono">
+        <p className="font-bold text-slate-500 mb-1">⏰ {label}</p>
         {payload.map((entry, index) => (
           <p key={index} style={{ color: entry.color }} className="font-extrabold">
             {entry.name}: {entry.value} {entry.unit}
@@ -129,33 +129,33 @@ function SensorOutputGraph() {
   const isBreached = typeof latestValue === "number" && latestValue > cfg.threshold;
 
   return (
-    <div className="bg-white border border-[#DDE4DF] rounded-2xl p-6 md:p-8 shadow-xs space-y-6 relative overflow-hidden">
+    <div className="bg-white border border-slate-200 rounded-2xl p-6 md:p-8 shadow-xs space-y-6 relative overflow-hidden">
       {/* Header & Metric Selector Tabs */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative z-10 border-b border-[#DDE4DF] pb-4">
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 relative z-10 border-b border-slate-200 pb-4">
         <div>
           <div className="flex items-center gap-3 flex-wrap">
-            <h3 className="text-xl sm:text-2xl font-extrabold text-[#111715] tracking-tight">
+            <h3 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
               Real-Time Hardware Sensor Output Graph
             </h3>
-            <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-extrabold bg-[#E4F5EC] text-[#064C3B] border border-[#C3E9D5]">
+            <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200">
               ● {selectedNodeId}
             </span>
           </div>
-          <p className="text-[#56635D] text-xs mt-1 font-semibold">
+          <p className="text-slate-500 text-xs mt-1 font-medium">
             Live time-series graph response to hardware telemetry & manual slider adjustments.
           </p>
         </div>
 
         {/* Metric Tabs */}
-        <div className="flex items-center gap-1.5 bg-[#FAFBF8] p-1.5 rounded-xl border border-[#DDE4DF] overflow-x-auto">
+        <div className="flex items-center gap-1.5 bg-slate-100 p-1.5 rounded-xl border border-slate-200 overflow-x-auto">
           {Object.keys(METRIC_CONFIGS).map((mKey) => (
             <button
               key={mKey}
               onClick={() => setActiveMetric(mKey)}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer whitespace-nowrap ${
+              className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer whitespace-nowrap ${
                 activeMetric === mKey
-                  ? "bg-[#064C3B] text-white shadow-xs"
-                  : "text-[#111715] hover:text-[#064C3B]"
+                  ? "bg-blue-600 text-white shadow-xs"
+                  : "text-slate-600 hover:text-slate-900"
               }`}
             >
               {METRIC_CONFIGS[mKey].label}
@@ -166,31 +166,31 @@ function SensorOutputGraph() {
 
       {/* Metric KPI Indicator Banner */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 relative z-10">
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] flex items-center justify-between">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-between">
           <div>
-            <p className="text-xs font-extrabold text-[#56635D] uppercase tracking-wider">Current Reading</p>
-            <p className="text-2xl sm:text-3xl font-extrabold text-[#111715] mt-1">
-              {latestValue} <span className="text-sm font-bold text-[#56635D]">{cfg.unit}</span>
+            <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Current Reading</p>
+            <p className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">
+              {latestValue} <span className="text-sm font-semibold text-slate-500">{cfg.unit}</span>
             </p>
           </div>
           <span className="w-3.5 h-3.5 rounded-full" style={{ backgroundColor: cfg.color }}></span>
         </div>
 
-        <div className="bg-[#FAFBF8] p-4 rounded-xl border border-[#DDE4DF] flex items-center justify-between">
+        <div className="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-between">
           <div>
-            <p className="text-xs font-extrabold text-[#56635D] uppercase tracking-wider">Warning Threshold</p>
-            <p className="text-2xl sm:text-3xl font-extrabold text-[#D97706] mt-1">
-              &gt; {cfg.threshold} <span className="text-sm font-bold text-[#56635D]">{cfg.unit}</span>
+            <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">Warning Threshold</p>
+            <p className="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-1">
+              &gt; {cfg.threshold} <span className="text-sm font-semibold text-slate-500">{cfg.unit}</span>
             </p>
           </div>
-          <span className="text-xs font-extrabold bg-[#FEF3C7] text-[#92400E] border border-[#FDE68A] px-2.5 py-1 rounded-lg">LIMIT</span>
+          <span className="text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-lg">LIMIT</span>
         </div>
 
         <div className={`p-4 rounded-xl border flex items-center justify-between transition-all ${
-          isBreached ? "bg-[#FEE2E2] border-[#FCA5A5] text-[#991B1B]" : "bg-[#E4F5EC] border-[#C3E9D5] text-[#064C3B]"
+          isBreached ? "bg-rose-50 border-rose-200 text-rose-800" : "bg-emerald-50 border-emerald-200 text-emerald-800"
         }`}>
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wider opacity-90">Condition Status</p>
+            <p className="text-xs font-bold uppercase tracking-wider opacity-90">Condition Status</p>
             <p className="text-lg font-extrabold mt-0.5">
               {isBreached ? "⚠️ THRESHOLD BREACH" : "✓ OPTIMAL RANGE"}
             </p>
@@ -210,16 +210,16 @@ function SensorOutputGraph() {
                   <stop offset="95%" stopColor={cfg.color} stopOpacity={0.0} />
                 </linearGradient>
               </defs>
-              <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#E8EEE7" />
+              <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="#E2E8F0" />
               <XAxis
                 dataKey="time"
-                tick={{ fontSize: 11, fill: "#56635D", fontWeight: 700 }}
-                axisLine={{ stroke: "#DDE4DF" }}
+                tick={{ fontSize: 11, fill: "#64748B", fontWeight: 600 }}
+                axisLine={{ stroke: "#CBD5E1" }}
                 tickLine={false}
               />
               <YAxis
-                tick={{ fontSize: 11, fill: "#56635D", fontWeight: 700 }}
-                axisLine={{ stroke: "#DDE4DF" }}
+                tick={{ fontSize: 11, fill: "#64748B", fontWeight: 600 }}
+                axisLine={{ stroke: "#CBD5E1" }}
                 tickLine={false}
                 unit={cfg.unit}
               />
@@ -244,7 +244,7 @@ function SensorOutputGraph() {
             </AreaChart>
           </ResponsiveContainer>
         ) : (
-          <div className="h-full flex items-center justify-center text-[#56635D] font-bold text-xs">
+          <div className="h-full flex items-center justify-center text-slate-500 font-medium text-xs">
             Loading telemetry data stream...
           </div>
         )}

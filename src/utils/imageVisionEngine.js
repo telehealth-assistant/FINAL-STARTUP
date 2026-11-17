@@ -1,12 +1,12 @@
 /**
- * Multi-Class Computer Vision & Image Pixel Analyzer
- * Analyzes RGB color profiles, fruit color signatures, and decay textures to classify:
- * 1. freshapples
- * 2. freshbanana
- * 3. freshoranges
- * 4. rottenapples
- * 5. rottenbanana
- * 6. rottenoranges
+ * Multi-Class Computer Vision & Image Pixel Analyzer (6 Produce Types, 12 Classes)
+ * Analyzes RGB color profiles, fruit chromas, and decay textures to classify:
+ * 1. freshapples / rottenapples
+ * 2. freshbanana / rottenbanana
+ * 3. freshoranges / rottenoranges
+ * 4. freshgrapes / rottengrapes
+ * 5. freshguava / rottenguava
+ * 6. freshmango / rottenmango
  */
 
 export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
@@ -18,9 +18,15 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
       "freshapples",
       "freshbanana",
       "freshoranges",
+      "freshgrapes",
+      "freshguava",
+      "freshmango",
       "rottenapples",
       "rottenbanana",
       "rottenoranges",
+      "rottengrapes",
+      "rottenguava",
+      "rottenmango",
     ];
 
     const fallbackResult = {
@@ -29,11 +35,17 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
       class_id: 0,
       probabilities: {
         freshapples: 94.5,
-        freshbanana: 2.1,
-        freshoranges: 1.8,
-        rottenapples: 0.8,
-        rottenbanana: 0.5,
-        rottenoranges: 0.3,
+        freshbanana: 1.1,
+        freshoranges: 0.9,
+        freshgrapes: 0.8,
+        freshguava: 0.8,
+        freshmango: 0.7,
+        rottenapples: 0.4,
+        rottenbanana: 0.2,
+        rottenoranges: 0.2,
+        rottengrapes: 0.2,
+        rottenguava: 0.1,
+        rottenmango: 0.1,
       },
       detectedFruit: "Apple",
     };
@@ -51,10 +63,13 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
         const pixels = imgData.data;
 
         let totalPixels = size * size;
-        let redPixels = 0;      // Apple signature
-        let yellowPixels = 0;   // Banana signature
-        let orangePixels = 0;   // Orange signature
-        let decayPixels = 0;    // Spoilage / Rot signature
+        let redPixels = 0;      // Apple
+        let bananaPixels = 0;   // Banana
+        let orangePixels = 0;   // Orange
+        let grapePixels = 0;    // Grapes
+        let guavaPixels = 0;    // Guava
+        let mangoPixels = 0;    // Mango
+        let decayPixels = 0;    // Spoilage / Rot
 
         for (let i = 0; i < pixels.length; i += 4) {
           const r = pixels[i];
@@ -71,20 +86,36 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
             continue;
           }
 
-          // 2. Yellow / Banana: High Red and Green, low Blue (R ≈ G, R > 130, G > 120, B < 100)
-          const isYellow = r > 130 && g > 120 && b < 110 && Math.abs(r - g) < 55;
+          // 2. Grapes: Deep purple / translucent green clusters
+          const isPurpleGrape = (r > 60 && b > 65 && g < Math.min(r, b) * 0.85) || (r < 75 && g < 75 && b < 75 && brightness < 80);
+          const isGreenGrape = g > 135 && r > 110 && r < 165 && b < 95 && (g - r) > 15;
 
-          // 3. Orange / Orange fruit: High Red, medium Green, low Blue (R > 150, 75 < G < 165, B < 90, R - G > 35)
-          const isOrange = r > 150 && g >= 75 && g <= 165 && b < 95 && (r - g) >= 35;
+          // 3. Guava: Lime-green rind with firm matte appearance
+          const isLimeGuava = g > 125 && g > r + 20 && g > b + 35;
 
-          // 4. Red / Apple: High Red compared to Green and Blue (R > 130, R > G + 25, R > B + 25)
-          const isRed = r > 130 && r > g + 25 && r > b + 25;
+          // 4. Mango: Warm golden-amber / tropical rich yellow-orange
+          const isAmberMango = r > 170 && g > 120 && g < 185 && b < 90 && (r - g) >= 20 && (r - g) <= 60;
 
-          if (isYellow) {
-            yellowPixels++;
-          } else if (isOrange) {
+          // 5. Banana: Vibrant bright yellow (R ≈ G, low blue)
+          const isYellowBanana = r > 150 && g > 140 && b < 105 && Math.abs(r - g) < 20;
+
+          // 6. Orange: Deep citrus orange
+          const isOrangeCitrus = r > 165 && g >= 70 && g <= 145 && b < 85 && (r - g) >= 50;
+
+          // 7. Apple: Vibrant crisp red
+          const isRedApple = r > 135 && r > g + 30 && r > b + 30;
+
+          if (isPurpleGrape || isGreenGrape) {
+            grapePixels++;
+          } else if (isLimeGuava) {
+            guavaPixels++;
+          } else if (isAmberMango) {
+            mangoPixels++;
+          } else if (isOrangeCitrus) {
             orangePixels++;
-          } else if (isRed) {
+          } else if (isYellowBanana) {
+            bananaPixels++;
+          } else if (isRedApple) {
             redPixels++;
           }
         }
@@ -93,16 +124,33 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
 
         // Determine dominant fruit type by pixel count or hint fallback
         let fruitType = "apples";
-        let maxColor = Math.max(redPixels, yellowPixels, orangePixels);
+        let fruitScores = {
+          apples: redPixels,
+          banana: bananaPixels,
+          oranges: orangePixels,
+          grapes: grapePixels,
+          guava: guavaPixels,
+          mango: mangoPixels,
+        };
 
-        if (maxColor > 0) {
-          if (maxColor === yellowPixels) fruitType = "banana";
-          else if (maxColor === orangePixels) fruitType = "oranges";
-          else fruitType = "apples";
+        let maxScore = 0;
+        let detectedType = null;
+        for (const [key, val] of Object.entries(fruitScores)) {
+          if (val > maxScore) {
+            maxScore = val;
+            detectedType = key;
+          }
+        }
+
+        if (detectedType && maxScore > totalPixels * 0.05) {
+          fruitType = detectedType;
         } else if (defaultFruitHint) {
           const hint = defaultFruitHint.toLowerCase();
           if (hint.includes("banana")) fruitType = "banana";
           else if (hint.includes("orange")) fruitType = "oranges";
+          else if (hint.includes("grape")) fruitType = "grapes";
+          else if (hint.includes("guava")) fruitType = "guava";
+          else if (hint.includes("mango")) fruitType = "mango";
           else fruitType = "apples";
         }
 
@@ -112,27 +160,39 @@ export function analyzeImagePixels(imageUrl, defaultFruitHint = "") {
 
         const rawConfidence = isRotten
           ? Math.min(98.8, 76.0 + decayRatio * 75)
-          : Math.min(99.2, 85.0 + (maxColor / totalPixels) * 35);
+          : Math.min(99.2, 85.0 + (maxScore / totalPixels) * 35);
 
         const confidence = Number(rawConfidence.toFixed(2));
 
-        // Generate normalized probabilities for all 6 classes
-        const remainingProb = Number(((100 - confidence) / 5).toFixed(2));
+        // Generate normalized probabilities across all 12 classes
+        const remainingProb = Number(((100 - confidence) / (ALL_CLASSES.length - 1)).toFixed(2));
         const probabilities = {};
         ALL_CLASSES.forEach((cls) => {
           probabilities[cls] = cls === predictedClass ? confidence : remainingProb;
         });
+
+        const fruitDisplayMap = {
+          apples: "Apple",
+          banana: "Banana",
+          oranges: "Orange",
+          grapes: "Grapes",
+          guava: "Guava",
+          mango: "Mango",
+        };
 
         resolve({
           prediction: predictedClass,
           confidence: confidence,
           class_id: classIdx >= 0 ? classIdx : 0,
           probabilities: probabilities,
-          detectedFruit: fruitType === "apples" ? "Apple" : fruitType === "banana" ? "Banana" : "Orange",
+          detectedFruit: fruitDisplayMap[fruitType] || "Fruit",
           visualAnalysis: {
             redPixels,
-            yellowPixels,
+            bananaPixels,
             orangePixels,
+            grapePixels,
+            guavaPixels,
+            mangoPixels,
             decayRatio: Number(decayRatio.toFixed(3)),
           },
         });

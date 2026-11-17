@@ -5,7 +5,7 @@ function DigitalTwinWarehouse() {
       temperature: "4°C",
       occupancy: "82%",
       risk: "LOW",
-      badgeColor: "bg-emerald-500/20 text-emerald-400 border-emerald-500/40",
+      badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
       accent: "from-emerald-500 to-teal-500"
     },
     {
@@ -13,7 +13,7 @@ function DigitalTwinWarehouse() {
       temperature: "5°C",
       occupancy: "70%",
       risk: "LOW",
-      badgeColor: "bg-emerald-500/20 text-emerald-400 border-emerald-500/40",
+      badgeColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
       accent: "from-emerald-500 to-cyan-500"
     },
     {
@@ -21,7 +21,7 @@ function DigitalTwinWarehouse() {
       temperature: "9°C",
       occupancy: "91%",
       risk: "MEDIUM",
-      badgeColor: "bg-amber-500/20 text-amber-300 border-amber-500/40",
+      badgeColor: "bg-amber-50 text-amber-700 border-amber-200",
       accent: "from-amber-500 to-orange-500"
     },
     {
@@ -29,21 +29,21 @@ function DigitalTwinWarehouse() {
       temperature: "12°C",
       occupancy: "95%",
       risk: "HIGH",
-      badgeColor: "bg-rose-500/20 text-rose-300 border-rose-500/40",
+      badgeColor: "bg-rose-50 text-rose-700 border-rose-200",
       accent: "from-rose-500 to-red-500"
     },
   ];
 
   return (
-    <div className="glass-card bg-slate-900/80 border border-slate-800/80 rounded-3xl p-6 md:p-8 space-y-6 shadow-2xl backdrop-blur-xl relative overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-emerald-500 to-indigo-500 opacity-80" />
+    <div className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 space-y-6 shadow-xs relative overflow-hidden">
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 via-emerald-500 to-indigo-500" />
 
       <div>
-        <h2 className="text-2xl font-black text-slate-100 tracking-tight flex items-center gap-2">
+        <h2 className="text-2xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
           <span>Warehouse Digital Twin</span>
-          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
         </h2>
-        <p className="text-xs text-slate-300 mt-1">
+        <p className="text-xs text-slate-500 mt-1 font-medium">
           Real-Time Spatial Environmental Monitoring & Capacity Allocation
         </p>
       </div>
@@ -52,12 +52,12 @@ function DigitalTwinWarehouse() {
         {zones.map((zone) => (
           <div
             key={zone.name}
-            className="bg-slate-950/80 p-6 rounded-2xl border border-slate-800/90 relative overflow-hidden hover:border-slate-700 transition-all shadow-lg space-y-4"
+            className="bg-slate-50 p-6 rounded-2xl border border-slate-200 relative overflow-hidden hover:border-blue-300 transition-all shadow-xs space-y-4"
           >
             <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${zone.accent}`} />
 
             <div className="flex items-center justify-between">
-              <h3 className="font-extrabold text-xl text-slate-100">
+              <h3 className="font-extrabold text-xl text-slate-900">
                 {zone.name}
               </h3>
               <span className={`text-xs font-black font-mono px-3 py-1 rounded-full border ${zone.badgeColor}`}>
@@ -66,14 +66,14 @@ function DigitalTwinWarehouse() {
             </div>
 
             <div className="grid grid-cols-2 gap-3 text-sm pt-2">
-              <div className="bg-slate-900/70 p-3 rounded-xl border border-slate-800/80">
-                <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block">Temperature</span>
-                <span className="text-xl font-black text-slate-100 font-mono mt-1 block">{zone.temperature}</span>
+              <div className="bg-white p-3 rounded-xl border border-slate-200 shadow-xs">
+                <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">Temperature</span>
+                <span className="text-xl font-black text-slate-900 font-mono mt-1 block">{zone.temperature}</span>
               </div>
 
-              <div className="bg-slate-900/70 p-3 rounded-xl border border-slate-800/80">
-                <span className="text-xs font-bold text-slate-300 uppercase tracking-wider block">Occupancy</span>
-                <span className="text-xl font-black text-cyan-300 font-mono mt-1 block">{zone.occupancy}</span>
+              <div className="bg-white p-3 rounded-xl border border-slate-200 shadow-xs">
+                <span className="text-xs font-bold text-slate-400 uppercase tracking-wider block">Occupancy</span>
+                <span className="text-xl font-black text-blue-600 font-mono mt-1 block">{zone.occupancy}</span>
               </div>
             </div>
           </div>

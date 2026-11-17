@@ -1,10 +1,10 @@
 import { ShieldCheck, AlertTriangle, Eye, Sparkles } from "lucide-react";
 import PassportSectionHeader from "./PassportSectionHeader";
 
-const InfoTile = ({ label, value, colorClass = "text-[#111715]" }) => {
+const InfoTile = ({ label, value, colorClass = "text-[#0F172A]" }) => {
   return (
-    <div className="bg-[#FAFBF8] border border-[#DDE4DF] rounded-xl p-4">
-      <p className="text-[#56635D] text-xs font-extrabold uppercase tracking-wider">{label}</p>
+    <div className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-4">
+      <p className="text-[#64748B] text-xs font-extrabold uppercase tracking-wider">{label}</p>
       <p className={`text-base md:text-lg font-extrabold mt-1 ${colorClass}`}>
         {value}
       </p>
@@ -26,7 +26,7 @@ const AIQualityScreeningCard = ({ batch }) => {
       : latestAssessment.visualClass;
 
   return (
-    <div className="bg-white rounded-2xl border border-[#DDE4DF] shadow-xs p-6">
+    <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-xs p-6">
       <PassportSectionHeader
         title="AI Quality Screening"
         subtitle="Non-destructive visual and storage-condition screening summary for this batch"
@@ -36,19 +36,19 @@ const AIQualityScreeningCard = ({ batch }) => {
         <InfoTile
           label="Visual Assessment"
           value={visualAssessment}
-          colorClass="text-[#111715]"
+          colorClass="text-[#0F172A]"
         />
 
         <InfoTile
           label="Screening Confidence"
           value={`${(latestAssessment.confidence * 100).toFixed(1)}%`}
-          colorClass="text-[#064C3B]"
+          colorClass="text-[#2563EB]"
         />
 
         <InfoTile
           label="Suspicious Pattern Flag"
           value={flagged ? "YES" : "NO"}
-          colorClass={flagged ? "text-[#D97706]" : "text-[#064C3B]"}
+          colorClass={flagged ? "text-[#D97706]" : "text-[#2563EB]"}
         />
 
         <InfoTile
@@ -62,7 +62,7 @@ const AIQualityScreeningCard = ({ batch }) => {
           }
           colorClass={
             latestAssessment.freshnessScore >= 85
-              ? "text-[#064C3B]"
+              ? "text-[#2563EB]"
               : latestAssessment.freshnessScore >= 65
               ? "text-[#D97706]"
               : "text-[#DC2626]"
@@ -74,7 +74,7 @@ const AIQualityScreeningCard = ({ batch }) => {
         className={`rounded-xl border p-5 ${
           flagged
             ? "bg-[#FEF3C7] border-[#FDE68A]"
-            : "bg-[#E4F5EC] border-[#C3E9D5]"
+            : "bg-[#EFF6FF] border-[#BFDBFE]"
         }`}
       >
         <div className="flex items-start gap-4">
@@ -82,14 +82,14 @@ const AIQualityScreeningCard = ({ batch }) => {
             {flagged ? (
               <AlertTriangle className="text-[#D97706]" size={28} />
             ) : (
-              <ShieldCheck className="text-[#064C3B]" size={28} />
+              <ShieldCheck className="text-[#2563EB]" size={28} />
             )}
           </div>
 
           <div className="flex-1">
             <h4
               className={`text-lg font-extrabold ${
-                flagged ? "text-[#92400E]" : "text-[#064C3B]"
+                flagged ? "text-[#92400E]" : "text-[#2563EB]"
               }`}
             >
               {flagged
@@ -97,18 +97,18 @@ const AIQualityScreeningCard = ({ batch }) => {
                 : "No Major Suspicious Quality Pattern Detected"}
             </h4>
 
-            <p className="text-[#111715] font-semibold leading-relaxed mt-2 text-xs md:text-sm">
+            <p className="text-[#0F172A] font-semibold leading-relaxed mt-2 text-xs md:text-sm">
               {latestAssessment.qualityAdvisory}
             </p>
 
             <div className="mt-4 flex flex-wrap gap-2">
-              <div className="inline-flex items-center gap-2 bg-white rounded-full px-3.5 py-1 border border-[#DDE4DF] text-xs font-extrabold text-[#111715]">
-                <Eye size={14} className="text-[#56635D]" />
+              <div className="inline-flex items-center gap-2 bg-white rounded-full px-3.5 py-1 border border-[#E2E8F0] text-xs font-extrabold text-[#0F172A]">
+                <Eye size={14} className="text-[#64748B]" />
                 Visual + sensor-backed screening
               </div>
 
-              <div className="inline-flex items-center gap-2 bg-white rounded-full px-3.5 py-1 border border-[#DDE4DF] text-xs font-extrabold text-[#111715]">
-                <Sparkles size={14} className="text-[#56635D]" />
+              <div className="inline-flex items-center gap-2 bg-white rounded-full px-3.5 py-1 border border-[#E2E8F0] text-xs font-extrabold text-[#0F172A]">
+                <Sparkles size={14} className="text-[#64748B]" />
                 TraceFresh AI advisory layer
               </div>
             </div>

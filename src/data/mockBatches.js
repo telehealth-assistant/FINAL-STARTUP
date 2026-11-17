@@ -279,6 +279,135 @@ export const mockBatches = [
       shipmentId: "SHIP-ORG-306",
       node: "Quarantine Vault 3"
     }
+  },
+  {
+    batchId: "TF-MNG-2026-007",
+    fruitType: "mango",
+    displayName: "Fresh Alphonso Mango Lot 7",
+    source: "Ratnagiri Orchards",
+    location: "Mumbai Cold Storage Facility",
+    createdAt: "2026-07-10T08:00:00",
+    lastUpdated: "2026-07-10T12:00:00",
+    latestAssessment: {
+      visualClass: "freshmango",
+      confidence: 0.95,
+      freshnessScore: 95,
+      shelfLifeDays: 8.5,
+      spoilageRisk: 5,
+      riskLevel: "EXCELLENT",
+      status: "VERIFIED FRESH",
+      qualityAdvisory:
+        "Premium Alphonso mango lot. Visual skin inspection indicates optimal golden-amber hue with zero anthracnose or decay spots.",
+      suspiciousQualityFlag: false,
+      reasons: [
+        "Visual classifier confirmed fresh mango skin (freshmango)",
+        "Cold storage temperature optimal at 13.0°C",
+        "Humidity 85% and ethylene levels well within safe thresholds"
+      ]
+    },
+    latestSensors: {
+      temperature: 13.0,
+      humidity: 85.0,
+      mq135: 140,
+      voc: 140,
+      co2: 430,
+      ethylene: 0.15,
+      weight: 220.0,
+      storageCondition: "Optimal"
+    },
+    traceability: {
+      lotId: "LOT-MNG-07",
+      packedDate: "2026-07-09",
+      lastScanTime: "2026-07-10T12:00:00",
+      shipmentId: "SHIP-MNG-701",
+      node: "Mumbai Cold Storage Facility"
+    }
+  },
+  {
+    batchId: "TF-GRP-2026-008",
+    fruitType: "grapes",
+    displayName: "Fresh Thompson Grapes Lot 8",
+    source: "Nashik Vineyard Estate",
+    location: "Pune Logistics Hub",
+    createdAt: "2026-07-10T09:30:00",
+    lastUpdated: "2026-07-10T13:15:00",
+    latestAssessment: {
+      visualClass: "freshgrapes",
+      confidence: 0.94,
+      freshnessScore: 93,
+      shelfLifeDays: 11.0,
+      spoilageRisk: 7,
+      riskLevel: "EXCELLENT",
+      status: "VERIFIED FRESH",
+      qualityAdvisory:
+        "Fresh table grapes cluster with intact natural bloom and zero berry shatter or gray mold.",
+      suspiciousQualityFlag: false,
+      reasons: [
+        "Visual classifier confirmed fresh grape cluster (freshgrapes)",
+        "Pre-cooling temperature strictly maintained at 1.5°C",
+        "SO2 pad protection intact with zero fungal decay"
+      ]
+    },
+    latestSensors: {
+      temperature: 1.5,
+      humidity: 92.0,
+      mq135: 95,
+      voc: 95,
+      co2: 410,
+      ethylene: 0.08,
+      weight: 500.0,
+      storageCondition: "Optimal"
+    },
+    traceability: {
+      lotId: "LOT-GRP-08",
+      packedDate: "2026-07-09",
+      lastScanTime: "2026-07-10T13:15:00",
+      shipmentId: "SHIP-GRP-802",
+      node: "Pune Logistics Hub"
+    }
+  },
+  {
+    batchId: "TF-GVA-2026-009",
+    fruitType: "guava",
+    displayName: "Fresh Allahabad Guava Lot 9",
+    source: "Prayagraj Organic Farms",
+    location: "Delhi Terminal Distribution",
+    createdAt: "2026-07-10T10:00:00",
+    lastUpdated: "2026-07-10T14:30:00",
+    latestAssessment: {
+      visualClass: "freshguava",
+      confidence: 0.93,
+      freshnessScore: 91,
+      shelfLifeDays: 6.5,
+      spoilageRisk: 9,
+      riskLevel: "GOOD",
+      status: "VERIFIED FRESH",
+      qualityAdvisory:
+        "Premium white guava lot with firm rind texture and characteristic lime-green coloration.",
+      suspiciousQualityFlag: false,
+      reasons: [
+        "Visual classifier confirmed fresh guava surface (freshguava)",
+        "Controlled cold storage at 9.0°C preventing chilling injury",
+        "Firmness retention index verified within grade-A export specifications"
+      ]
+    },
+    latestSensors: {
+      temperature: 9.0,
+      humidity: 88.0,
+      mq135: 115,
+      voc: 115,
+      co2: 420,
+      ethylene: 0.12,
+      weight: 350.0,
+      storageCondition: "Optimal"
+    },
+    traceability: {
+      lotId: "LOT-GVA-09",
+      packedDate: "2026-07-09",
+      lastScanTime: "2026-07-10T14:30:00",
+      shipmentId: "SHIP-GVA-903",
+      node: "Delhi Terminal Distribution"
+    }
   }
 ];
 

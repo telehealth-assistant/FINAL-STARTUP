@@ -221,5 +221,29 @@
     "scanCount": 0,
     "replacedBy": null,
     "deactivationReason": null
+  },
+  {
+    "qrId": "QR-TF-MNG-2026-007-5460",
+    "batchId": "TF-MNG-2026-007",
+    "containerId": "CONT-TF-MNG-2026-007",
+    "publicToken": "TR-VER-0988F8FF9EAF0558",
+    "status": "ACTIVE",
+    "createdAt": "2026-11-15T06:25:52.142882+00:00",
+    "lastScannedAt": null,
+    "scanCount": 0,
+    "replacedBy": null,
+    "deactivationReason": null
+  },
+  {
+    "qrId": "QR-TF-GVA-2026-009-AD25",
+    "batchId": "TF-GVA-2026-009",
+    "containerId": "CONT-TF-GVA-2026-009",
+    "publicToken": "TR-VER-8218380A6095B986",
+    "status": "ACTIVE",
+    "createdAt": "2026-11-15T06:25:52.159517+00:00",
+    "lastScannedAt": null,
+    "scanCount": 0,
+    "replacedBy": null,
+    "deactivationReason": null
   }
 ]

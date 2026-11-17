@@ -2,16 +2,16 @@ import PassportSectionHeader from "./PassportSectionHeader";
 
 const DetailCard = ({ label, value }) => {
   return (
-    <div className="bg-[#FAFBF8] border border-[#DDE4DF] rounded-xl p-4">
-      <p className="text-[#56635D] text-xs font-extrabold uppercase tracking-wider">{label}</p>
-      <p className="text-base font-extrabold text-[#111715] mt-1">{value}</p>
+    <div className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl p-4">
+      <p className="text-[#64748B] text-xs font-extrabold uppercase tracking-wider">{label}</p>
+      <p className="text-base font-extrabold text-[#0F172A] mt-1">{value}</p>
     </div>
   );
 };
 
 const TraceabilityDetailsCard = ({ traceability, batch }) => {
   return (
-    <div className="bg-white rounded-2xl border border-[#DDE4DF] shadow-xs p-6">
+    <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-xs p-6">
       <PassportSectionHeader
         title="Traceability Details"
         subtitle="Digital identity and latest supply chain checkpoint information"

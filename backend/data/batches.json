@@ -6,22 +6,19 @@
     "source": "Demo Farm A",
     "location": "Chennai Warehouse",
     "createdAt": "2026-07-08T08:00:00",
-    "lastUpdated": "2026-09-06T16:56:13.562500",
+    "lastUpdated": "2026-09-17T20:26:10.286945",
     "latestAssessment": {
-      "visualClass": "rottenbanana",
-      "confidence": 0.72,
-      "freshnessScore": 56.4,
-      "shelfLifeDays": 5.6,
-      "spoilageRisk": 47.6,
-      "riskLevel": "HIGH RISK",
-      "status": "WARNING",
-      "qualityAdvisory": "Elevated spoilage / deterioration risk detected. This batch requires immediate inspection and operational attention before further distribution.",
+      "visualClass": "freshoranges",
+      "confidence": 0.915,
+      "freshnessScore": 91.5,
+      "shelfLifeDays": 8,
+      "spoilageRisk": 8.5,
+      "riskLevel": "ATTENTION_REQUIRED",
+      "status": "VERIFIED_FRESH",
+      "qualityAdvisory": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended.",
       "suspiciousQualityFlag": true,
       "reasons": [
-        "Visual class 'rottenbanana' does not perfectly match the expected fresh apple profile",
-        "Temperature is high enough to accelerate deterioration risk",
-        "Humidity is currently within a stable storage range",
-        "Current gas reading does not indicate a strong spoilage signal"
+        "Surface discoloration zone (4.5% area) detected near central produce region."
       ]
     },
     "latestSensors": {
@@ -33,9 +30,9 @@
     "traceability": {
       "lotId": "LOT-APL-01",
       "packedDate": "2026-07-07",
-      "lastScanTime": "2026-09-06T16:56:13.562500",
+      "lastScanTime": "2026-09-17T20:26:10.286945",
       "shipmentId": "SHIP-APL-110",
-      "node": "TF-PI-01"
+      "node": "TF-NODE-01"
     },
     "history": [
       {
@@ -235,6 +232,30 @@
         "freshnessScore": 56.4,
         "riskLevel": "HIGH RISK",
         "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-09-17T20:15:58.123428",
+        "freshnessScore": 91.5,
+        "riskLevel": "ATTENTION_REQUIRED",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-09-17T20:20:52.979821",
+        "freshnessScore": 91.5,
+        "riskLevel": "ATTENTION_REQUIRED",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-09-17T20:24:47.636377",
+        "freshnessScore": 91.5,
+        "riskLevel": "ATTENTION_REQUIRED",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-09-17T20:26:10.286945",
+        "freshnessScore": 91.5,
+        "riskLevel": "ATTENTION_REQUIRED",
+        "status": "VERIFIED_FRESH"
       }
     ],
     "passportUrl": "http://localhost:5173/passport/TF-APL-2026-001"
@@ -388,5 +409,146 @@
       }
     ],
     "passportUrl": "http://localhost:5173/passport/AB-004"
+  },
+  {
+    "batchId": "TF-MNG-2026-007",
+    "fruitType": "mango",
+    "displayName": "Alphonso Mango Export Lot",
+    "source": "Ratnagiri Orchards",
+    "location": "Mumbai Cold Storage Facility",
+    "createdAt": "2026-07-10T08:00:00",
+    "lastUpdated": "2026-07-10T12:00:00",
+    "latestAssessment": {
+      "visualClass": "freshmango",
+      "confidence": 0.95,
+      "freshnessScore": 95.0,
+      "shelfLifeDays": 8.5,
+      "spoilageRisk": 5.0,
+      "riskLevel": "EXCELLENT",
+      "status": "VERIFIED FRESH",
+      "qualityAdvisory": "Premium Alphonso mango lot. Visual skin inspection indicates optimal golden-amber hue with zero anthracnose or decay spots.",
+      "suspiciousQualityFlag": false,
+      "reasons": [
+        "Visual classifier confirmed fresh mango skin (freshmango)",
+        "Cold storage temperature optimal at 13.0°C",
+        "Humidity 85% and ethylene levels well within safe thresholds"
+      ]
+    },
+    "latestSensors": {
+      "temperature": 13.0,
+      "humidity": 85.0,
+      "mq135": 140.0,
+      "storageCondition": "Optimal"
+    },
+    "traceability": {
+      "lotId": "LOT-MNG-07",
+      "packedDate": "2026-07-09",
+      "shipmentId": "SHIP-MNG-701",
+      "node": "Mumbai Cold Storage Facility",
+      "lastScanTime": "2026-07-10T12:00:00"
+    },
+    "history": [
+      {
+        "timestamp": "2026-07-10T12:00:00",
+        "freshnessScore": 95.0,
+        "riskLevel": "EXCELLENT",
+        "status": "VERIFIED FRESH"
+      }
+    ],
+    "passportUrl": "http://localhost:5173/passport/TF-MNG-2026-007"
+  },
+  {
+    "batchId": "TF-GRP-2026-008",
+    "fruitType": "grapes",
+    "displayName": "Thompson Seedless Grapes Lot",
+    "source": "Nashik Vineyard Estate",
+    "location": "Pune Logistics Hub",
+    "createdAt": "2026-07-10T09:30:00",
+    "lastUpdated": "2026-07-10T13:15:00",
+    "latestAssessment": {
+      "visualClass": "freshgrapes",
+      "confidence": 0.94,
+      "freshnessScore": 93.0,
+      "shelfLifeDays": 11.0,
+      "spoilageRisk": 7.0,
+      "riskLevel": "EXCELLENT",
+      "status": "VERIFIED FRESH",
+      "qualityAdvisory": "Fresh table grapes cluster with intact natural bloom and zero berry shatter or gray mold.",
+      "suspiciousQualityFlag": false,
+      "reasons": [
+        "Visual classifier confirmed fresh grape cluster (freshgrapes)",
+        "Pre-cooling temperature strictly maintained at 1.5°C",
+        "SO2 pad protection intact with zero fungal decay"
+      ]
+    },
+    "latestSensors": {
+      "temperature": 1.5,
+      "humidity": 92.0,
+      "mq135": 95.0,
+      "storageCondition": "Optimal"
+    },
+    "traceability": {
+      "lotId": "LOT-GRP-08",
+      "packedDate": "2026-07-09",
+      "shipmentId": "SHIP-GRP-802",
+      "node": "Pune Logistics Hub",
+      "lastScanTime": "2026-07-10T13:15:00"
+    },
+    "history": [
+      {
+        "timestamp": "2026-07-10T13:15:00",
+        "freshnessScore": 93.0,
+        "riskLevel": "EXCELLENT",
+        "status": "VERIFIED FRESH"
+      }
+    ],
+    "passportUrl": "http://localhost:5173/passport/TF-GRP-2026-008"
+  },
+  {
+    "batchId": "TF-GVA-2026-009",
+    "fruitType": "guava",
+    "displayName": "Allahabad Safeda Guava Lot",
+    "source": "Prayagraj Organic Farms",
+    "location": "Delhi Terminal Distribution",
+    "createdAt": "2026-07-10T10:00:00",
+    "lastUpdated": "2026-07-10T14:30:00",
+    "latestAssessment": {
+      "visualClass": "freshguava",
+      "confidence": 0.93,
+      "freshnessScore": 91.0,
+      "shelfLifeDays": 6.5,
+      "spoilageRisk": 9.0,
+      "riskLevel": "GOOD",
+      "status": "VERIFIED FRESH",
+      "qualityAdvisory": "Premium white guava lot with firm rind texture and characteristic lime-green coloration.",
+      "suspiciousQualityFlag": false,
+      "reasons": [
+        "Visual classifier confirmed fresh guava surface (freshguava)",
+        "Controlled cold storage at 9.0°C preventing chilling injury",
+        "Firmness retention index verified within grade-A export specifications"
+      ]
+    },
+    "latestSensors": {
+      "temperature": 9.0,
+      "humidity": 88.0,
+      "mq135": 115.0,
+      "storageCondition": "Optimal"
+    },
+    "traceability": {
+      "lotId": "LOT-GVA-09",
+      "packedDate": "2026-07-09",
+      "shipmentId": "SHIP-GVA-903",
+      "node": "Delhi Terminal Distribution",
+      "lastScanTime": "2026-07-10T14:30:00"
+    },
+    "history": [
+      {
+        "timestamp": "2026-07-10T14:30:00",
+        "freshnessScore": 91.0,
+        "riskLevel": "GOOD",
+        "status": "VERIFIED FRESH"
+      }
+    ],
+    "passportUrl": "http://localhost:5173/passport/TF-GVA-2026-009"
   }
 ]
