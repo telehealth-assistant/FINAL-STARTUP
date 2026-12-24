@@ -2,6 +2,9 @@ import SectionCard from "../components/SectionCard/SectionCard";
 import MetricCard from "../components/MetricCard/MetricCard";
 import AlertCenter from "../components/AlertCenter/AlertCenter";
 import SystemHealth from "../components/SystemHealth/SystemHealth";
+import FruitCard from "../components/FruitCard/FruitCard";
+import PredictionCard from "../components/PredictionCard/PredictionCard";
+import { useSensorData } from "../context/SensorContext";
 import {
   Activity,
   Cpu,
@@ -18,6 +21,16 @@ import {
 } from "lucide-react";
 
 function Overview() {
+  const { sensorData } = useSensorData();
+  const inspection = sensorData.inspection;
+
+  const currentCrop = inspection?.fruitName || "Gala Apples";
+  const currentBatchId = inspection?.capture?.batch_id || inspection?.batchId || sensorData.batchId || "TF-APP-992";
+  const confidenceVal = Number(inspection?.confidence ?? 96.4).toFixed(1);
+  const healthScore = Math.round(inspection?.fusedFreshness || sensorData.healthScore || 94);
+  const isFresh = sensorData.status !== "UNSAFE" && healthScore >= 68 && (!inspection?.prediction?.toLowerCase().includes("rotten"));
+  const conditionText = inspection?.grade || inspection?.condition || (isFresh ? "Fresh Grade A" : "Spoilage Warning");
+  const conditionSub = inspection?.conditionSub || (isFresh ? "Zero Spoilage Detected" : "Elevated Risk Detected");
   return (
     <div className="space-y-6 max-w-[1500px] mx-auto">
       {/* Executive Hero Banner */}
@@ -117,36 +130,45 @@ function Overview() {
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
             <div className="text-[10px] font-mono font-bold uppercase text-slate-400">PRODUCE CROP</div>
-            <div className="text-xl font-black text-slate-900 mt-1">Gala Apples</div>
-            <div className="text-xs text-slate-500 mt-1">Batch #TF-APP-992</div>
+            <div className="text-xl font-black text-slate-900 mt-1 capitalize">{currentCrop}</div>
+            <div className="text-xs text-slate-500 mt-1">Batch #{currentBatchId}</div>
           </div>
 
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
             <div className="text-[10px] font-mono font-bold uppercase text-slate-400">CONDITION DIAGNOSTIC</div>
-            <div className="text-xl font-extrabold text-emerald-600 mt-1 flex items-center gap-2">
-              <span>Fresh Grade A</span>
-              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            <div className={`text-xl font-extrabold ${isFresh ? 'text-emerald-600' : 'text-rose-600'} mt-1 flex items-center gap-2`}>
+              <span>{conditionText}</span>
+              <span className={`w-2.5 h-2.5 rounded-full ${isFresh ? 'bg-emerald-500' : 'bg-rose-500'} animate-pulse`}></span>
             </div>
-            <div className="text-xs text-slate-500 mt-1">Zero Spoilage Detected</div>
+            <div className="text-xs text-slate-500 mt-1">{conditionSub}</div>
           </div>
 
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
             <div className="text-[10px] font-mono font-bold uppercase text-slate-400">MODEL CONFIDENCE</div>
-            <div className="text-xl font-black text-slate-900 mt-1">96.4%</div>
+            <div className="text-xl font-black text-slate-900 mt-1">{confidenceVal}%</div>
             <div className="text-xs text-emerald-600 mt-1 font-semibold">High Edge Accuracy</div>
           </div>
 
           <div className="bg-slate-50 p-4 rounded-xl border border-slate-200">
             <div className="text-[10px] font-mono font-bold uppercase text-slate-400">HEALTH INDEX</div>
             <div className="text-xl font-black text-slate-900 mt-1">
-              94 <span className="text-xs text-slate-400 font-normal">/ 100</span>
+              {healthScore} <span className="text-xs text-slate-400 font-normal">/ 100</span>
             </div>
             <div className="w-full h-2 bg-slate-200 rounded-full mt-2.5 overflow-hidden">
-              <div className="h-full bg-gradient-to-r from-blue-500 to-violet-500 rounded-full" style={{ width: '94%' }}></div>
+              <div
+                className="h-full bg-gradient-to-r from-blue-500 to-violet-500 rounded-full"
+                style={{ width: `${Math.min(100, Math.max(5, healthScore))}%` }}
+              ></div>
             </div>
           </div>
         </div>
       </SectionCard>
+
+      {/* Live Camera Feed & AI Prediction Diagnostic Cards */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <FruitCard />
+        <PredictionCard />
+      </div>
 
       {/* Supply Chain Risk Heat Matrix */}
       <SectionCard

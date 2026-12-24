@@ -5,7 +5,7 @@ import { useSensorData } from "../../context/SensorContext";
 import { useTelemetry } from "../../context/TelemetryContext";
 
 function BatchScanControl() {
-  const [batches, setBatches] = useState([]);
+  const [localBatches, setLocalBatches] = useState([]);
   const [selectedBatchId, setSelectedBatchId] = useState("");
   const [ingesting, setIngesting] = useState(false);
   const [visualClass, setVisualClass] = useState("");
@@ -13,11 +13,14 @@ function BatchScanControl() {
   const [errorMsg, setErrorMsg] = useState("");
 
   const {
+    batches: contextBatches,
     selectedBatch,
     setSelectedBatch,
     scanResult,
     setScanResult,
   } = useMonitoringBatch();
+
+  const batches = (contextBatches && contextBatches.length > 0) ? contextBatches : localBatches;
 
   const { inspectBatch, sensorData } = useSensorData();
   const { nodes, selectedNodeId, setSelectedNodeId, activeTelemetry, isLiveMode, toggleMode } = useTelemetry();
@@ -43,7 +46,7 @@ function BatchScanControl() {
   const loadBatches = async () => {
     try {
       const data = await fetchAllBatches();
-      setBatches(data);
+      setLocalBatches(data);
 
       if (data.length > 0 && !selectedBatchId) {
         setSelectedBatchId(data[0].batchId);
@@ -166,7 +169,7 @@ function BatchScanControl() {
             value={visualClass}
             onChange={(e) => setVisualClass(e.target.value)}
             className="w-full rounded-xl border border-slate-200 bg-white text-slate-900 px-4 py-3 outline-none focus:border-blue-500 text-xs font-semibold transition-colors"
-            placeholder="freshapples / freshbanana / freshoranges / freshgrapes / freshguava / freshmango"
+            placeholder="freshapples / freshbanana / freshoranges / freshgrapes / freshmango"
           />
         </div>
 

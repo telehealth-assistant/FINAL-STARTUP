@@ -6,19 +6,19 @@
     "source": "Demo Farm A",
     "location": "Chennai Warehouse",
     "createdAt": "2026-07-08T08:00:00",
-    "lastUpdated": "2026-09-17T20:26:10.286945",
+    "lastUpdated": "2026-11-20T02:49:34.237292",
     "latestAssessment": {
-      "visualClass": "freshoranges",
-      "confidence": 0.915,
-      "freshnessScore": 91.5,
+      "visualClass": "rottenbanana",
+      "confidence": 0.5742,
+      "freshnessScore": 57.42,
       "shelfLifeDays": 8,
-      "spoilageRisk": 8.5,
+      "spoilageRisk": 42.58,
       "riskLevel": "ATTENTION_REQUIRED",
-      "status": "VERIFIED_FRESH",
+      "status": "WARNING",
       "qualityAdvisory": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended.",
       "suspiciousQualityFlag": true,
       "reasons": [
-        "Surface discoloration zone (4.5% area) detected near central produce region."
+        "Model identified rottenbanana visual characteristics."
       ]
     },
     "latestSensors": {
@@ -30,7 +30,7 @@
     "traceability": {
       "lotId": "LOT-APL-01",
       "packedDate": "2026-07-07",
-      "lastScanTime": "2026-09-17T20:26:10.286945",
+      "lastScanTime": "2026-11-20T02:49:34.237292",
       "shipmentId": "SHIP-APL-110",
       "node": "TF-NODE-01"
     },
@@ -256,6 +256,234 @@
         "freshnessScore": 91.5,
         "riskLevel": "ATTENTION_REQUIRED",
         "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-17T08:06:33.405008",
+        "freshnessScore": 73.93,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T08:07:16.338761",
+        "freshnessScore": 73.93,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T08:08:04.065736",
+        "freshnessScore": 50.48,
+        "riskLevel": "MONITOR",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-17T12:47:14.850330",
+        "freshnessScore": 40.0,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:20:02.281820",
+        "freshnessScore": 73.93,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:26:31.885220",
+        "freshnessScore": 73.93,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:27:11.943300",
+        "freshnessScore": 73.93,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:27:35.035399",
+        "freshnessScore": 71.52,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:27:44.265273",
+        "freshnessScore": 45.0,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:27:53.593935",
+        "freshnessScore": 50.88,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:36:42.917453",
+        "freshnessScore": 50.88,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:37:05.407280",
+        "freshnessScore": 99.95,
+        "riskLevel": "WARNING",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-17T14:37:15.536076",
+        "freshnessScore": 96.61,
+        "riskLevel": "MONITOR",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-17T14:49:57.344081",
+        "freshnessScore": 50.88,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:50:25.849724",
+        "freshnessScore": 50.88,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:50:34.666443",
+        "freshnessScore": 45.0,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-17T14:51:00.743986",
+        "freshnessScore": 35.95,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T10:15:36.012924",
+        "freshnessScore": 75.8,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T10:15:55.840389",
+        "freshnessScore": 99.86,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T10:16:03.153412",
+        "freshnessScore": 99.86,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T10:16:10.734185",
+        "freshnessScore": 99.9,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:13:13.432238",
+        "freshnessScore": 93.68,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T14:14:04.851514",
+        "freshnessScore": 99.86,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T14:14:16.444478",
+        "freshnessScore": 99.86,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T14:14:40.097411",
+        "freshnessScore": 75.8,
+        "riskLevel": "WARNING",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:14:56.476245",
+        "freshnessScore": 95.66,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T14:15:26.766178",
+        "freshnessScore": 95.66,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-18T14:16:45.112483",
+        "freshnessScore": 100.0,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:16:56.413140",
+        "freshnessScore": 100.0,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:17:04.075183",
+        "freshnessScore": 100.0,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:17:12.059211",
+        "freshnessScore": 100.0,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "WARNING"
+      },
+      {
+        "timestamp": "2026-11-18T14:32:31.215733",
+        "freshnessScore": 100.0,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-19T03:14:34.046152",
+        "freshnessScore": 64.68,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-19T03:14:58.352876",
+        "freshnessScore": 98.9,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-19T16:31:14.506460",
+        "freshnessScore": 98.09,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-19T16:33:24.344454",
+        "freshnessScore": 99.81,
+        "riskLevel": "MONITOR",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-20T02:49:02.286468",
+        "freshnessScore": 99.99,
+        "riskLevel": "VERIFIED_FRESH",
+        "status": "VERIFIED_FRESH"
+      },
+      {
+        "timestamp": "2026-11-20T02:49:34.237292",
+        "freshnessScore": 57.42,
+        "riskLevel": "ATTENTION_REQUIRED",
+        "status": "WARNING"
       }
     ],
     "passportUrl": "http://localhost:5173/passport/TF-APL-2026-001"
@@ -430,7 +658,7 @@
       "suspiciousQualityFlag": false,
       "reasons": [
         "Visual classifier confirmed fresh mango skin (freshmango)",
-        "Cold storage temperature optimal at 13.0°C",
+        "Cold storage temperature optimal at 13.0\u00b0C",
         "Humidity 85% and ethylene levels well within safe thresholds"
       ]
     },
@@ -477,7 +705,7 @@
       "suspiciousQualityFlag": false,
       "reasons": [
         "Visual classifier confirmed fresh grape cluster (freshgrapes)",
-        "Pre-cooling temperature strictly maintained at 1.5°C",
+        "Pre-cooling temperature strictly maintained at 1.5\u00b0C",
         "SO2 pad protection intact with zero fungal decay"
       ]
     },
@@ -524,7 +752,7 @@
       "suspiciousQualityFlag": false,
       "reasons": [
         "Visual classifier confirmed fresh guava surface (freshguava)",
-        "Controlled cold storage at 9.0°C preventing chilling injury",
+        "Controlled cold storage at 9.0\u00b0C preventing chilling injury",
         "Firmness retention index verified within grade-A export specifications"
       ]
     },

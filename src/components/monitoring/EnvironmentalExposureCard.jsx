@@ -1,9 +1,11 @@
 import { useState, useEffect } from "react";
 import { useTelemetry } from "../../context/TelemetryContext";
+import { useSensorData } from "../../context/SensorContext";
 import { getNodeEnvironment } from "../../services/sensorIntelligenceApi";
 
 function EnvironmentalExposureCard() {
   const { selectedNodeId, activeTelemetry } = useTelemetry();
+  const { sensorData } = useSensorData();
   const [intel, setIntel] = useState(null);
   const [loading, setLoading] = useState(false);
 
@@ -29,32 +31,31 @@ function EnvironmentalExposureCard() {
     };
   }, [selectedNodeId]);
 
-  // Real-time Decision Engine Adaptation on slider scale change
+  // Real-time Decision Engine Adaptation on slider scale change or live telemetry
   useEffect(() => {
-    if (!activeTelemetry?.sensors) return;
-    const s = activeTelemetry.sensors;
-    const temp = s.temperature?.value ?? 5.5;
-    const hum = s.humidity?.value ?? 71.0;
-    const voc = s.voc?.value ?? 1.5;
-    const gas = s.gas?.value ?? 0.42;
+    const temp = Number(sensorData.temperature ?? activeTelemetry?.sensors?.temperature?.value ?? 31.6);
+    const hum = Number(sensorData.humidity ?? activeTelemetry?.sensors?.humidity?.value ?? 71.5);
+    const voc = Number(sensorData.voc ?? activeTelemetry?.sensors?.voc?.value ?? 0.26);
+    const gas = Number(sensorData.ethylene ?? sensorData.gas ?? activeTelemetry?.sensors?.gas?.value ?? 0.24);
 
-    const envRisk = Math.min(100, Math.round(
-      Math.max(0, (temp - 5) * 3) +
-      Math.max(0, (hum - 70) * 0.7) +
-      (voc * 6) +
-      (gas * 20)
-    ));
+    const tempRisk = temp > 33.0 ? (temp - 33.0) * 8 : 4;
+    const humRisk = hum < 65 ? (65 - hum) * 1.2 : (hum > 80 ? (hum - 80) * 1.5 : 0);
+    const vocRisk = voc > 0.45 ? (voc - 0.45) * 35 : 0;
+    const gasRisk = gas > 0.40 ? (gas - 0.40) * 45 : 0;
+
+    const envRisk = Math.min(100, Math.round(tempRisk + humRisk + vocRisk + gasRisk));
 
     const status = envRisk >= 60 ? "CRITICAL_RISK" : envRisk >= 30 ? "SUBOPTIMAL" : "OPTIMAL";
     const factors = [];
-    if (temp > 25) factors.push(`Temperature excursion at ${temp}°C exceeds safety threshold (25°C).`);
-    else factors.push(`Cold chain temperature strictly maintained at ${temp}°C.`);
+    if (temp > 33.5) factors.push(`Temperature excursion at ${temp}°C exceeds Chennai ambient limit (33°C).`);
+    else factors.push(`Monitored ambient temperature stable at ${temp}°C.`);
 
-    if (hum > 75) factors.push(`High relative humidity (${hum}%) increases surface moisture risk.`);
+    if (hum > 80) factors.push(`High relative humidity (${hum}%) increases surface moisture risk.`);
+    else if (hum < 65) factors.push(`Dry ambient humidity (${hum}%) accelerates transpiration.`);
     else factors.push(`Relative humidity at ${hum}% is within standard bounds.`);
 
-    if (gas > 1.0) factors.push(`Spoilage gas emission spike detected at ${gas} ppm.`);
-    if (voc > 3.0) factors.push(`Elevated volatile organic compounds (${voc} ppm).`);
+    if (gas > 0.6) factors.push(`Spoilage gas emission spike detected at ${gas} ppm.`);
+    if (voc > 1.2) factors.push(`Elevated volatile organic compounds (${voc} ppm).`);
 
     const anomaliesList = [];
     if (temp > 25) {

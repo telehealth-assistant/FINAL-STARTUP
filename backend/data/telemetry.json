@@ -2822,30 +2822,30 @@
     "nodeId": "TF-NODE-01",
     "batchId": "TF-APL-2026-001",
     "shipmentId": "SHIP-APL-110",
-    "timestamp": "2026-11-15T06:19:45.123Z",
+    "timestamp": "2026-11-17T12:00:00.000Z",
     "sensors": {
       "temperature": {
-        "value": 22.5,
-        "unit": "\u00b0C",
+        "value": 31.6,
+        "unit": "°C",
         "status": "OK"
       },
       "humidity": {
-        "value": 70.5,
+        "value": 71.5,
         "unit": "%",
         "status": "OK"
       },
       "co2": {
-        "value": 588,
+        "value": 422,
         "unit": "ppm",
         "status": "OK"
       },
       "voc": {
-        "value": 1.5,
+        "value": 0.26,
         "unit": "ppm",
         "status": "OK"
       },
       "gas": {
-        "value": 0.42,
+        "value": 0.24,
         "unit": "ppm",
         "status": "OK"
       }
@@ -2853,16 +2853,16 @@
     "gps": {
       "latitude": 13.0827,
       "longitude": 80.2707,
-      "speedKmh": 38,
+      "speedKmh": 35,
       "status": "LOCKED"
     },
     "device": {
-      "batteryPercent": 85,
-      "signalStrengthDbm": -60,
+      "batteryPercent": 88,
+      "signalStrengthDbm": -62,
       "firmwareVersion": "1.0.0-HW"
     },
     "source": "hardware",
-    "telemetryId": "TEL-20261115-061945-F839",
-    "serverReceivedAt": "2026-11-15T06:19:45.129439+00:00"
+    "telemetryId": "TEL-20261117-120000-A101",
+    "serverReceivedAt": "2026-11-17T12:00:00.000000+00:00"
   }
 ]

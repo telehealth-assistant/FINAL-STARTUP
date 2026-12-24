@@ -16,6 +16,7 @@ import HardwareSensorControl from "../components/HardwareSensorControl/HardwareS
 import SensorOutputGraph from "../components/SensorOutputGraph/SensorOutputGraph";
 import { MonitoringBatchProvider } from "../context/MonitoringBatchContext";
 import { useTelemetry } from "../context/TelemetryContext";
+import { useSensorData } from "../context/SensorContext";
 
 function MonitoringHeader() {
   const {
@@ -28,6 +29,8 @@ function MonitoringHeader() {
     isLiveMode,
     toggleMode
   } = useTelemetry();
+
+  const { isOnlineMode, setIsOnlineMode } = useSensorData();
 
   const getStatusBadge = (status) => {
     switch (status) {
@@ -51,6 +54,16 @@ function MonitoringHeader() {
     return `${seconds} sec ago`;
   };
 
+  const handleModeSwitch = (toOnline) => {
+    if (toOnline && !isOnlineMode) {
+      setIsOnlineMode(true);
+      if (!isLiveMode) toggleMode();
+    } else if (!toOnline && isOnlineMode) {
+      setIsOnlineMode(false);
+      if (isLiveMode) toggleMode();
+    }
+  };
+
   return (
     <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-5 relative overflow-hidden">
       <div className="relative z-10">
@@ -62,6 +75,7 @@ function MonitoringHeader() {
         </div>
         <p className="text-slate-700 text-xs mt-1.5 font-semibold">
           Active Monitoring Target: <span className="font-extrabold text-blue-600">{selectedNodeId}</span> — Telemetry Heartbeat: <span className="font-extrabold text-blue-600">{getTimeAgo()}</span>
+          {isOnlineMode && <span className="ml-3 text-emerald-600">📡 Auto-updating every 60s</span>}
         </p>
       </div>
 
@@ -69,9 +83,9 @@ function MonitoringHeader() {
         {/* Mode Switcher Segmented Control */}
         <div className="flex items-center bg-slate-50 p-1 rounded-xl border border-slate-200">
           <button
-            onClick={() => { if (!isLiveMode) toggleMode(); }}
+            onClick={() => handleModeSwitch(true)}
             className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-              isLiveMode
+              isOnlineMode
                 ? "bg-blue-600 text-white shadow-xs"
                 : "text-slate-700 hover:text-blue-600"
             }`}
@@ -79,9 +93,9 @@ function MonitoringHeader() {
             📡 ONLINE MODE
           </button>
           <button
-            onClick={() => { if (isLiveMode) toggleMode(); }}
+            onClick={() => handleModeSwitch(false)}
             className={`px-3 py-1.5 rounded-lg text-xs font-extrabold transition-all cursor-pointer ${
-              !isLiveMode
+              !isOnlineMode
                 ? "bg-blue-600 text-white shadow-xs"
                 : "text-slate-700 hover:text-blue-600"
             }`}
@@ -120,6 +134,8 @@ function MonitoringHeader() {
 
 
 function Monitoring() {
+  const { isOnlineMode } = useSensorData();
+
   return (
     <div className="space-y-6">
       <MonitoringHeader />
@@ -130,7 +146,7 @@ function Monitoring() {
         <DeviceHealthCard nodeId="TF-NODE-02" />
       </div>
 
-      {/* Hardware Model Connection & Manual Sensor Control */}
+      {/* Hardware Model Connection & Interactive Sensor Control (Single Unified Slider Panel) */}
       <HardwareSensorControl />
 
       {/* Real-time Sensor Output Graph */}

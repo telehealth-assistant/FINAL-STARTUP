@@ -13,11 +13,12 @@ NODE_CONFIGS = {
         "firmwareVersion": "0.1.0",
         "gps_start": (13.0827, 80.2707),
         "gps_delta": (0.0005, 0.0008),
-        "base_temp": 5.5,
-        "base_hum": 71.0,
-        "base_co2": 600.0,
-        "base_voc": 1.5,
-        "base_gas": 0.42,
+        # Chennai-realistic ambient values
+        "base_temp": 31.5,    # °C  Chennai avg 30-33
+        "base_hum":  72.0,    # %   Chennai avg 65-80
+        "base_co2":  420.0,   # ppm outdoor ambient ~415
+        "base_voc":  0.35,    # ppm indoor ambient
+        "base_gas":  0.38,    # ppm ethylene fruit storage
         "battery": 85.0
     },
     "TF-NODE-02": {
@@ -26,11 +27,11 @@ NODE_CONFIGS = {
         "firmwareVersion": "0.1.0",
         "gps_start": (12.9716, 77.5946),
         "gps_delta": (-0.0004, -0.0006),
-        "base_temp": 4.8,
-        "base_hum": 88.0,
-        "base_co2": 520.0,
-        "base_voc": 1.1,
-        "base_gas": 0.35,
+        "base_temp": 32.1,    # slightly warmer node
+        "base_hum":  74.0,
+        "base_co2":  428.0,
+        "base_voc":  0.38,
+        "base_gas":  0.40,
         "battery": 92.0
     }
 }
@@ -80,11 +81,12 @@ class TelemetrySimulator:
         elif self.event == "battery_drop":
             self.battery = max(1.0, self.battery - 3.5)
 
-        # Clamp sensible minimums
-        self.hum = max(0.0, min(100.0, self.hum))
-        self.co2 = max(300.0, self.co2)
-        self.voc = max(0.0, self.voc)
-        self.gas = max(0.0, self.gas)
+        # Clamp to Chennai-realistic ambient ranges
+        self.temp = max(29.0, min(34.5, self.temp))
+        self.hum  = max(60.0, min(85.0, self.hum))
+        self.co2  = max(395.0, min(520.0, self.co2))
+        self.voc  = max(0.10, min(0.75, self.voc))
+        self.gas  = max(0.10, min(0.70, self.gas))
 
         # GPS step
         if speed > 0:

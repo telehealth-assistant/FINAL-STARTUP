@@ -7,7 +7,7 @@
     "name": "Krishnagiri to Chennai Port Apple Express",
     "status": "IN_TRANSIT",
     "transitState": "IN_TRANSIT",
-    "routeCondition": "ON_ROUTE",
+    "routeCondition": "ROUTE_DEVIATION",
     "origin": {
       "name": "Krishnagiri Cold Storage",
       "latitude": 12.5266,
@@ -55,23 +55,23 @@
       "expectedArrivalTime": "2026-09-05T08:30:00Z"
     },
     "actualRoute": {
-      "distanceKm": 598.84,
+      "distanceKm": 807.06,
       "durationMinutes": 210,
       "actualDepartureTime": "2026-09-05T04:05:00Z",
       "estimatedArrivalTime": "2026-09-05T08:38:00Z",
       "delayMinutes": 8,
       "delayStatus": "AT_RISK",
       "delayReason": "Demo Replay: Normal transit",
-      "progressPercent": 100,
-      "currentDeviationMeters": 0.0,
+      "progressPercent": 20,
+      "currentDeviationMeters": 3233.9,
       "maxDeviationMeters": 3233.9,
       "offRouteDurationMinutes": 7,
-      "deviationEventCount": 2
+      "deviationEventCount": 3
     },
     "gpsQuality": {
-      "pointsReceived": 641,
-      "validPoints": 626,
-      "rejectedPoints": 15,
+      "pointsReceived": 643,
+      "validPoints": 627,
+      "rejectedPoints": 16,
       "averageAccuracyMeters": 5.2,
       "longestGapSeconds": 35,
       "gpsState": "GPS_LOCKED"
@@ -2344,6 +2344,15 @@
         "accuracyM": 5.0,
         "nodeId": "TF-NODE-01",
         "source": "hardware"
+      },
+      {
+        "timestamp": "2026-11-17T12:52:29.607297+00:00",
+        "latitude": 12.58221,
+        "longitude": 78.42003,
+        "speedKmh": 62.0,
+        "accuracyM": 4.0,
+        "nodeId": "TF-NODE-01",
+        "source": "demo_replay"
       }
     ],
     "events": [
@@ -2413,6 +2422,17 @@
         },
         "severity": "INFO",
         "id": "EVT-006"
+      },
+      {
+        "eventType": "ROUTE_DEVIATION",
+        "timestamp": "2026-11-17T12:52:29.607297+00:00",
+        "description": "Shipment entered ROUTE_DEVIATION (3234m off planned route)",
+        "location": {
+          "latitude": 12.58221,
+          "longitude": 78.42003
+        },
+        "severity": "WARNING",
+        "id": "EVT-007"
       }
     ]
   },

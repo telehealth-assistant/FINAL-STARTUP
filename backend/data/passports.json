@@ -142,8 +142,8 @@
     "passportVersion": "1.0",
     "qrId": "QR-TF-APL-2026-001",
     "publicToken": "TR-VER-89A7B3E1F4C2D0E5",
-    "issuedAt": "2026-09-18T16:26:13.394698+00:00",
-    "lastUpdated": "2026-09-18T16:26:13.394698+00:00",
+    "issuedAt": "2026-12-24T11:24:35.720998+00:00",
+    "lastUpdated": "2026-12-24T11:24:35.720998+00:00",
     "product": {
       "name": "Premium Apple",
       "commodity": "APPLE",
@@ -178,32 +178,32 @@
         "averageHumidityPercent": 87.5,
         "highHumidityMinutes": 0.0
       },
-      "exposureRiskScore": 50,
+      "exposureRiskScore": 43,
       "sensorQualityScore": 65
     },
     "inspection": {
-      "inspectionCount": 819,
+      "inspectionCount": 908,
       "latestVisualStatus": "VERIFIED_FRESH",
       "visualRiskScore": 5,
       "detectedAnomalies": [],
       "imageQualityScore": 95,
-      "lastInspectedAt": "2026-09-18T16:25:46.197131+00:00"
+      "lastInspectedAt": "2026-11-23T11:39:38.024327+00:00"
     },
     "condition": {
       "status": "ATTENTION_REQUIRED",
-      "freshnessIndex": 74,
-      "freshnessRating": "GOOD",
-      "overallRiskScore": 25.5,
+      "freshnessIndex": 57,
+      "freshnessRating": "FAIR",
+      "overallRiskScore": 42.5,
       "confidence": 0.9,
-      "estimatedShelfLifeDays": 5.3,
+      "estimatedShelfLifeDays": 4.2,
       "actionableRecommendation": "Review storage environment parameters. Keep under regular observation."
     },
     "verification": {
       "verified": true,
       "verificationStatus": "ACTIVE",
       "issuer": "TraceFresh-AI Trust Protocol",
-      "lastVerifiedAt": "2026-09-18T16:26:13.394698+00:00"
+      "lastVerifiedAt": "2026-12-24T11:24:35.720998+00:00"
     },
-    "passportHash": "sha256:11b0680570e371084fcf67a85eb6236238723565777bb76d97bd011b06890605"
+    "passportHash": "sha256:3b3686b5898e9a15ac193d10f919fefc847e35f24cc7f294d61095b0e93a1b1c"
   }
 ]

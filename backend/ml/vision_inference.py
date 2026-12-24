@@ -67,7 +67,16 @@ def run_vision_inference(image_path_or_bytes, demo_scenario=None):
     class_label = classification.get("label", "").lower()
     if "rotten" in class_label and len(detections) == 0:
         w, h = pil_img.size
-        anomaly_label = "MOLD_LIKE" if "apple" in class_label else "DISCOLORATION" if "banana" in class_label else "ROT_LIKE_DAMAGE"
+        if "apple" in class_label:
+            anomaly_label = "MOLD_LIKE"
+        elif "banana" in class_label:
+            anomaly_label = "DISCOLORATION"
+        elif "grapes" in class_label:
+            anomaly_label = "SHRIVEL_AND_MOLD"
+        elif "mango" in class_label:
+            anomaly_label = "BLACK_ROT_SPOT"
+        else:
+            anomaly_label = "ROT_LIKE_DAMAGE"
         detections.append({
             "id": "DET-001",
             "label": anomaly_label,

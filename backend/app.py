@@ -1,6 +1,7 @@
+import os
 import logging
 from sqlalchemy import text
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 from config import Config
 from database.db import init_db, get_db_session
@@ -111,6 +112,12 @@ def home():
             "/api/public/verify/<token>"
         ]
     })
+
+
+@app.route("/uploads/<path:filename>")
+def serve_uploads(filename):
+    uploads_dir = os.path.join(os.path.dirname(__file__), "uploads")
+    return send_from_directory(uploads_dir, filename)
 
 
 # Global Centralized JSON Error Handlers

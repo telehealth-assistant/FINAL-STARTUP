@@ -3,13 +3,11 @@ CLASS_NAMES = [
     "freshbanana",
     "freshoranges",
     "freshgrapes",
-    "freshguava",
     "freshmango",
     "rottenapples",
     "rottenbanana",
     "rottenoranges",
     "rottengrapes",
-    "rottenguava",
     "rottenmango",
 ]
 
@@ -18,6 +16,5 @@ FRUIT_TYPES = [
     "banana",
     "orange",
     "grapes",
-    "guava",
     "mango",
 ]

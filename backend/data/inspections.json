@@ -30180,5 +30180,4696 @@
       "visualEvents": []
     },
     "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-DFF1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:06:33.005109+00:00",
+    "imagePath": "/uploads/inspections/insp_acb23286a561.jpg",
+    "imageHash": "c9e8bb92ee65073bbefeccdfe25e7e6416a2f7bd0380bf9a4c28eadbd132f31a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "506x900",
+        "brightness": 136.5,
+        "contrast": 39.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 73.93,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 8.53,
+        "freshbanana": 0.0,
+        "freshoranges": 1.11,
+        "rottenapples": 14.37,
+        "rottenbanana": 2.06,
+        "rottenoranges": 73.93
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.74,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 151,
+          "y": 270,
+          "width": 202,
+          "height": 360
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 39,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 39,
+      "visualStatus": "WARNING",
+      "confidence": 0.74,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.74,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 151,
+            "y": 270,
+            "width": 202,
+            "height": 360
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-98D8",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:06:50.890651+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-CABF",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:07:16.213401+00:00",
+    "imagePath": "/uploads/inspections/insp_0b13d0be716a.jpg",
+    "imageHash": "c9e8bb92ee65073bbefeccdfe25e7e6416a2f7bd0380bf9a4c28eadbd132f31a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "506x900",
+        "brightness": 136.5,
+        "contrast": 39.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 73.93,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 8.53,
+        "freshbanana": 0.0,
+        "freshoranges": 1.11,
+        "rottenapples": 14.37,
+        "rottenbanana": 2.06,
+        "rottenoranges": 73.93
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.74,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 151,
+          "y": 270,
+          "width": 202,
+          "height": 360
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 39,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 39,
+      "visualStatus": "WARNING",
+      "confidence": 0.74,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.74,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 151,
+            "y": 270,
+            "width": 202,
+            "height": 360
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-2B76",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:08:03.974996+00:00",
+    "imagePath": "/uploads/inspections/insp_df9983e129b8.jpg",
+    "imageHash": "327189e3adf912e0d2738837fd9ac31fb7b0b78f3ca8f910d04aad2c728f0ebd",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "230x212",
+        "brightness": 184.8,
+        "contrast": 79.1
+      }
+    },
+    "classification": {
+      "label": "freshapples",
+      "confidence": 50.48,
+      "class_id": 0,
+      "probabilities": {
+        "freshapples": 50.48,
+        "freshbanana": 6.67,
+        "freshoranges": 20.47,
+        "rottenapples": 18.74,
+        "rottenbanana": 0.0,
+        "rottenoranges": 3.65
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-003",
+        "label": "WAX_LIKE_APPEARANCE",
+        "confidence": 0.88,
+        "severity": "LOW",
+        "bbox": {
+          "x": 34,
+          "y": 31,
+          "width": 92,
+          "height": 84
+        },
+        "areaPercent": 2.0,
+        "explanation": "High specular reflection (2.0% area) consistent with a wax-like protective surface sheen."
+      }
+    ],
+    "totalAreaPercent": 2.0,
+    "severityAssessment": {
+      "severity": "MEDIUM",
+      "overallVisualStatus": "MONITOR",
+      "visualRiskScore": 16,
+      "summary": "Minor surface variations detected affecting 2.0% of produce surface."
+    },
+    "fusionInterface": {
+      "visualRisk": 16,
+      "visualStatus": "MONITOR",
+      "confidence": 0.5,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-003",
+          "label": "WAX_LIKE_APPEARANCE",
+          "confidence": 0.88,
+          "severity": "LOW",
+          "bbox": {
+            "x": 34,
+            "y": 31,
+            "width": 92,
+            "height": 84
+          },
+          "areaPercent": 2.0,
+          "explanation": "High specular reflection (2.0% area) consistent with a wax-like protective surface sheen."
+        }
+      ],
+      "visualEvents": [
+        "WAX_LIKE_APPEARANCE"
+      ]
+    },
+    "recommendation": "Minor surface variations detected affecting 2.0% of produce surface."
+  },
+  {
+    "inspectionId": "INS-20261111-3C0C",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:09:49.346623+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-47C4",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:32:59.915003+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0008",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T08:35:36.935334+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-C674",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T09:27:03.192044+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-ACF4",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T09:27:07.984828+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-CAF3",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T10:04:24.778652+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-B6BA",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T10:10:26.154296+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-016B",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T10:12:20.409482+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-4136",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:06:00.429343+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0D94",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:18:22.429422+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-8549",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:27:56.855135+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-F73D",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:27:59.451331+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-4461",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:38:00.917729+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-7F95",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:45:03.056653+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-B3DF",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:47:09.218830+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-9244",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:47:14.675290+00:00",
+    "imagePath": "/uploads/inspections/insp_297870fc5022.jpg",
+    "imageHash": "33470793dff1e3240d03d0de67f494f2159393cbc8ec6b9677cea81a0a4adc0a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "427x718",
+        "brightness": 85.7,
+        "contrast": 62.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 40.0,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 5.0,
+        "freshoranges": 0.0,
+        "rottenapples": 21.67,
+        "rottenbanana": 33.33,
+        "rottenoranges": 40.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.4,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 128,
+          "y": 215,
+          "width": 170,
+          "height": 287
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 27,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 27,
+      "visualStatus": "WARNING",
+      "confidence": 0.4,
+      "imageQuality": 100,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.4,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 128,
+            "y": 215,
+            "width": 170,
+            "height": 287
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-EFDA",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:50:48.541364+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-8ECD",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T12:51:08.418159+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-2186",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:20:02.050978+00:00",
+    "imagePath": "/uploads/inspections/insp_46e26f1feae2.jpg",
+    "imageHash": "c9e8bb92ee65073bbefeccdfe25e7e6416a2f7bd0380bf9a4c28eadbd132f31a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "506x900",
+        "brightness": 136.5,
+        "contrast": 39.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 73.93,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 8.53,
+        "freshbanana": 0.0,
+        "freshoranges": 1.11,
+        "rottenapples": 14.37,
+        "rottenbanana": 2.06,
+        "rottenoranges": 73.93
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.74,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 151,
+          "y": 270,
+          "width": 202,
+          "height": 360
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 39,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 39,
+      "visualStatus": "WARNING",
+      "confidence": 0.74,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.74,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 151,
+            "y": 270,
+            "width": 202,
+            "height": 360
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-80EA",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:26:31.758199+00:00",
+    "imagePath": "/uploads/inspections/insp_84f7ad75ae0e.jpg",
+    "imageHash": "c9e8bb92ee65073bbefeccdfe25e7e6416a2f7bd0380bf9a4c28eadbd132f31a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "506x900",
+        "brightness": 136.5,
+        "contrast": 39.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 73.93,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 8.53,
+        "freshbanana": 0.0,
+        "freshoranges": 1.11,
+        "rottenapples": 14.37,
+        "rottenbanana": 2.06,
+        "rottenoranges": 73.93
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.74,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 151,
+          "y": 270,
+          "width": 202,
+          "height": 360
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 39,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 39,
+      "visualStatus": "WARNING",
+      "confidence": 0.74,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.74,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 151,
+            "y": 270,
+            "width": 202,
+            "height": 360
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-9C3A",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:26:52.855776+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-B16B",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:27:11.769093+00:00",
+    "imagePath": "/uploads/inspections/insp_22bc1d1f4924.jpg",
+    "imageHash": "c9e8bb92ee65073bbefeccdfe25e7e6416a2f7bd0380bf9a4c28eadbd132f31a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 3.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "506x900",
+        "brightness": 136.5,
+        "contrast": 39.0
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 73.93,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 8.53,
+        "freshbanana": 0.0,
+        "freshoranges": 1.11,
+        "rottenapples": 14.37,
+        "rottenbanana": 2.06,
+        "rottenoranges": 73.93
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.74,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 151,
+          "y": 270,
+          "width": 202,
+          "height": 360
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 39,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 39,
+      "visualStatus": "WARNING",
+      "confidence": 0.74,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.74,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 151,
+            "y": 270,
+            "width": 202,
+            "height": 360
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-D010",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:27:34.883132+00:00",
+    "imagePath": "/uploads/inspections/insp_4507e40b656f.jpg",
+    "imageHash": "57cb22f5c7054d5486d2043e6f842c616457fc16bfd1971f562befd5f5145374",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.7 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "640x853",
+        "brightness": 98.6,
+        "contrast": 53.6
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 71.52,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 3.33,
+        "freshoranges": 1.81,
+        "rottenapples": 13.33,
+        "rottenbanana": 10.0,
+        "rottenoranges": 71.52
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.72,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 192,
+          "y": 255,
+          "width": 256,
+          "height": 341
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 38,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 38,
+      "visualStatus": "WARNING",
+      "confidence": 0.72,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.72,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 192,
+            "y": 255,
+            "width": 256,
+            "height": 341
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-2215",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:27:44.093423+00:00",
+    "imagePath": "/uploads/inspections/insp_20601e516313.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 45.0,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 5.0,
+        "freshbanana": 6.67,
+        "freshoranges": 6.67,
+        "rottenapples": 26.67,
+        "rottenbanana": 10.0,
+        "rottenoranges": 45.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.45,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 147,
+          "y": 97,
+          "width": 196,
+          "height": 129
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 29,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 29,
+      "visualStatus": "WARNING",
+      "confidence": 0.45,
+      "imageQuality": 100,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.45,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 147,
+            "y": 97,
+            "width": 196,
+            "height": 129
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-522F",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:27:53.409375+00:00",
+    "imagePath": "/uploads/inspections/insp_cac16e9451cd.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 50.88,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 5.0,
+        "freshoranges": 3.51,
+        "rottenapples": 27.11,
+        "rottenbanana": 13.51,
+        "rottenoranges": 50.88
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.51,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 31,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 31,
+      "visualStatus": "WARNING",
+      "confidence": 0.51,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.51,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-3679",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:32:26.870808+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0FC7",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:33:17.491665+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-8E6C",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:36:42.725272+00:00",
+    "imagePath": "/uploads/inspections/insp_70a02ded485c.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 50.88,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 5.0,
+        "freshoranges": 3.51,
+        "rottenapples": 27.11,
+        "rottenbanana": 13.51,
+        "rottenoranges": 50.88
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.51,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 31,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 31,
+      "visualStatus": "WARNING",
+      "confidence": 0.51,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.51,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-E396",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:37:05.278480+00:00",
+    "imagePath": "/uploads/inspections/insp_1b081cc4e592.jpg",
+    "imageHash": "d2a6b93c38ae33c0ad00d2065516fd3deaf0806c854ce3608ac89fc236210412",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.7 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "410x364",
+        "brightness": 178.2,
+        "contrast": 77.2
+      }
+    },
+    "classification": {
+      "label": "freshapples",
+      "confidence": 99.95,
+      "class_id": 0,
+      "probabilities": {
+        "freshapples": 99.95,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "rottenapples": 0.05,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "MOLD_LIKE",
+        "confidence": 0.91,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 102,
+          "y": 72,
+          "width": 143,
+          "height": 127
+        },
+        "areaPercent": 5.4,
+        "explanation": "Irregular surface patch (5.4% area) with color variance consistent with mold-like visual growth."
+      },
+      {
+        "id": "DET-003",
+        "label": "WAX_LIKE_APPEARANCE",
+        "confidence": 0.88,
+        "severity": "LOW",
+        "bbox": {
+          "x": 61,
+          "y": 54,
+          "width": 164,
+          "height": 145
+        },
+        "areaPercent": 2.9,
+        "explanation": "High specular reflection (2.9% area) consistent with a wax-like protective surface sheen."
+      }
+    ],
+    "totalAreaPercent": 8.3,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 65,
+      "summary": "High visual risk: 2 surface anomaly region(s) detected affecting 8.3% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 65,
+      "visualStatus": "WARNING",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "MOLD_LIKE",
+          "confidence": 0.91,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 102,
+            "y": 72,
+            "width": 143,
+            "height": 127
+          },
+          "areaPercent": 5.4,
+          "explanation": "Irregular surface patch (5.4% area) with color variance consistent with mold-like visual growth."
+        },
+        {
+          "id": "DET-003",
+          "label": "WAX_LIKE_APPEARANCE",
+          "confidence": 0.88,
+          "severity": "LOW",
+          "bbox": {
+            "x": 61,
+            "y": 54,
+            "width": 164,
+            "height": 145
+          },
+          "areaPercent": 2.9,
+          "explanation": "High specular reflection (2.9% area) consistent with a wax-like protective surface sheen."
+        }
+      ],
+      "visualEvents": [
+        "MOLD_LIKE",
+        "WAX_LIKE_APPEARANCE"
+      ]
+    },
+    "recommendation": "High visual risk: 2 surface anomaly region(s) detected affecting 8.3% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-E665",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:37:15.424737+00:00",
+    "imagePath": "/uploads/inspections/insp_3fdd50cbb964.jpg",
+    "imageHash": "9d4f31da877251775388cd1eb960996850525fc4ce3d6392ba5a5432eb631467",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "250x224",
+        "brightness": 207.9,
+        "contrast": 36.3
+      }
+    },
+    "classification": {
+      "label": "freshapples",
+      "confidence": 96.61,
+      "class_id": 0,
+      "probabilities": {
+        "freshapples": 96.61,
+        "freshbanana": 3.33,
+        "freshoranges": 0.0,
+        "rottenapples": 0.05,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-003",
+        "label": "WAX_LIKE_APPEARANCE",
+        "confidence": 0.88,
+        "severity": "LOW",
+        "bbox": {
+          "x": 37,
+          "y": 33,
+          "width": 100,
+          "height": 89
+        },
+        "areaPercent": 1.6,
+        "explanation": "High specular reflection (1.6% area) consistent with a wax-like protective surface sheen."
+      }
+    ],
+    "totalAreaPercent": 1.6,
+    "severityAssessment": {
+      "severity": "MEDIUM",
+      "overallVisualStatus": "MONITOR",
+      "visualRiskScore": 15,
+      "summary": "Minor surface variations detected affecting 1.6% of produce surface."
+    },
+    "fusionInterface": {
+      "visualRisk": 15,
+      "visualStatus": "MONITOR",
+      "confidence": 0.97,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-003",
+          "label": "WAX_LIKE_APPEARANCE",
+          "confidence": 0.88,
+          "severity": "LOW",
+          "bbox": {
+            "x": 37,
+            "y": 33,
+            "width": 100,
+            "height": 89
+          },
+          "areaPercent": 1.6,
+          "explanation": "High specular reflection (1.6% area) consistent with a wax-like protective surface sheen."
+        }
+      ],
+      "visualEvents": [
+        "WAX_LIKE_APPEARANCE"
+      ]
+    },
+    "recommendation": "Minor surface variations detected affecting 1.6% of produce surface."
+  },
+  {
+    "inspectionId": "INS-20261111-D919",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:49:57.150604+00:00",
+    "imagePath": "/uploads/inspections/insp_ec1e527e0675.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 50.88,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 5.0,
+        "freshoranges": 3.51,
+        "rottenapples": 27.11,
+        "rottenbanana": 13.51,
+        "rottenoranges": 50.88
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.51,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 31,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 31,
+      "visualStatus": "WARNING",
+      "confidence": 0.51,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.51,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-2B19",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:50:25.655542+00:00",
+    "imagePath": "/uploads/inspections/insp_8e6c99f7e7d2.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 50.88,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 5.0,
+        "freshoranges": 3.51,
+        "rottenapples": 27.11,
+        "rottenbanana": 13.51,
+        "rottenoranges": 50.88
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.51,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 31,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 31,
+      "visualStatus": "WARNING",
+      "confidence": 0.51,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.51,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-C500",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:50:34.579834+00:00",
+    "imagePath": "/uploads/inspections/insp_8212bd1eda1c.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 45.0,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 5.0,
+        "freshbanana": 6.67,
+        "freshoranges": 6.67,
+        "rottenapples": 26.67,
+        "rottenbanana": 10.0,
+        "rottenoranges": 45.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.45,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 147,
+          "y": 97,
+          "width": 196,
+          "height": 129
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 29,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 29,
+      "visualStatus": "WARNING",
+      "confidence": 0.45,
+      "imageQuality": 100,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.45,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 147,
+            "y": 97,
+            "width": 196,
+            "height": 129
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-6198",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-17T14:51:00.590822+00:00",
+    "imagePath": "/uploads/inspections/insp_9d941f0a76be.jpg",
+    "imageHash": "345289b59f08ab481e8ed6dc5cef7faa508358958492203fd0fa1f4e2d75f998",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.3 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "612x408",
+        "brightness": 112.3,
+        "contrast": 40.9
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 35.95,
+      "class_id": 5,
+      "probabilities": {
+        "freshapples": 16.81,
+        "freshbanana": 7.38,
+        "freshoranges": 0.0,
+        "rottenapples": 15.99,
+        "rottenbanana": 23.87,
+        "rottenoranges": 35.95
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.36,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 183,
+          "y": 122,
+          "width": 244,
+          "height": 163
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 26,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 26,
+      "visualStatus": "WARNING",
+      "confidence": 0.36,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.36,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 183,
+            "y": 122,
+            "width": 244,
+            "height": 163
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-EC51",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T10:15:35.587169+00:00",
+    "imagePath": "/uploads/inspections/insp_e9b8a7a2e00d.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 75.8,
+      "class_id": 7,
+      "probabilities": {
+        "freshapples": 0.03,
+        "freshbanana": 0.01,
+        "freshoranges": 1.85,
+        "freshgrapes": 0.01,
+        "freshmango": 0.01,
+        "rottenapples": 21.95,
+        "rottenbanana": 0.2,
+        "rottenoranges": 75.8,
+        "rottengrapes": 0.01,
+        "rottenmango": 0.15
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.76,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 40,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 40,
+      "visualStatus": "WARNING",
+      "confidence": 0.76,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.76,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-7C62",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T10:15:55.588335+00:00",
+    "imagePath": "/uploads/inspections/insp_ffd52ee2e039.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 99.86,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 0.04,
+        "freshbanana": 0.05,
+        "freshoranges": 99.86,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.01,
+        "rottenbanana": 0.01,
+        "rottenoranges": 0.02,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 100,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-6167",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T10:16:02.899335+00:00",
+    "imagePath": "/uploads/inspections/insp_d9aef0dd990e.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 99.86,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 0.04,
+        "freshbanana": 0.05,
+        "freshoranges": 99.86,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.01,
+        "rottenbanana": 0.01,
+        "rottenoranges": 0.02,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 100,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-3FE4",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T10:16:10.436079+00:00",
+    "imagePath": "/uploads/inspections/insp_347f65e6bd7b.jpg",
+    "imageHash": "57cb22f5c7054d5486d2043e6f842c616457fc16bfd1971f562befd5f5145374",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.7 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "640x853",
+        "brightness": 98.6,
+        "contrast": 53.6
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 99.9,
+      "class_id": 7,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.09,
+        "rottenbanana": 0.0,
+        "rottenoranges": 99.9,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 1.0,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 192,
+          "y": 255,
+          "width": 256,
+          "height": 341
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 48,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 48,
+      "visualStatus": "WARNING",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 1.0,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 192,
+            "y": 255,
+            "width": 256,
+            "height": 341
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-48E6",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:12:51.281667+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-576E",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:13:13.116881+00:00",
+    "imagePath": "/uploads/inspections/insp_6af7c3552ddb.jpg",
+    "imageHash": "345289b59f08ab481e8ed6dc5cef7faa508358958492203fd0fa1f4e2d75f998",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.3 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "612x408",
+        "brightness": 112.3,
+        "contrast": 40.9
+      }
+    },
+    "classification": {
+      "label": "freshapples",
+      "confidence": 93.68,
+      "class_id": 0,
+      "probabilities": {
+        "freshapples": 93.68,
+        "freshbanana": 0.04,
+        "freshoranges": 0.56,
+        "freshgrapes": 0.02,
+        "freshmango": 0.01,
+        "rottenapples": 0.6,
+        "rottenbanana": 0.14,
+        "rottenoranges": 4.74,
+        "rottengrapes": 0.03,
+        "rottenmango": 0.17
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.94,
+      "imageQuality": 75,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-06D3",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:13:46.139106+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "rottenapples",
+      "confidence": 94.2
+    },
+    "detections": [
+      {
+        "id": "DET-DEMO-01",
+        "label": "MOLD_LIKE",
+        "confidence": 0.94,
+        "severity": "CRITICAL",
+        "bbox": {
+          "x": 100,
+          "y": 80,
+          "width": 160,
+          "height": 160
+        },
+        "areaPercent": 6.8,
+        "explanation": "Visible irregular white/green surface region consistent with mold-like visual growth."
+      }
+    ],
+    "totalAreaPercent": 6.8,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 53,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 6.8% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 53,
+      "visualStatus": "WARNING",
+      "confidence": 0.94,
+      "imageQuality": 95,
+      "detections": [
+        {
+          "id": "DET-DEMO-01",
+          "label": "MOLD_LIKE",
+          "confidence": 0.94,
+          "severity": "CRITICAL",
+          "bbox": {
+            "x": 100,
+            "y": 80,
+            "width": 160,
+            "height": 160
+          },
+          "areaPercent": 6.8,
+          "explanation": "Visible irregular white/green surface region consistent with mold-like visual growth."
+        }
+      ],
+      "visualEvents": [
+        "MOLD_LIKE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 6.8% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-7375",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:13:48.231062+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "rottenbanana",
+      "confidence": 88.5
+    },
+    "detections": [
+      {
+        "id": "DET-DEMO-02",
+        "label": "DISCOLORATION",
+        "confidence": 0.88,
+        "severity": "MEDIUM",
+        "bbox": {
+          "x": 120,
+          "y": 140,
+          "width": 140,
+          "height": 140
+        },
+        "areaPercent": 4.2,
+        "explanation": "Browning surface region consistent with thermal or mechanical discoloration."
+      }
+    ],
+    "totalAreaPercent": 4.2,
+    "severityAssessment": {
+      "severity": "HIGH",
+      "overallVisualStatus": "ATTENTION_REQUIRED",
+      "visualRiskScore": 30,
+      "summary": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended."
+    },
+    "fusionInterface": {
+      "visualRisk": 30,
+      "visualStatus": "ATTENTION_REQUIRED",
+      "confidence": 0.89,
+      "imageQuality": 95,
+      "detections": [
+        {
+          "id": "DET-DEMO-02",
+          "label": "DISCOLORATION",
+          "confidence": 0.88,
+          "severity": "MEDIUM",
+          "bbox": {
+            "x": 120,
+            "y": 140,
+            "width": 140,
+            "height": 140
+          },
+          "areaPercent": 4.2,
+          "explanation": "Browning surface region consistent with thermal or mechanical discoloration."
+        }
+      ],
+      "visualEvents": [
+        "DISCOLORATION"
+      ]
+    },
+    "recommendation": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended."
+  },
+  {
+    "inspectionId": "INS-20261111-AB8D",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:14:04.631318+00:00",
+    "imagePath": "/uploads/inspections/insp_3adf68fed24a.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 99.86,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 0.04,
+        "freshbanana": 0.05,
+        "freshoranges": 99.86,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.01,
+        "rottenbanana": 0.01,
+        "rottenoranges": 0.02,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 100,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-D0E6",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:14:16.166805+00:00",
+    "imagePath": "/uploads/inspections/insp_fb6a43d1d18a.jpg",
+    "imageHash": "579ed210a88a70d4b8f8399dbd00f12ec98082771e8ad23c5a27b2b82e224e73",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 100,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "490x324",
+        "brightness": 88.7,
+        "contrast": 44.8
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 99.86,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 0.04,
+        "freshbanana": 0.05,
+        "freshoranges": 99.86,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.01,
+        "rottenbanana": 0.01,
+        "rottenoranges": 0.02,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 100,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-A8CD",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:14:39.154716+00:00",
+    "imagePath": "/uploads/inspections/insp_c9e947c7c710.jpg",
+    "imageHash": "2d63ef39bb111ef90d22800b33368ea899f4b143745057546f5dbedc2759d2c7",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.4 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "720x1280",
+        "brightness": 114.6,
+        "contrast": 46.7
+      }
+    },
+    "classification": {
+      "label": "rottenoranges",
+      "confidence": 75.8,
+      "class_id": 7,
+      "probabilities": {
+        "freshapples": 0.03,
+        "freshbanana": 0.01,
+        "freshoranges": 1.85,
+        "freshgrapes": 0.01,
+        "freshmango": 0.01,
+        "rottenapples": 21.95,
+        "rottenbanana": 0.2,
+        "rottenoranges": 75.8,
+        "rottengrapes": 0.01,
+        "rottenmango": 0.15
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "ROT_LIKE_DAMAGE",
+        "confidence": 0.76,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 216,
+          "y": 384,
+          "width": 288,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenoranges visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "CRITICAL",
+      "overallVisualStatus": "WARNING",
+      "visualRiskScore": 40,
+      "summary": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+    },
+    "fusionInterface": {
+      "visualRisk": 40,
+      "visualStatus": "WARNING",
+      "confidence": 0.76,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "ROT_LIKE_DAMAGE",
+          "confidence": 0.76,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 216,
+            "y": 384,
+            "width": 288,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenoranges visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "ROT_LIKE_DAMAGE"
+      ]
+    },
+    "recommendation": "High visual risk: 1 surface anomaly region(s) detected affecting 4.5% of surface area."
+  },
+  {
+    "inspectionId": "INS-20261111-E19B",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:14:56.187833+00:00",
+    "imagePath": "/uploads/inspections/insp_d55bb0e8c2cf.jpg",
+    "imageHash": "f572070745fc223e99c7b3e515eb43f365943d2731e0a5c93231727f2161d10f",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 80,
+      "status": "GOOD",
+      "issues": [
+        "Low image contrast (StdDev 18.9 < 20)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "532x360",
+        "brightness": 110.7,
+        "contrast": 18.9
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 95.66,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 3.71,
+        "freshbanana": 0.0,
+        "freshoranges": 95.66,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.15,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.48,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.96,
+      "imageQuality": 80,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-2EEF",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:15:26.480747+00:00",
+    "imagePath": "/uploads/inspections/insp_5cc221cb42ac.jpg",
+    "imageHash": "f572070745fc223e99c7b3e515eb43f365943d2731e0a5c93231727f2161d10f",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 80,
+      "status": "GOOD",
+      "issues": [
+        "Low image contrast (StdDev 18.9 < 20)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "532x360",
+        "brightness": 110.7,
+        "contrast": 18.9
+      }
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 95.66,
+      "class_id": 2,
+      "probabilities": {
+        "freshapples": 3.71,
+        "freshbanana": 0.0,
+        "freshoranges": 95.66,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.15,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.48,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.96,
+      "imageQuality": 80,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-9B1F",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:16:44.735455+00:00",
+    "imagePath": "/uploads/inspections/insp_35dcb99b536b.jpg",
+    "imageHash": "2c61272445c0de653e6b93718207fe5dfbcc0ae433c39b40e3c3b63796199dcc",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.0 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 149.6,
+        "contrast": 43.2
+      }
+    },
+    "classification": {
+      "label": "rottenmango",
+      "confidence": 100.0,
+      "class_id": 9,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 100.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "BLACK_ROT_SPOT",
+        "confidence": 1.0,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 288,
+          "y": 384,
+          "width": 384,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenmango visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 10,
+      "summary": "Produce surface meets visual baseline standards with minimal minor variations."
+    },
+    "fusionInterface": {
+      "visualRisk": 10,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "BLACK_ROT_SPOT",
+          "confidence": 1.0,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 288,
+            "y": 384,
+            "width": 384,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenmango visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "BLACK_ROT_SPOT"
+      ]
+    },
+    "recommendation": "Produce surface meets visual baseline standards with minimal minor variations."
+  },
+  {
+    "inspectionId": "INS-20261111-A72C",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:16:56.009347+00:00",
+    "imagePath": "/uploads/inspections/insp_c1c8a59fada2.jpg",
+    "imageHash": "c49a6518387e3c571797c7caacbd266002f190d8267a462e0d90a396eb69644f",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.6 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 148.8,
+        "contrast": 41.9
+      }
+    },
+    "classification": {
+      "label": "rottenmango",
+      "confidence": 100.0,
+      "class_id": 9,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 100.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "BLACK_ROT_SPOT",
+        "confidence": 1.0,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 288,
+          "y": 384,
+          "width": 384,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenmango visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 10,
+      "summary": "Produce surface meets visual baseline standards with minimal minor variations."
+    },
+    "fusionInterface": {
+      "visualRisk": 10,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "BLACK_ROT_SPOT",
+          "confidence": 1.0,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 288,
+            "y": 384,
+            "width": 384,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenmango visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "BLACK_ROT_SPOT"
+      ]
+    },
+    "recommendation": "Produce surface meets visual baseline standards with minimal minor variations."
+  },
+  {
+    "inspectionId": "INS-20261111-9F85",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:17:03.645934+00:00",
+    "imagePath": "/uploads/inspections/insp_85c40a61357a.jpg",
+    "imageHash": "c49a6518387e3c571797c7caacbd266002f190d8267a462e0d90a396eb69644f",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.6 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 148.8,
+        "contrast": 41.9
+      }
+    },
+    "classification": {
+      "label": "rottenmango",
+      "confidence": 100.0,
+      "class_id": 9,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 100.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "BLACK_ROT_SPOT",
+        "confidence": 1.0,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 288,
+          "y": 384,
+          "width": 384,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenmango visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 10,
+      "summary": "Produce surface meets visual baseline standards with minimal minor variations."
+    },
+    "fusionInterface": {
+      "visualRisk": 10,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "BLACK_ROT_SPOT",
+          "confidence": 1.0,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 288,
+            "y": 384,
+            "width": 384,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenmango visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "BLACK_ROT_SPOT"
+      ]
+    },
+    "recommendation": "Produce surface meets visual baseline standards with minimal minor variations."
+  },
+  {
+    "inspectionId": "INS-20261111-6A78",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:17:11.689350+00:00",
+    "imagePath": "/uploads/inspections/insp_6cbd73e6e8df.jpg",
+    "imageHash": "753004e7a941df34ce98452ecd009a621e0d643337681ba255e36a50b5e3d144",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.3 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 158.1,
+        "contrast": 54.4
+      }
+    },
+    "classification": {
+      "label": "rottenmango",
+      "confidence": 100.0,
+      "class_id": 9,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 100.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "BLACK_ROT_SPOT",
+        "confidence": 1.0,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 288,
+          "y": 384,
+          "width": 384,
+          "height": 512
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenmango visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 10,
+      "summary": "Produce surface meets visual baseline standards with minimal minor variations."
+    },
+    "fusionInterface": {
+      "visualRisk": 10,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 75,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "BLACK_ROT_SPOT",
+          "confidence": 1.0,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 288,
+            "y": 384,
+            "width": 384,
+            "height": 512
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenmango visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "BLACK_ROT_SPOT"
+      ]
+    },
+    "recommendation": "Produce surface meets visual baseline standards with minimal minor variations."
+  },
+  {
+    "inspectionId": "INS-20261111-A8BF",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:32:30.876691+00:00",
+    "imagePath": "/uploads/inspections/insp_ef3f987b9878.jpg",
+    "imageHash": "20deb9e99353c406e7f1ce6be02e5c2f8f695f2b609d2c933c2e2aa60d60f92c",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": false,
+      "qualityScore": 0,
+      "status": "INVALID_PRODUCE",
+      "issues": [
+        "Image lacks organic produce color profile (Organic spectrum: 6.2%)",
+        "Uploaded image does not appear to be a fruit or vegetable."
+      ],
+      "recommendation": "PLEASE_SELECT_FRUIT_OR_VEGETABLE_IMAGE"
+    },
+    "classification": {
+      "label": "freshgrapes",
+      "confidence": 100.0,
+      "class_id": 3,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 100.0,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 0,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-049D",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T14:32:47.725590+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-3CE1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T15:17:23.595036+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0926",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T15:17:35.658177+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0B60",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T15:25:13.972184+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-A01D",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-18T16:17:03.935440+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0128",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T03:13:01.001880+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-F2E1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T03:14:15.478677+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-06FC",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T03:14:32.847776+00:00",
+    "imagePath": "/uploads/inspections/insp_916083c7c172.jpg",
+    "imageHash": "96787ff0b5d3a4302e1e175d88a01565fbf530b2db5e53881e2c225a670f0c78",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 50,
+      "status": "FAIR",
+      "issues": [
+        "Overexposed / Glare detected (Luminance 241.0 > 220)",
+        "Blur / Out-of-focus image detected (Gradient sharpness 2.8 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "832x938",
+        "brightness": 241.0,
+        "contrast": 30.3
+      }
+    },
+    "classification": {
+      "label": "freshbanana",
+      "confidence": 64.68,
+      "class_id": 1,
+      "probabilities": {
+        "freshapples": 0.84,
+        "freshbanana": 64.68,
+        "freshoranges": 0.17,
+        "freshgrapes": 2.93,
+        "freshmango": 12.76,
+        "rottenapples": 0.15,
+        "rottenbanana": 7.02,
+        "rottenoranges": 10.91,
+        "rottengrapes": 0.35,
+        "rottenmango": 0.18
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.65,
+      "imageQuality": 50,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-F790",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T03:14:57.647984+00:00",
+    "imagePath": "/uploads/inspections/insp_4a8b5af20f8f.jpg",
+    "imageHash": "27092a0b22ee6ded601f53460be0fb2f37fc2dc022ff0871a29cd0877514c8b9",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 1.1 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 155.9,
+        "contrast": 22.4
+      }
+    },
+    "classification": {
+      "label": "freshmango",
+      "confidence": 98.9,
+      "class_id": 4,
+      "probabilities": {
+        "freshapples": 1.1,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 0.0,
+        "freshmango": 98.9,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.99,
+      "imageQuality": 75,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-6758",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T15:31:34.077057+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-A5DE",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T16:30:52.460090+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-BF1B",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T16:31:13.915930+00:00",
+    "imagePath": "/uploads/inspections/insp_8eca69f08ecb.jpg",
+    "imageHash": "3916ea3d6b35483b64f3f4670acfe100b584861f5a0ba61fe4d98d58cd997b5c",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 75,
+      "status": "FAIR",
+      "issues": [
+        "Blur / Out-of-focus image detected (Gradient sharpness 0.9 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "960x1280",
+        "brightness": 160.3,
+        "contrast": 21.6
+      }
+    },
+    "classification": {
+      "label": "freshmango",
+      "confidence": 98.09,
+      "class_id": 4,
+      "probabilities": {
+        "freshapples": 1.9,
+        "freshbanana": 0.0,
+        "freshoranges": 0.02,
+        "freshgrapes": 0.0,
+        "freshmango": 98.09,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.98,
+      "imageQuality": 75,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-553F",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T16:33:22.430958+00:00",
+    "imagePath": "/uploads/inspections/insp_f1b9b79a25bf.jpg",
+    "imageHash": "ddc4ce9a7f3eca38bd8c2ffe48efb32cc0d4bdd9bc24a422b7c709859ec33782",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": true,
+      "qualityScore": 50,
+      "status": "FAIR",
+      "issues": [
+        "Overexposed / Glare detected (Luminance 243.4 > 220)",
+        "Blur / Out-of-focus image detected (Gradient sharpness 0.2 < 3.5)"
+      ],
+      "recommendation": "ACCEPTABLE",
+      "metrics": {
+        "resolution": "2176x3228",
+        "brightness": 243.4,
+        "contrast": 38.2
+      }
+    },
+    "classification": {
+      "label": "freshmango",
+      "confidence": 99.81,
+      "class_id": 4,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.18,
+        "freshoranges": 0.01,
+        "freshgrapes": 0.0,
+        "freshmango": 99.81,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-003",
+        "label": "WAX_LIKE_APPEARANCE",
+        "confidence": 0.88,
+        "severity": "LOW",
+        "bbox": {
+          "x": 326,
+          "y": 484,
+          "width": 870,
+          "height": 1291
+        },
+        "areaPercent": 3.2,
+        "explanation": "High specular reflection (3.2% area) consistent with a wax-like protective surface sheen."
+      }
+    ],
+    "totalAreaPercent": 3.2,
+    "severityAssessment": {
+      "severity": "MEDIUM",
+      "overallVisualStatus": "MONITOR",
+      "visualRiskScore": 18,
+      "summary": "Minor surface variations detected affecting 3.2% of produce surface."
+    },
+    "fusionInterface": {
+      "visualRisk": 18,
+      "visualStatus": "MONITOR",
+      "confidence": 1.0,
+      "imageQuality": 50,
+      "detections": [
+        {
+          "id": "DET-003",
+          "label": "WAX_LIKE_APPEARANCE",
+          "confidence": 0.88,
+          "severity": "LOW",
+          "bbox": {
+            "x": 326,
+            "y": 484,
+            "width": 870,
+            "height": 1291
+          },
+          "areaPercent": 3.2,
+          "explanation": "High specular reflection (3.2% area) consistent with a wax-like protective surface sheen."
+        }
+      ],
+      "visualEvents": [
+        "WAX_LIKE_APPEARANCE"
+      ]
+    },
+    "recommendation": "Minor surface variations detected affecting 3.2% of produce surface."
+  },
+  {
+    "inspectionId": "INS-20261111-F748",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-19T17:23:08.701724+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0F49",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:36:35.438096+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-99AD",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:48:51.202111+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-D5A5",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:49:01.959178+00:00",
+    "imagePath": "/uploads/inspections/insp_7e92daa55c43.jpg",
+    "imageHash": "8194f216b764c6d5f2af148bdf1c417cdf0348f9b25ca35ff7a8285fd7c6336a",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": false,
+      "qualityScore": 0,
+      "status": "INVALID_PRODUCE",
+      "issues": [
+        "Image lacks organic produce color profile (Organic spectrum: 0.0%)",
+        "Uploaded image does not appear to be a fruit or vegetable."
+      ],
+      "recommendation": "PLEASE_SELECT_FRUIT_OR_VEGETABLE_IMAGE"
+    },
+    "classification": {
+      "label": "freshgrapes",
+      "confidence": 99.99,
+      "class_id": 3,
+      "probabilities": {
+        "freshapples": 0.0,
+        "freshbanana": 0.0,
+        "freshoranges": 0.0,
+        "freshgrapes": 99.99,
+        "freshmango": 0.0,
+        "rottenapples": 0.0,
+        "rottenbanana": 0.0,
+        "rottenoranges": 0.0,
+        "rottengrapes": 0.0,
+        "rottenmango": 0.0
+      }
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 1.0,
+      "imageQuality": 0,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-84B3",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:49:33.780717+00:00",
+    "imagePath": "/uploads/inspections/insp_3747831f871d.jpg",
+    "imageHash": "77f9c310f33e1d1a325554b4c9119b96036bb832ef4588e1afbf89c261fe4f49",
+    "source": "UPLOAD",
+    "imageQuality": {
+      "isProduce": false,
+      "qualityScore": 0,
+      "status": "INVALID_PRODUCE",
+      "issues": [
+        "Image lacks organic produce color profile (Organic spectrum: 0.0%)",
+        "Uploaded image does not appear to be a fruit or vegetable."
+      ],
+      "recommendation": "PLEASE_SELECT_FRUIT_OR_VEGETABLE_IMAGE"
+    },
+    "classification": {
+      "label": "rottenbanana",
+      "confidence": 57.42,
+      "class_id": 6,
+      "probabilities": {
+        "freshapples": 0.04,
+        "freshbanana": 0.02,
+        "freshoranges": 0.01,
+        "freshgrapes": 0.08,
+        "freshmango": 0.01,
+        "rottenapples": 0.05,
+        "rottenbanana": 57.42,
+        "rottenoranges": 0.06,
+        "rottengrapes": 0.48,
+        "rottenmango": 41.83
+      }
+    },
+    "detections": [
+      {
+        "id": "DET-001",
+        "label": "DISCOLORATION",
+        "confidence": 0.57,
+        "severity": "HIGH",
+        "bbox": {
+          "x": 384,
+          "y": 216,
+          "width": 512,
+          "height": 288
+        },
+        "areaPercent": 4.5,
+        "explanation": "Model identified rottenbanana visual characteristics."
+      }
+    ],
+    "totalAreaPercent": 4.5,
+    "severityAssessment": {
+      "severity": "HIGH",
+      "overallVisualStatus": "ATTENTION_REQUIRED",
+      "visualRiskScore": 23,
+      "summary": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended."
+    },
+    "fusionInterface": {
+      "visualRisk": 23,
+      "visualStatus": "ATTENTION_REQUIRED",
+      "confidence": 0.57,
+      "imageQuality": 0,
+      "detections": [
+        {
+          "id": "DET-001",
+          "label": "DISCOLORATION",
+          "confidence": 0.57,
+          "severity": "HIGH",
+          "bbox": {
+            "x": 384,
+            "y": 216,
+            "width": 512,
+            "height": 288
+          },
+          "areaPercent": 4.5,
+          "explanation": "Model identified rottenbanana visual characteristics."
+        }
+      ],
+      "visualEvents": [
+        "DISCOLORATION"
+      ]
+    },
+    "recommendation": "Moderate visual risk: 1 surface anomaly region(s) detected. Close monitoring recommended."
+  },
+  {
+    "inspectionId": "INS-20261111-C889",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:50:09.972721+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-245B",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:52:01.668762+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-17D1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T02:54:06.263784+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-A1C4",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T04:12:54.874348+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-A8CC",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T08:12:09.764481+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-0911",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-20T08:12:49.605254+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-1CB0",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-23T03:42:54.179780+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-E79E",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-23T04:13:55.788452+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-EBF4",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-23T04:14:03.006087+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-05A2",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-23T04:15:32.272432+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
+  },
+  {
+    "inspectionId": "INS-20261111-8DF1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "timestamp": "2026-11-23T11:39:38.024327+00:00",
+    "imagePath": "/uploads/inspections/demo_sample.jpg",
+    "imageHash": "demo_hash_12345",
+    "source": "DEMO",
+    "imageQuality": {
+      "qualityScore": 95,
+      "status": "GOOD",
+      "issues": [],
+      "recommendation": "ACCEPTABLE"
+    },
+    "classification": {
+      "label": "freshoranges",
+      "confidence": 97.5
+    },
+    "detections": [],
+    "totalAreaPercent": 0.0,
+    "severityAssessment": {
+      "severity": "LOW",
+      "overallVisualStatus": "VERIFIED_FRESH",
+      "visualRiskScore": 5,
+      "summary": "No visible surface anomalies detected. Produce surface appears healthy."
+    },
+    "fusionInterface": {
+      "visualRisk": 5,
+      "visualStatus": "VERIFIED_FRESH",
+      "confidence": 0.97,
+      "imageQuality": 95,
+      "detections": [],
+      "visualEvents": []
+    },
+    "recommendation": "No visible surface anomalies detected. Produce surface appears healthy."
   }
 ]

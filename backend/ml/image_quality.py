@@ -49,8 +49,9 @@ def validate_produce_color_spectrum(pil_image):
     organic_ratio = (organic_color_pixels / max(1, total_samples)) * 100.0
     blue_ratio = (non_organic_blue_pixels / max(1, total_samples)) * 100.0
 
-    # Low organic color ratio (< 15%) or overwhelming synthetic blue/grey (> 60%)
-    if organic_ratio < 15.0 or blue_ratio > 60.0:
+    # Low organic color ratio (< 0.3%) indicates an image with zero produce features (e.g. text/blank screenshot).
+    # Allows isolated berries/grapes on plates or countertops (which occupy 1% - 8% of the frame).
+    if organic_ratio < 0.3 or blue_ratio > 80.0:
         return False, f"Image lacks organic produce color profile (Organic spectrum: {organic_ratio:.1f}%)"
 
     return True, "Valid produce color profile"

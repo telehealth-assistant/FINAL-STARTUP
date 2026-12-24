@@ -60,37 +60,37 @@ export default function FusionDecisionCard() {
     handleRunDemo("ALL_GREEN", true);
   }, []);
 
-  // Real-time Decision Engine Adaptation on slider scale change
+  // Real-time Decision Engine Adaptation on slider scale change or live telemetry
   useEffect(() => {
     if (!activeTelemetry?.sensors) return;
     const s = activeTelemetry.sensors;
-    const temp = s.temperature?.value ?? 5.5;
+    const temp = s.temperature?.value ?? 31.5;
     const hum = s.humidity?.value ?? 71.0;
-    const voc = s.voc?.value ?? 1.5;
-    const gas = s.gas?.value ?? 0.42;
+    const voc = s.voc?.value ?? 0.26;
+    const gas = s.gas?.value ?? 0.24;
 
-    const sensorRisk = Math.min(100, Math.round(
-      Math.max(0, (temp - 5) * 4) +
-      Math.max(0, (hum - 70) * 0.8) +
-      (voc * 8) +
-      (gas * 18)
-    ));
+    // Evaluate risk based on Chennai ambient monitored parameters (30-33°C baseline)
+    const tempRisk = temp > 33.0 ? (temp - 33.0) * 8 : (temp < 15.0 && temp >= 2.0 ? 0 : 5);
+    const humRisk = hum < 65 ? (65 - hum) * 1.2 : (hum > 80 ? (hum - 80) * 1.5 : 0);
+    const vocRisk = voc > 0.45 ? (voc - 0.45) * 35 : 0;
+    const gasRisk = gas > 0.40 ? (gas - 0.40) * 45 : 0;
 
-    const overallRisk = Math.min(100, Math.round(sensorRisk * 0.5 + 4));
+    const sensorRisk = Math.min(100, Math.round(tempRisk + humRisk + vocRisk + gasRisk + 6));
+    const overallRisk = Math.min(100, Math.round(sensorRisk * 0.6 + 4));
     const freshnessScore = Math.max(0, Math.min(100, 100 - overallRisk));
     const remainingDays = Number(Math.max(0.5, (freshnessScore / 10).toFixed(1)));
 
     let status = "NORMAL";
-    let recommendation = "Proceed with standard distribution route.";
+    let recommendation = "Proceed with standard distribution route. Parameters optimal.";
     let drivers = [];
 
-    if (temp > 25) {
-      drivers.push(`Thermal excursion detected at ${temp}°C (Above 25°C limit).`);
+    if (temp > 34.0) {
+      drivers.push(`Thermal excursion detected at ${temp}°C (Above 33°C Chennai ambient limit).`);
     } else {
-      drivers.push(`Cold chain temperature maintained at ${temp}°C.`);
+      drivers.push(`Monitored ambient temperature stable at ${temp}°C.`);
     }
 
-    if (gas > 1.0) {
+    if (gas > 0.6) {
       drivers.push(`Spoilage gas elevated at ${gas} ppm.`);
     }
 

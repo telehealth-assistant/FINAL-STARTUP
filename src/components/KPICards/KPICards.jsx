@@ -6,15 +6,11 @@ function KPICards() {
   const { sensorData } = useSensorData();
   const { activeNode } = useTelemetry();
 
-  const spoilageRisk = Math.max(
-    0,
-    100 - (sensorData.healthScore || 94)
-  );
+  const activeInsp = sensorData.inspection || {};
+  const isRotten = (activeInsp.prediction || "").toLowerCase().includes("rotten") || activeInsp.status === "UNSAFE";
 
-  const shelfLife = Math.max(
-    1,
-    Math.round((sensorData.healthScore || 94) / 10)
-  );
+  const spoilageRisk = isRotten ? 100 : Math.max(0, 100 - (activeInsp.fusedFreshness ?? sensorData.healthScore ?? 94));
+  const shelfLife = isRotten ? "0.0" : Number(activeInsp.shelfLife ?? sensorData.shelfLife ?? 6.0).toFixed(1);
 
   const nodeStatus = activeNode?.status || "ONLINE";
 
