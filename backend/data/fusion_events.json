@@ -4438,5 +4438,29 @@
     "fusionStatus": "ATTENTION_REQUIRED",
     "overallRiskScore": 42.5,
     "freshnessIndex": 57
+  },
+  {
+    "eventId": "FUS-EVT-0556",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-12-24T17:36:53.794682+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": 57
+  },
+  {
+    "eventId": "FUS-EVT-0557",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-12-24T17:44:52.962390+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": 57
+  },
+  {
+    "eventId": "FUS-EVT-0558",
+    "batchId": "TF-APL-2026-001",
+    "timestamp": "2026-12-24T17:45:00.154864+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": 57
   }
 ]

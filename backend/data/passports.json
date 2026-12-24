@@ -142,8 +142,8 @@
     "passportVersion": "1.0",
     "qrId": "QR-TF-APL-2026-001",
     "publicToken": "TR-VER-89A7B3E1F4C2D0E5",
-    "issuedAt": "2026-12-24T11:24:35.720998+00:00",
-    "lastUpdated": "2026-12-24T11:24:35.720998+00:00",
+    "issuedAt": "2026-12-24T17:44:59.804168+00:00",
+    "lastUpdated": "2026-12-24T17:44:59.804168+00:00",
     "product": {
       "name": "Premium Apple",
       "commodity": "APPLE",
@@ -202,8 +202,8 @@
       "verified": true,
       "verificationStatus": "ACTIVE",
       "issuer": "TraceFresh-AI Trust Protocol",
-      "lastVerifiedAt": "2026-12-24T11:24:35.720998+00:00"
+      "lastVerifiedAt": "2026-12-24T17:44:59.804168+00:00"
     },
-    "passportHash": "sha256:3b3686b5898e9a15ac193d10f919fefc847e35f24cc7f294d61095b0e93a1b1c"
+    "passportHash": "sha256:76f7f24d29323e3c8580789c4f913edce2d30217ef3b601ae4f3bd8ff9251210"
   }
 ]

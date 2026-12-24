@@ -143386,5 +143386,329 @@
       "confidence": 0.9,
       "summaryStatement": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100)."
     }
+  },
+  {
+    "decisionId": "DEC-20261224-19AC",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "demoScenario": null,
+    "timestamp": "2026-12-24T17:36:53.794682+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": {
+      "score": 57,
+      "rating": "FAIR"
+    },
+    "confidence": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "componentRisks": {
+      "sensorRisk": {
+        "score": 43.0,
+        "weight": 0.4,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "routeRisk": {
+        "score": 50.0,
+        "weight": 0.25,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "visualRisk": {
+        "score": 5.0,
+        "weight": 0.35,
+        "rating": "LOW",
+        "confidence": 0.9
+      },
+      "baseWeightedRisk": 31.45
+    },
+    "crossSignalInteractions": {
+      "activeRules": [
+        {
+          "rule": "TEMP_EXCURSION_AND_ROUTE_DELAY",
+          "multiplier": 1.35,
+          "description": "Thermal exposure coincided with transit delay, accelerating decay rate."
+        }
+      ],
+      "combinedMultiplier": 1.35
+    },
+    "conflictResolution": {
+      "conflictDetected": false,
+      "conflictType": "NONE",
+      "recommendedStatus": "ATTENTION_REQUIRED",
+      "resolutionStrategy": "Flag for manual inspector review; elevate status to SIGNAL_CONFLICT for audit."
+    },
+    "estimatedShelfLife": {
+      "remainingDays": 4.2,
+      "minDays": 2.9,
+      "maxDays": 5.5,
+      "disclaimer": "Engineering decision support estimate. Not guaranteed biological expiration."
+    },
+    "explanation": {
+      "overallCondition": "ATTENTION_REQUIRED",
+      "summaryText": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100).",
+      "actionableDriver": "Critical transit delay/deviation (50.0/100)",
+      "primaryDrivers": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "evidenceStatements": [
+        "Sensor Telemetry: Minor temperature/humidity fluctuation recorded (Risk: 43.0)",
+        "Route Engine: Transit delay/deviation detected (Delayed ETA) (Risk: 50.0)",
+        "Vision AI: Surface scan confirms clean, healthy produce appearance.",
+        "Multi-Modal Interaction: Thermal exposure coincided with transit delay, accelerating decay rate."
+      ],
+      "recommendation": "Review storage environment parameters. Keep under regular observation.",
+      "recommendedAction": "Review storage environment parameters. Keep under regular observation.",
+      "primaryContributors": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "confidencePenalties": [
+        "Full signal confidence maintained"
+      ]
+    },
+    "confidencePenalties": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "passportSummary": {
+      "passportId": "PASSPORT-TF-APL-2026-001",
+      "batchId": "TF-APL-2026-001",
+      "produceType": "apple",
+      "originNode": "TF-NODE-01",
+      "freshnessIndex": 57,
+      "freshnessRating": "FAIR",
+      "conditionStatus": "ATTENTION_REQUIRED",
+      "estimatedRemainingDays": 4.2,
+      "confidence": 0.9,
+      "summaryStatement": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100)."
+    }
+  },
+  {
+    "decisionId": "DEC-20261224-62B1",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "demoScenario": null,
+    "timestamp": "2026-12-24T17:44:52.962390+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": {
+      "score": 57,
+      "rating": "FAIR"
+    },
+    "confidence": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "componentRisks": {
+      "sensorRisk": {
+        "score": 43.0,
+        "weight": 0.4,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "routeRisk": {
+        "score": 50.0,
+        "weight": 0.25,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "visualRisk": {
+        "score": 5.0,
+        "weight": 0.35,
+        "rating": "LOW",
+        "confidence": 0.9
+      },
+      "baseWeightedRisk": 31.45
+    },
+    "crossSignalInteractions": {
+      "activeRules": [
+        {
+          "rule": "TEMP_EXCURSION_AND_ROUTE_DELAY",
+          "multiplier": 1.35,
+          "description": "Thermal exposure coincided with transit delay, accelerating decay rate."
+        }
+      ],
+      "combinedMultiplier": 1.35
+    },
+    "conflictResolution": {
+      "conflictDetected": false,
+      "conflictType": "NONE",
+      "recommendedStatus": "ATTENTION_REQUIRED",
+      "resolutionStrategy": "Flag for manual inspector review; elevate status to SIGNAL_CONFLICT for audit."
+    },
+    "estimatedShelfLife": {
+      "remainingDays": 4.2,
+      "minDays": 2.9,
+      "maxDays": 5.5,
+      "disclaimer": "Engineering decision support estimate. Not guaranteed biological expiration."
+    },
+    "explanation": {
+      "overallCondition": "ATTENTION_REQUIRED",
+      "summaryText": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100).",
+      "actionableDriver": "Critical transit delay/deviation (50.0/100)",
+      "primaryDrivers": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "evidenceStatements": [
+        "Sensor Telemetry: Minor temperature/humidity fluctuation recorded (Risk: 43.0)",
+        "Route Engine: Transit delay/deviation detected (Delayed ETA) (Risk: 50.0)",
+        "Vision AI: Surface scan confirms clean, healthy produce appearance.",
+        "Multi-Modal Interaction: Thermal exposure coincided with transit delay, accelerating decay rate."
+      ],
+      "recommendation": "Review storage environment parameters. Keep under regular observation.",
+      "recommendedAction": "Review storage environment parameters. Keep under regular observation.",
+      "primaryContributors": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "confidencePenalties": [
+        "Full signal confidence maintained"
+      ]
+    },
+    "confidencePenalties": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "passportSummary": {
+      "passportId": "PASSPORT-TF-APL-2026-001",
+      "batchId": "TF-APL-2026-001",
+      "produceType": "apple",
+      "originNode": "TF-NODE-01",
+      "freshnessIndex": 57,
+      "freshnessRating": "FAIR",
+      "conditionStatus": "ATTENTION_REQUIRED",
+      "estimatedRemainingDays": 4.2,
+      "confidence": 0.9,
+      "summaryStatement": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100)."
+    }
+  },
+  {
+    "decisionId": "DEC-20261224-1102",
+    "batchId": "TF-APL-2026-001",
+    "nodeId": "TF-NODE-01",
+    "demoScenario": null,
+    "timestamp": "2026-12-24T17:45:00.154864+00:00",
+    "fusionStatus": "ATTENTION_REQUIRED",
+    "overallRiskScore": 42.5,
+    "freshnessIndex": {
+      "score": 57,
+      "rating": "FAIR"
+    },
+    "confidence": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "componentRisks": {
+      "sensorRisk": {
+        "score": 43.0,
+        "weight": 0.4,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "routeRisk": {
+        "score": 50.0,
+        "weight": 0.25,
+        "rating": "MODERATE",
+        "confidence": 0.9
+      },
+      "visualRisk": {
+        "score": 5.0,
+        "weight": 0.35,
+        "rating": "LOW",
+        "confidence": 0.9
+      },
+      "baseWeightedRisk": 31.45
+    },
+    "crossSignalInteractions": {
+      "activeRules": [
+        {
+          "rule": "TEMP_EXCURSION_AND_ROUTE_DELAY",
+          "multiplier": 1.35,
+          "description": "Thermal exposure coincided with transit delay, accelerating decay rate."
+        }
+      ],
+      "combinedMultiplier": 1.35
+    },
+    "conflictResolution": {
+      "conflictDetected": false,
+      "conflictType": "NONE",
+      "recommendedStatus": "ATTENTION_REQUIRED",
+      "resolutionStrategy": "Flag for manual inspector review; elevate status to SIGNAL_CONFLICT for audit."
+    },
+    "estimatedShelfLife": {
+      "remainingDays": 4.2,
+      "minDays": 2.9,
+      "maxDays": 5.5,
+      "disclaimer": "Engineering decision support estimate. Not guaranteed biological expiration."
+    },
+    "explanation": {
+      "overallCondition": "ATTENTION_REQUIRED",
+      "summaryText": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100).",
+      "actionableDriver": "Critical transit delay/deviation (50.0/100)",
+      "primaryDrivers": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "evidenceStatements": [
+        "Sensor Telemetry: Minor temperature/humidity fluctuation recorded (Risk: 43.0)",
+        "Route Engine: Transit delay/deviation detected (Delayed ETA) (Risk: 50.0)",
+        "Vision AI: Surface scan confirms clean, healthy produce appearance.",
+        "Multi-Modal Interaction: Thermal exposure coincided with transit delay, accelerating decay rate."
+      ],
+      "recommendation": "Review storage environment parameters. Keep under regular observation.",
+      "recommendedAction": "Review storage environment parameters. Keep under regular observation.",
+      "primaryContributors": [
+        "Critical transit delay/deviation (50.0/100)",
+        "Compound interaction: TEMP_EXCURSION_AND_ROUTE_DELAY"
+      ],
+      "confidencePenalties": [
+        "Full signal confidence maintained"
+      ]
+    },
+    "confidencePenalties": {
+      "overallConfidence": 0.9,
+      "rating": "HIGH",
+      "sensorConfidence": 0.9,
+      "routeConfidence": 0.9,
+      "visualConfidence": 0.9,
+      "appliedPenalties": []
+    },
+    "passportSummary": {
+      "passportId": "PASSPORT-TF-APL-2026-001",
+      "batchId": "TF-APL-2026-001",
+      "produceType": "apple",
+      "originNode": "TF-NODE-01",
+      "freshnessIndex": 57,
+      "freshnessRating": "FAIR",
+      "conditionStatus": "ATTENTION_REQUIRED",
+      "estimatedRemainingDays": 4.2,
+      "confidence": 0.9,
+      "summaryStatement": "ATTENTION_REQUIRED condition assessment for apple (Composite Risk: 42.5/100)."
+    }
   }
 ]

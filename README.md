@@ -1,3 +1,4 @@
+
 # TraceFresh-AI: Smart Food Supply-Chain Monitoring & Digital Product Passport Platform
 
 TraceFresh-AI is an end-to-end intelligent food monitoring platform integrating IoT sensors, GPS route tracking, environmental machine learning, computer vision AI, multi-modal fusion decision support, and QR-powered consumer product passports.
